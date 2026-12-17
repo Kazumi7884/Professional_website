@@ -26,6 +26,20 @@ The V5 implementation below remains an explicit recovery reference. Its old
 commands still build and preview V5; use the current commands above for
 normal development.
 
+## Repository relationships
+
+This website is part of the FOSSLife ecosystem:
+
+| Repo | Role |
+|------|------|
+| **Professional_website** | Personal portfolio/site (this repo) |
+| **FOSSLife** | Life/system plane + AI governance |
+| **local-ai** | Local AI infrastructure hub (inference routing, workers) |
+| **radxa-setup** | NIO provisioning + Pi-hole/Hagezi DNS |
+| **laptop-ai** | Inference worker runtime (optional) |
+
+The website is a separate public project. It does not depend on FOSSLife/local-ai/radxa-setup at runtime. These links are for ecosystem context.
+
 ## V5 reference and recovery instructions
 
 The main website source lives in **Kazumi7884/Professional_website**, on **main**.
