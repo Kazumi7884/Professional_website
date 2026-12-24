@@ -18,3 +18,8 @@ build/
 
 # Generated validation output; recreated by the audit rather than versioned.
 docs/validation-report.json
+
+# Canonical live website output
+/public-build/
+/.website-build-*/
+

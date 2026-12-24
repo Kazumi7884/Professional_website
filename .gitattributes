@@ -8,3 +8,10 @@
 *.png binary
 *.webp binary
 *.mp3 binary
+
+# Preserve source bytes for the deployed V1 parity baseline across checkouts.
+website/pages/** -text
+website/heads/** -text
+website/partials/** -text
+website/public/** -text
+website/page.html -text

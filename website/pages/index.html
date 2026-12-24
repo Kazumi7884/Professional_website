@@ -1,0 +1,427 @@
+<main id="main-content" class="container site-prototype" data-site-prototype>
+      <div class="search-drawer" data-search-drawer hidden role="dialog" aria-modal="true" aria-labelledby="prototype-search-title">
+        <button class="search-drawer__backdrop" type="button" data-search-close aria-label="Close search"></button>
+        <section class="search-drawer__panel" data-spotlight>
+          <div class="search-drawer__head">
+            <div>
+              <p class="prototype-eyebrow">System search</p>
+              <h2 id="prototype-search-title">Find a route, section, or content cluster</h2>
+            </div>
+            <button class="icon-button" type="button" data-search-close aria-label="Close search">
+              <span class="control-icon control-icon--close" aria-hidden="true"></span>
+            </button>
+          </div>
+          <label class="search-field">
+            <span class="control-icon control-icon--search" aria-hidden="true"></span>
+            <span class="sr-only">Search tracks, routes, or tools</span>
+            <input type="search" data-search-query placeholder="Search tracks, routes, or tools" autocomplete="off" />
+          </label>
+          <div class="search-results" data-search-results></div>
+        </section>
+      </div>
+
+      <header class="prototype-hero" aria-labelledby="prototype-title">
+        <div class="prototype-hero__scene" aria-hidden="true">
+          <span class="scene-line scene-line--one"></span>
+          <span class="scene-line scene-line--two"></span>
+          <span class="scene-node scene-node--alpha"></span>
+          <span class="scene-node scene-node--beta"></span>
+          <span class="scene-panel scene-panel--primary"></span>
+          <span class="scene-panel scene-panel--secondary"></span>
+        </div>
+        <div class="prototype-hero__inner interface-reveal">
+          <p class="prototype-kicker">Kaz Professional Website</p>
+          <h1 id="prototype-title">Kaz Professional Website</h1>
+          <p class="prototype-headline">Resident Evil atmosphere with Halo-grade navigation systems.</p>
+          <p class="prototype-copy">
+            A static HTML, CSS, and JavaScript version of the new direction: contaminated lab mood for the shell,
+            precise Forerunner controls for interaction, and track-first content architecture underneath it.
+          </p>
+
+          <div class="interface-badges" role="list" aria-label="Site signals">
+            <span class="state-badge" role="listitem">HTML</span>
+            <span class="state-badge" role="listitem">CSS</span>
+            <span class="state-badge" role="listitem">Vanilla JS</span>
+            <span class="state-badge" role="listitem">No framework runtime</span>
+          </div>
+
+          <div class="prototype-actions" aria-label="Primary actions">
+            <a class="btn btn-primary" href="/learning/index.html">Start with learning</a>
+            <a class="btn btn-ghost" href="/start-here.html">Enter Start Here</a>
+            <button class="btn" type="button" data-search-open>
+              <span class="control-icon control-icon--search" aria-hidden="true"></span>
+              Search
+            </button>
+          </div>
+
+          <div class="profile-dock" aria-label="Interface profile">
+            <button class="profile-option" type="button" data-interface-profile="balanced" aria-pressed="true">
+              <span class="profile-option__title">Balanced hybrid</span>
+              <span class="profile-option__copy">Red shell with cyan system logic.</span>
+            </button>
+            <button class="profile-option" type="button" data-interface-profile="resident" aria-pressed="false">
+              <span class="profile-option__title">Resident-heavy</span>
+              <span class="profile-option__copy">Darker threat language and harsher contrast.</span>
+            </button>
+            <button class="profile-option" type="button" data-interface-profile="forerunner" aria-pressed="false">
+              <span class="profile-option__title">Forerunner-heavy</span>
+              <span class="profile-option__copy">Cleaner cyan console framing.</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <section class="prototype-section interface-reveal" aria-labelledby="systems-rack-title">
+        <div class="prototype-section__head">
+          <p class="prototype-eyebrow">Five implementation passes</p>
+          <h2 id="systems-rack-title" class="section-title">Interactive systems rack</h2>
+          <p class="muted">Each pass maps the current design direction to cleaner static markup, reusable styling tokens, and steady progressive enhancement.</p>
+        </div>
+
+        <div class="iteration-grid" role="list">
+          <article class="prototype-panel" role="listitem" data-spotlight>
+            <p class="prototype-eyebrow">Iteration 1</p>
+            <h3>Ambient shell motion</h3>
+            <p class="muted">Bounded background movement and profile-aware page atmosphere.</p>
+            <span class="status-chip status-chip--pass">pass</span>
+          </article>
+          <article class="prototype-panel" role="listitem" data-spotlight>
+            <p class="prototype-eyebrow">Iteration 2</p>
+            <h3>Reactive frame spotlight</h3>
+            <p class="muted">Panels respond to pointer movement without resizing the layout.</p>
+            <span class="status-chip status-chip--pass">pass</span>
+          </article>
+          <article class="prototype-panel" role="listitem" data-spotlight>
+            <p class="prototype-eyebrow">Iteration 3</p>
+            <h3>Live ops metrics</h3>
+            <p class="muted">Telemetry values shift inside safe ranges using vanilla JavaScript.</p>
+            <span class="status-chip status-chip--pass">pass</span>
+          </article>
+          <article class="prototype-panel" role="listitem" data-spotlight>
+            <p class="prototype-eyebrow">Iteration 4</p>
+            <h3>Track-aware switching</h3>
+            <p class="muted">Preview tabs, learning panels, and personal filters stay in the current page.</p>
+            <span class="status-chip status-chip--pass">pass</span>
+          </article>
+          <article class="prototype-panel" role="listitem" data-spotlight>
+            <p class="prototype-eyebrow">Iteration 5</p>
+            <h3>Diagnostics trail</h3>
+            <p class="muted">The activity log records interface changes and stays capped.</p>
+            <span class="status-chip status-chip--pass">pass</span>
+          </article>
+        </div>
+      </section>
+      <section class="prototype-section interface-reveal" aria-label="Live diagnostics">
+        <div class="diagnostics-grid">
+          <article class="prototype-panel prototype-panel--wide" data-spotlight>
+            <p class="prototype-eyebrow">Live diagnostics strip</p>
+            <div class="metric-grid">
+              <div class="metric" data-metric="shell-stability" data-value="78">
+                <div class="metric__row"><span>shell stability</span><span data-metric-readout>78%</span></div>
+                <span class="metric__track"><span class="metric__fill" data-metric-fill></span></span>
+              </div>
+              <div class="metric" data-metric="ui-activity" data-value="64">
+                <div class="metric__row"><span>ui activity</span><span data-metric-readout>64%</span></div>
+                <span class="metric__track"><span class="metric__fill" data-metric-fill></span></span>
+              </div>
+              <div class="metric" data-metric="theme-sync" data-value="91">
+                <div class="metric__row"><span>theme sync</span><span data-metric-readout>91%</span></div>
+                <span class="metric__track"><span class="metric__fill" data-metric-fill></span></span>
+              </div>
+              <div class="metric" data-metric="signal-lock" data-value="72">
+                <div class="metric__row"><span>signal lock</span><span data-metric-readout>72%</span></div>
+                <span class="metric__track"><span class="metric__fill" data-metric-fill></span></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="prototype-panel activity-log" data-spotlight>
+            <p class="prototype-eyebrow">System activity log</p>
+            <div class="activity-log__list" data-activity-log></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="prototype-section interface-reveal" id="preview" aria-labelledby="preview-title">
+        <div class="prototype-section__head">
+          <p class="prototype-eyebrow">Ground-up preview switcher</p>
+          <h2 id="preview-title" class="section-title">Four main page types</h2>
+          <p class="muted">Switch between the core site areas before the bigger rebuild begins.</p>
+        </div>
+
+        <div class="preview-switcher" role="tablist" aria-label="Prototype page preview">
+          <button type="button" role="tab" data-preview-page="home" aria-selected="true">Main landing page</button>
+          <button type="button" role="tab" data-preview-page="learning" aria-selected="false">Learning track page</button>
+          <button type="button" role="tab" data-preview-page="misc" aria-selected="false">Misc blogs page</button>
+          <button type="button" role="tab" data-preview-page="site" aria-selected="false">Site systems page</button>
+        </div>
+        <p class="current-preview muted">Current preview: <span data-current-preview>main landing page</span></p>
+
+        <div class="prototype-pages">
+          <article class="prototype-page is-active" data-prototype-page="home">
+            <section class="prototype-feature" data-spotlight>
+              <div>
+                <p class="prototype-eyebrow">Priority route</p>
+                <h2>A biohazard-styled portfolio shell with a Forerunner operating layer</h2>
+                <p class="muted">
+                  The landing page stays lean while proving the site has a stronger identity, clear routes, and real movement.
+                </p>
+                <div class="prototype-actions">
+                  <a class="btn btn-primary" href="/learning/index.html">Start with Learning</a>
+                  <a class="btn btn-ghost" href="/sitemap.html">Scan site map</a>
+                </div>
+              </div>
+              <div class="feature-stack" aria-label="Identity notes">
+                <div class="mini-panel mini-panel--danger">
+                  <h3>Identity</h3>
+                  <p>Less generic portfolio, more controlled lab-system interface.</p>
+                </div>
+                <div class="mini-panel mini-panel--signal">
+                  <h3>Interaction model</h3>
+                  <p>Controls, filters, and route systems read as console logic.</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="prototype-section prototype-section--nested" aria-labelledby="route-grid-title">
+              <h2 id="route-grid-title" class="section-title">Main route grid</h2>
+              <div class="route-grid">
+                <a class="route-panel route-panel--signal" href="/learning/index.html" data-spotlight>
+                  <span class="route-panel__icon" aria-hidden="true"></span>
+                  <h3>Learning</h3>
+                  <p>Languages, frameworks, posts, blog content, projects, and resources grouped by track.</p>
+                <a class="route-panel" href="/personal/index.html" data-spotlight>
+                  <span class="route-panel__icon" aria-hidden="true"></span>
+                  <h3>Personal</h3>
+                  <p>Setup, updates, hobbies, and writing that gives the site personality.</p>
+                <a class="route-panel" href="/search.html" data-spotlight>
+                  <span class="route-panel__icon" aria-hidden="true"></span>
+                  <h3>Site</h3>
+                  <p>Start Here, search, sitemap, accessibility, and support routes.</p>
+                <a class="route-panel route-panel--danger" href="/changelog.html" data-spotlight>
+                  <span class="route-panel__icon" aria-hidden="true"></span>
+                  <h3>System status</h3>
+                  <p>Recent work, highlighted routes, and high-value entry points.</p>
+              </div>
+            </section>
+
+            <section class="prototype-section prototype-section--nested" aria-labelledby="learning-groups-title">
+              <h2 id="learning-groups-title" class="section-title">Learning groups</h2>
+              <div class="learning-clusters">
+                <article class="prototype-panel" data-spotlight>
+                  <p class="prototype-eyebrow">Track cluster</p>
+                  <h3>Web Foundations</h3>
+                  <p class="muted">Core browser-facing technologies and front-end behaviour.</p>
+                  <div class="pills">
+                    <a class="pill" href="/learning/html/index.html">HTML</a>
+                    <a class="pill" href="/learning/css/index.html">CSS</a>
+                    <a class="pill" href="/learning/javascript/index.html">JavaScript</a>
+                    <span class="pill">TypeScript</span>
+                  </div>
+                </article>
+                <article class="prototype-panel" data-spotlight>
+                  <p class="prototype-eyebrow">Track cluster</p>
+                  <h3>Programming</h3>
+                  <p class="muted">Language-first learning for logic, scripting, and fundamentals.</p>
+                  <div class="pills">
+                    <a class="pill" href="/learning/c-sharp/index.html">C#</a>
+                    <a class="pill" href="/learning/python/index.html">Python</a>
+                    <a class="pill" href="/learning/r/index.html">R</a>
+                    <a class="pill" href="/learning/sql/index.html">SQL</a>
+                    <a class="pill" href="/learning/powershell/index.html">PowerShell</a>
+                  </div>
+                </article>
+                <article class="prototype-panel" data-spotlight>
+                  <p class="prototype-eyebrow">Track cluster</p>
+                  <h3>Frameworks &amp; Platforms</h3>
+                  <p class="muted">Tools that turn language knowledge into structured software.</p>
+                  <div class="pills">
+                    <a class="pill" href="/learning/react/index.html">React</a>
+                    <a class="pill" href="/learning/angular/index.html">Angular</a>
+                    <a class="pill" href="/learning/ruby-on-rails/index.html">Ruby on Rails</a>
+                    <a class="pill" href="/learning/asp-net/index.html">ASP.NET Core</a>
+                  </div>
+                </article>
+                <article class="prototype-panel" data-spotlight>
+                  <p class="prototype-eyebrow">Track cluster</p>
+                  <h3>Data, Systems &amp; Security</h3>
+                  <p class="muted">Storage, operating systems, automation, and safer systems.</p>
+                  <div class="pills">
+                    <a class="pill" href="/learning/data-analytics/index.html">Data analytics</a>
+                    <a class="pill" href="/learning/bash/index.html">Bash</a>
+                    <a class="pill" href="/learning/cybersecurity/index.html">Cybersecurity</a>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <section class="prototype-section prototype-section--nested" aria-labelledby="feed-title">
+              <h2 id="feed-title" class="section-title">Operational feed</h2>
+              <div id="recentPosts" class="card-grid" data-count="3">
+                <article class="card">
+                  <p class="muted">Loading recent posts...</p>
+                </article>
+              </div>
+            </section>
+          </article>
+          <article class="prototype-page" data-prototype-page="learning" hidden>
+            <section class="prototype-feature" data-spotlight>
+              <div>
+                <p class="prototype-eyebrow">Programming track</p>
+                <h2>C#</h2>
+                <p class="muted">
+                  This track groups short posts, longer blog writing, projects, and resources into one learning journey.
+                </p>
+                <div class="pills">
+                  <span class="pill">Language</span>
+                  <span class="pill">Track-first</span>
+                  <span class="pill">Posts + Blog + Projects together</span>
+                </div>
+              </div>
+              <div class="panel-deck" role="tablist" aria-label="Learning panel">
+                <button type="button" data-learning-panel="posts" aria-pressed="true">posts</button>
+                <button type="button" data-learning-panel="blog" aria-pressed="false">blog</button>
+                <button type="button" data-learning-panel="projects" aria-pressed="false">projects</button>
+                <button type="button" data-learning-panel="resources" aria-pressed="false">resources</button>
+              </div>
+            </section>
+
+            <section class="prototype-section prototype-section--nested">
+              <div class="prototype-section__head">
+                <p class="prototype-eyebrow">Inside the track</p>
+                <h2 class="section-title" data-learning-title>Posts</h2>
+                <p class="muted">Panel switching keeps the track alive without splitting content into separate global areas.</p>
+              </div>
+              <div class="track-content is-active" data-learning-content="posts">
+                <article class="route-panel route-panel--signal" data-spotlight><h3>Lesson recap: syntax, types, and structure</h3><p>Short post - recap</p></article>
+                <article class="route-panel route-panel--signal" data-spotlight><h3>Progress log: what is clicking</h3><p>Short post - reflection</p></article>
+                <article class="route-panel route-panel--signal" data-spotlight><h3>Foundation cheat sheet</h3><p>Short post - reference</p></article>
+              </div>
+              <div class="track-content" data-learning-content="blog" hidden>
+                <article class="route-panel route-panel--danger" data-spotlight><h3>Why C# is one of the core tracks</h3><p>Long-form - direction</p></article>
+                <article class="route-panel route-panel--danger" data-spotlight><h3>Cleaner architecture with C# in mind</h3><p>Long-form - architecture</p></article>
+                <article class="route-panel route-panel--danger" data-spotlight><h3>A beginner C# path</h3><p>Long-form - planning</p></article>
+              </div>
+              <div class="track-content" data-learning-content="projects" hidden>
+                <article class="route-panel" data-spotlight><h3>Console learning exercises</h3><p>Project evidence - early-stage</p></article>
+                <article class="route-panel" data-spotlight><h3>Future ASP.NET Core work</h3><p>Project evidence - planned</p></article>
+                <article class="route-panel" data-spotlight><h3>Data-driven site manifest utilities</h3><p>Project evidence - architecture</p></article>
+              </div>
+              <div class="track-content" data-learning-content="resources" hidden>
+                <article class="route-panel route-panel--signal" data-spotlight><h3>Microsoft Learn</h3><p>Official learning resources</p></article>
+                <article class="route-panel route-panel--signal" data-spotlight><h3>Track notes and glossary</h3><p>Internal notes</p></article>
+                <article class="route-panel route-panel--signal" data-spotlight><h3>Study checkpoints</h3><p>Internal roadmap</p></article>
+              </div>
+            </section>
+          </article>
+          <article class="prototype-page" data-prototype-page="misc" hidden>
+            <section class="prototype-feature" data-spotlight>
+              <div>
+                <p class="prototype-eyebrow">Personal section</p>
+                <h2>Misc Writing</h2>
+                <p class="muted">
+                  Writing that does not belong to a language, framework, or technical learning track.
+                </p>
+              </div>
+              <div class="panel-deck" role="tablist" aria-label="Misc filter">
+                <button type="button" data-misc-filter="latest" aria-pressed="true">latest</button>
+                <button type="button" data-misc-filter="reviews" aria-pressed="false">reviews</button>
+                <button type="button" data-misc-filter="hobbies" aria-pressed="false">hobbies</button>
+                <button type="button" data-misc-filter="all" aria-pressed="false">all</button>
+              </div>
+            </section>
+
+            <section class="prototype-section prototype-section--nested">
+              <div class="prototype-section__head">
+                <p class="prototype-eyebrow">Personal writing</p>
+                <h2 class="section-title" data-misc-title>Latest</h2>
+                <p class="muted">Filter by type without turning the personal section into a separate app.</p>
+              </div>
+              <div class="track-content is-active" data-misc-content="latest">
+                <article class="route-panel" data-spotlight><h3>Why personal writing still matters</h3><p>Misc writing - article</p></article>
+                <article class="route-panel" data-spotlight><h3>Anime, hobbies, and personality</h3><p>Misc writing - reflection</p></article>
+              </div>
+              <div class="track-content" data-misc-content="reviews" hidden>
+                <article class="route-panel route-panel--danger" data-spotlight><h3>Next review slot</h3><p>Game, anime, or gear write-up in progress</p></article>
+                <article class="route-panel route-panel--danger" data-spotlight><h3>Gear and setup review direction</h3><p>Review - planning</p></article>
+              </div>
+              <div class="track-content" data-misc-content="hobbies" hidden>
+                <article class="route-panel" data-spotlight><h3>Cycling and setup notes</h3><p>Hobbies - personal post</p></article>
+                <article class="route-panel" data-spotlight><h3>Desk aesthetic upgrades</h3><p>Hobbies - environment</p></article>
+              </div>
+              <div class="track-content" data-misc-content="all" hidden>
+                <article class="route-panel" data-spotlight><h3>Misc writing overview</h3><p>Hub</p></article>
+                <article class="route-panel route-panel--danger" data-spotlight><h3>Upcoming review</h3><p>Another review slot is queued here</p></article>
+                <article class="route-panel" data-spotlight><h3>Personal writing lane</h3><p>Space for hobby posts and off-track writing</p></article>
+                <article class="route-panel" data-spotlight><h3>Environment and setup notes</h3><p>Personal writing</p></article>
+              </div>
+            </section>
+          </article>
+
+          <article class="prototype-page" data-prototype-page="site" hidden>
+            <section class="prototype-feature" data-spotlight>
+              <div>
+                <p class="prototype-eyebrow">System routes</p>
+                <h2>Start here, search, sitemap, and site systems</h2>
+                <p class="muted">
+                  The operational layer helps visitors orient, discover content, and understand the route model quickly.
+                </p>
+                <div class="prototype-actions">
+                  <button class="btn btn-primary" type="button" data-preview-jump="home">Back to home</button>
+                  <button class="btn btn-ghost" type="button" data-preview-jump="learning">Open learning</button>
+                </div>
+              </div>
+              <div class="mini-panel mini-panel--signal">
+                <h3>Command layer</h3>
+                <p>Search, manifests, grouped overviews, and sitemaps work as one coherent system.</p>
+              </div>
+            </section>
+
+            <section class="prototype-section prototype-section--nested" aria-labelledby="site-tools-title">
+              <h2 id="site-tools-title" class="section-title">Site tools</h2>
+              <div class="route-grid route-grid--two">
+                <a class="route-panel" href="/start-here.html" data-spotlight><h3>Start Here</h3><p>Orientation - onboarding</p></a>
+                <a class="route-panel route-panel--signal" href="/search.html" data-spotlight><h3>Search and content manifest</h3><p>Systems - discovery</p></a>
+                <a class="route-panel" href="/sitemap.html" data-spotlight><h3>Sitemap and route health</h3><p>Systems - navigation</p></a>
+                <a class="route-panel" href="/resources.html" data-spotlight><h3>Resources and references</h3><p>Systems - support</p></a>
+              </div>
+            </section>
+          </article>
+        </div>
+      </section>
+
+      <section class="prototype-section interface-reveal" aria-labelledby="architecture-title">
+        <h2 id="architecture-title" class="section-title">Architecture direction</h2>
+        <div class="route-grid route-grid--three">
+          <article class="route-panel route-panel--danger" data-spotlight>
+            <h3>Resident Evil shell</h3>
+            <p>Dark lab-grade framing, warning tones, contaminated atmosphere, and controlled danger.</p>
+          </article>
+          <article class="route-panel route-panel--signal" data-spotlight>
+            <h3>Forerunner JS language</h3>
+            <p>Route selectors, chips, overlays, and telemetry panels feel precise and machine-intelligent.</p>
+          </article>
+          <article class="route-panel" data-spotlight>
+            <h3>Track-first architecture</h3>
+            <p>Languages and frameworks own their posts, blog writing, projects, and resources.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="prototype-section interface-reveal" aria-label="Visitor counter">
+        <div class="visitor-counter" id="visitorCounter">
+          <span class="visitor-glyph" id="visitorGlyph" aria-hidden="true"></span>
+          <span class="visitor-label">Visitors:</span>
+          <span class="visitor-count" id="visitorCount">-</span>
+        </div>
+      </section>
+
+      <footer class="section prototype-footer" aria-label="Footer">
+        <p class="muted m0">
+          &copy; <span id="year"></span> Kaz. Built with HTML/CSS/JS - no frameworks required.
+        </p>
+      </footer>
+
+      <!-- include: footer-02 -->
+
+</main>

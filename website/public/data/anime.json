@@ -1,0 +1,10 @@
+{
+  "title": "Anime dashboard",
+  "intro": "A lightweight tracker for current, completed, and planned anime entries.",
+  "updated": "2026-04-20",
+  "items": [],
+  "next_actions": [
+    "Add current watches with title, status, format, episodesWatched, episodesTotal, and note.",
+    "Use statuses like Watching, Completed, Paused, or Planned to enable dashboard filters."
+  ]
+}

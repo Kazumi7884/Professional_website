@@ -1,0 +1,325 @@
+/* navbar.css
+   Navigation shell, dropdowns, and mobile drawer.
+   JS hooks should prefer data-* attributes, class names are fallback.
+*/
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-nav);
+  border-bottom: 1px solid var(--profile-border);
+  background: linear-gradient(180deg, var(--profile-panel-strong), var(--profile-panel));
+}
+
+/* Blur only where supported. */
+@supports (backdrop-filter: blur(12px)) {
+  .site-header {
+    background: linear-gradient(180deg, var(--profile-panel-strong), color-mix(in srgb, var(--profile-panel) 82%, transparent));
+    backdrop-filter: blur(12px);
+  }
+}
+
+.site-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--nav-glow-gradient);
+  pointer-events: none;
+}
+
+.nav-shell {
+  position: relative;
+  max-width: var(--content-w);
+  margin: 0 auto;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--profile-border);
+  background: var(--profile-danger-soft);
+  color: var(--text-strong);
+  text-decoration: none;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  transition: border-color var(--transition-fast), background var(--transition-fast), transform var(--transition-fast);
+}
+
+.nav-brand .brand-glyph {
+  line-height: 0;
+}
+
+@media (hover: hover) {
+  .nav-brand:hover {
+    transform: translateY(-1px);
+    border-color: var(--profile-border-strong);
+    background: var(--profile-nav-active-bg);
+  }
+}
+
+.nav-toggle {
+  margin-left: auto;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--profile-border);
+  background: var(--profile-nav-idle-bg);
+  border-radius: var(--r-pill);
+  padding: 10px 12px;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+@media (hover: hover) {
+  .nav-toggle:hover {
+    border-color: var(--profile-border-strong);
+    background: var(--profile-nav-active-bg);
+  }
+}
+
+.burger {
+  width: 18px;
+  height: 2px;
+  background: rgba(235, 235, 255, 0.9);
+  position: relative;
+  display: block;
+}
+
+.burger::before,
+.burger::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 18px;
+  height: 2px;
+  background: rgba(235, 235, 255, 0.9);
+}
+
+.burger::before {
+  top: -6px;
+}
+
+.burger::after {
+  top: 6px;
+}
+
+.nav {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-link,
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--text);
+  text-decoration: none;
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.2;
+  min-height: 42px;
+  background: var(--profile-nav-idle-bg);
+  border: 1px solid transparent;
+  padding: 9px 12px;
+  border-radius: var(--r-pill);
+  cursor: pointer;
+  transition:
+    border-color var(--transition-fast),
+    background var(--transition-fast),
+    transform var(--transition-fast),
+    color var(--transition-fast);
+}
+
+@media (hover: hover) {
+  .nav-link:hover,
+  .nav-btn:hover {
+    color: var(--text-strong);
+    border-color: var(--profile-border-strong);
+    background: var(--profile-nav-active-bg);
+    transform: translateY(-1px);
+  }
+}
+
+.nav-link.active,
+.nav-link[aria-current="page"] {
+  border-color: var(--profile-nav-active-border);
+  background: var(--profile-nav-active-bg);
+  color: var(--profile-nav-active-text);
+  box-shadow: 0 0 0 1px var(--profile-border) inset;
+}
+
+.chev {
+  width: 8px;
+  height: 8px;
+  display: inline-block;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg) translateY(-1px);
+  opacity: 0.8;
+  transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-item.is-open > .nav-btn {
+  border-color: var(--profile-nav-active-border);
+  background: var(--profile-nav-active-bg);
+}
+
+.nav-item.is-open .chev {
+  transform: rotate(-135deg) translateX(1px);
+  opacity: 1;
+}
+
+.nav-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  width: max-content;
+  min-width: 220px;
+  max-width: min(92vw, 560px);
+  max-height: min(72vh, 480px);
+  padding: 10px;
+  border-radius: var(--r-3);
+  border: 1px solid var(--profile-border);
+  background: linear-gradient(180deg, var(--profile-panel-strong), var(--profile-panel));
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.52);
+  display: none;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  z-index: var(--z-dropdown);
+  gap: 8px;
+}
+
+@supports (backdrop-filter: blur(10px)) {
+  .nav-dropdown {
+    backdrop-filter: blur(10px);
+  }
+}
+
+.nav-item.is-open > .nav-dropdown {
+  display: grid;
+}
+
+.nav-dropdown[data-columns="2"] {
+  grid-template-columns: repeat(2, minmax(150px, 1fr));
+}
+
+.nav-dropdown[data-columns="3"] {
+  grid-template-columns: repeat(3, minmax(130px, 1fr));
+}
+
+.nav-item--right .nav-dropdown {
+  left: auto;
+  right: 0;
+}
+
+.nav-drop-link {
+  display: block;
+  break-inside: avoid;
+  padding: 9px 11px;
+  border-radius: var(--r-1);
+  color: var(--text);
+  text-decoration: none;
+  border: 1px solid transparent;
+  line-height: 1.2;
+  transition: background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+}
+
+@media (hover: hover) {
+  .nav-drop-link:hover {
+    color: var(--text-strong);
+    background: var(--profile-nav-active-bg);
+    border-color: var(--profile-border-strong);
+  }
+}
+
+/* Adaptive drawer mode for desktop overflow */
+.site-header.force-mobile .nav-toggle {
+  display: inline-flex;
+}
+
+.site-header.force-mobile .nav {
+  display: none;
+  width: 100%;
+  margin-left: 0;
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: var(--r-3);
+  border: 1px solid var(--profile-border);
+  background: var(--profile-panel-strong);
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.site-header.force-mobile.is-open .nav {
+  display: flex;
+}
+
+.site-header.force-mobile .nav-dropdown {
+  position: static;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  max-height: 46vh;
+  margin-top: 8px;
+  grid-template-columns: 1fr;
+}
+
+@media (max-width: 900px) {
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .nav {
+    display: none;
+    width: 100%;
+    margin-left: 0;
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: var(--r-3);
+    border: 1px solid var(--profile-border);
+    background: var(--profile-panel-strong);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .site-header.is-open .nav {
+    display: flex;
+  }
+
+  .nav-dropdown {
+    position: static;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    max-height: 46vh;
+    margin-top: 8px;
+    grid-template-columns: 1fr;
+  }
+
+  .nav-link,
+  .nav-btn,
+  .nav-drop-link {
+    min-height: 44px;
+  }
+}

@@ -1,3 +1,29 @@
+# Kaz's professional website
+
+The canonical public site is now built from **`website/`**. It reproduces the V1
+site served at [kazumi7884.co.uk](https://kazumi7884.co.uk/) on 24 December 2026,
+including all existing routes, styles, interactions, saved data and visitor API.
+This is a complete source build, not an overlay against a separate hosting copy.
+
+```powershell
+python website/build.py build
+python website/build.py check
+python -m unittest discover -s website -p "test_*.py" -v
+python website/build.py package
+```
+
+The generated document root is `public-build/`; `deploy/website-upload.zip`
+contains the entire public site. The reference check verifies the original 138
+files byte-for-byte. See [website/README.md](website/README.md) for editing,
+preview, browser checks, hosting requirements, and intentional content updates.
+The existing live hosting is not changed by a source push.
+
+The earlier successor and V5 implementations below remain recovery and
+historical authoring references, not the active public build. Their existing
+checks are retained so those recovery paths do not regress.
+
+---
+
 # Kaz's notebook and workshop
 
 The clean-room successor lives in **successor/**. It uses V5's authored Markdown,

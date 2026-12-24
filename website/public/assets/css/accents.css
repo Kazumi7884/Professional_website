@@ -1,0 +1,573 @@
+/* accents.css
+   Optional visual effects.
+   Enable with class "theme-accents" on <html> or <body>.
+*/
+
+/* Card accent rim + corner rune */
+.theme-accents .card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(179, 59, 74, 0.18), var(--glow);
+  opacity: var(--accent-opacity);
+}
+
+.theme-accents .card::after {
+  content: "";
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  transform: rotate(45deg);
+  pointer-events: none;
+  background: radial-gradient(circle at center,
+      rgba(238, 180, 94, 0.94),
+      rgba(225, 60, 75, 0.72),
+      rgba(67, 212, 232, 0.56));
+  border: 1px solid rgba(238, 180, 94, 0.46);
+  box-shadow:
+    0 0 0 2px rgba(67, 212, 232, 0.12),
+    0 0 12px rgba(225, 60, 75, 0.22);
+  opacity: 0.92;
+}
+
+/* Subtle rune watermark near card titles */
+.theme-accents .card .card-title,
+.theme-accents .card h2,
+.theme-accents .card h3 {
+  position: relative;
+}
+
+.theme-accents .card .card-title::after,
+.theme-accents .card h2::after {
+  content: "";
+  position: absolute;
+  right: -12px;
+  top: -12px;
+  width: 132px;
+  height: 132px;
+  pointer-events: none;
+  opacity: 0.05;
+  transform: rotate(10deg);
+  background:
+    radial-gradient(circle at 40% 40%, rgba(67, 212, 232, 0.88), transparent 58%),
+    radial-gradient(circle at 72% 30%, rgba(225, 60, 75, 0.72), transparent 62%),
+    radial-gradient(circle at 56% 72%, rgba(238, 180, 94, 0.62), transparent 64%);
+}
+
+/* Shared glyph glow (shape lives in base.css) */
+.theme-accents .brand-glyph,
+.theme-accents .visitor-glyph,
+.theme-accents .separator-glyph,
+.theme-accents .f-divider .glyph {
+  box-shadow:
+    0 0 0 2px rgba(67, 212, 232, 0.12),
+    0 0 12px rgba(225, 60, 75, 0.18),
+    0 0 18px rgba(238, 180, 94, 0.16);
+}
+
+.theme-accents .visitor-glyph {
+  margin-right: 4px;
+}
+
+/* Unified separator component */
+.theme-accents .separator .separator-line,
+.theme-accents .f-divider .line,
+.theme-accents .forerunner-separator {
+  background: var(--separator-gradient);
+}
+
+.theme-accents .forerunner-separator {
+  box-shadow:
+    0 0 10px rgba(168, 139, 255, 0.18),
+    0 0 18px rgba(90, 230, 200, 0.14);
+}
+
+/* Forerunner heading panel */
+.forerunner-heading {
+  position: relative;
+  contain: paint;
+  padding: 0.9rem 1rem;
+  margin: 1.2rem 0 0.8rem;
+  border-radius: var(--r-2);
+  border: 1px solid rgba(245, 215, 110, 0.32);
+  background: linear-gradient(180deg, rgba(245, 215, 110, 0.12), rgba(189, 147, 249, 0.12));
+  box-shadow: var(--shadow-sm), 0 0 0 1px rgba(255, 121, 198, 0.08) inset;
+  letter-spacing: 0.02em;
+  text-shadow:
+    0 0 6px rgba(245, 215, 110, 0.15),
+    0 0 10px rgba(168, 139, 255, 0.1);
+}
+
+.forerunner-heading::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background:
+    radial-gradient(420px 110px at 20% 0%, rgba(245, 215, 110, 0.16), transparent 62%),
+    radial-gradient(380px 120px at 90% 20%, rgba(73, 227, 184, 0.14), transparent 62%),
+    repeating-linear-gradient(0deg,
+      rgba(255, 255, 255, 0),
+      rgba(255, 255, 255, 0) 6px,
+      rgba(255, 255, 255, 0.02) 7px);
+  opacity: 0.86;
+}
+
+.forerunner-heading::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(245, 215, 110, 0.66), transparent 32%) top left / 44px 2px no-repeat,
+    linear-gradient(180deg, rgba(245, 215, 110, 0.66), transparent 32%) top left / 2px 44px no-repeat,
+    linear-gradient(270deg, rgba(245, 215, 110, 0.56), transparent 32%) top right / 44px 2px no-repeat,
+    linear-gradient(180deg, rgba(245, 215, 110, 0.56), transparent 32%) top right / 2px 44px no-repeat,
+    linear-gradient(90deg, rgba(255, 121, 198, 0.42), transparent 32%) bottom left / 44px 2px no-repeat,
+    linear-gradient(0deg, rgba(255, 121, 198, 0.42), transparent 32%) bottom left / 2px 44px no-repeat,
+    linear-gradient(270deg, rgba(73, 227, 184, 0.38), transparent 32%) bottom right / 44px 2px no-repeat,
+    linear-gradient(0deg, rgba(73, 227, 184, 0.38), transparent 32%) bottom right / 2px 44px no-repeat;
+  opacity: 0.92;
+  mix-blend-mode: screen;
+}
+
+.theme-accents .forerunner-title {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.62rem;
+  padding-inline: 0.25rem;
+  letter-spacing: 0.02em;
+  text-shadow:
+    0 0 8px rgba(245, 215, 110, 0.18),
+    0 0 12px rgba(90, 230, 200, 0.12);
+}
+
+.theme-accents .forerunner-title::before,
+.theme-accents .forerunner-title::after {
+  content: "";
+  width: 11px;
+  height: 11px;
+  flex: 0 0 11px;
+  border-radius: 2px;
+  border: 1px solid var(--glyph-border);
+  transform: rotate(45deg);
+  background: var(--glyph-gradient);
+  box-shadow:
+    0 0 0 2px rgba(90, 230, 200, 0.1),
+    0 0 12px rgba(168, 139, 255, 0.24);
+  opacity: 0.95;
+}
+
+.theme-accents .forerunner-subheading {
+  position: relative;
+  padding-left: 1rem;
+  letter-spacing: 0.01em;
+}
+
+.theme-accents .forerunner-subheading::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.16em;
+  bottom: 0.16em;
+  width: 3px;
+  border-radius: var(--r-pill);
+  background: linear-gradient(180deg, rgba(245, 215, 110, 0.84), rgba(90, 230, 200, 0.84));
+  box-shadow: 0 0 10px rgba(168, 139, 255, 0.28);
+}
+
+.theme-accents .forerunner-subheading::after {
+  content: "";
+  position: absolute;
+  left: -2px;
+  top: calc(50% - 4px);
+  width: 8px;
+  height: 8px;
+  border-radius: var(--r-pill);
+  background: radial-gradient(circle at center, rgba(245, 215, 110, 0.95), rgba(90, 230, 200, 0.5));
+  box-shadow:
+    0 0 7px rgba(245, 215, 110, 0.4),
+    0 0 10px rgba(90, 230, 200, 0.24);
+}
+
+.theme-accents .forerunner-frame {
+  position: relative;
+  padding: 0.45rem 0.3rem;
+  border-radius: var(--r-2);
+  overflow: hidden;
+  border: 1px solid rgba(245, 215, 110, 0.2);
+  box-shadow:
+    0 0 0 1px rgba(168, 139, 255, 0.08) inset,
+    0 0 18px rgba(90, 230, 200, 0.08);
+  background:
+    repeating-linear-gradient(90deg,
+      rgba(245, 215, 110, 0.03) 0,
+      rgba(245, 215, 110, 0.03) 22px,
+      rgba(90, 230, 200, 0.03) 23px,
+      rgba(90, 230, 200, 0.03) 24px,
+      rgba(245, 215, 110, 0.03) 25px,
+      rgba(245, 215, 110, 0.03) 48px),
+    radial-gradient(480px 90px at 50% -10%, rgba(245, 215, 110, 0.13), transparent 66%);
+}
+
+.theme-accents .forerunner-frame>* {
+  position: relative;
+  z-index: 1;
+}
+
+.theme-accents .forerunner-frame::before,
+.theme-accents .forerunner-frame::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 14px;
+  pointer-events: none;
+  opacity: 0.88;
+  z-index: 2;
+}
+
+.theme-accents .forerunner-frame::before {
+  top: 0;
+  background:
+    linear-gradient(90deg, rgba(245, 215, 110, 0.64), transparent 18%) left top / 120px 2px no-repeat,
+    linear-gradient(90deg, transparent, rgba(90, 230, 200, 0.58)) right top / 120px 2px no-repeat;
+}
+
+.theme-accents .forerunner-frame::after {
+  bottom: 0;
+  background:
+    linear-gradient(90deg, rgba(168, 139, 255, 0.52), transparent 22%) left bottom / 96px 2px no-repeat,
+    linear-gradient(90deg, transparent, rgba(245, 215, 110, 0.52)) right bottom / 96px 2px no-repeat;
+}
+
+/* Terminal layer added by extras.js */
+.theme-accents.terminal-enhanced .terminal-main {
+  position: relative;
+}
+
+.theme-accents.terminal-enhanced .terminal-status {
+  position: relative;
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0 0 1.15rem;
+  padding: 0.46rem 0.56rem;
+  border-radius: var(--r-1);
+  border: 1px solid rgba(90, 230, 200, 0.3);
+  background:
+    linear-gradient(180deg, rgba(10, 16, 22, 0.86), rgba(8, 12, 18, 0.76)),
+    repeating-linear-gradient(0deg,
+      rgba(90, 230, 200, 0.04) 0,
+      rgba(90, 230, 200, 0.04) 1px,
+      rgba(0, 0, 0, 0) 1px,
+      rgba(0, 0, 0, 0) 6px);
+  box-shadow:
+    0 0 0 1px rgba(168, 139, 255, 0.1) inset,
+    0 0 14px rgba(90, 230, 200, 0.1);
+  overflow: hidden;
+}
+
+.theme-accents.terminal-enhanced .terminal-status::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: var(--separator-sweep);
+  transform: translateX(-130%);
+}
+
+.theme-accents.terminal-enhanced .terminal-chip,
+.theme-accents .state-badge {
+  line-height: 1.2;
+}
+
+.theme-accents.terminal-enhanced .terminal-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  padding: 0.2rem 0.44rem;
+  border-radius: var(--r-pill);
+  border: 1px solid rgba(90, 230, 200, 0.34);
+  background: rgba(6, 12, 18, 0.76);
+  color: rgba(235, 247, 255, 0.94);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.theme-accents.terminal-enhanced .terminal-chip::before {
+  content: "";
+  width: 0.38rem;
+  height: 0.38rem;
+  border-radius: var(--r-pill);
+  background: radial-gradient(circle at 35% 35%, rgba(255, 255, 255, 0.8), rgba(90, 230, 200, 0.94));
+  box-shadow:
+    0 0 5px rgba(90, 230, 200, 0.38),
+    0 0 10px rgba(90, 230, 200, 0.18);
+}
+
+.theme-accents.terminal-enhanced .terminal-panel {
+  border-color: rgba(90, 230, 200, 0.3);
+  background:
+    linear-gradient(180deg, rgba(14, 20, 28, 0.94), rgba(10, 14, 22, 0.88)),
+    repeating-linear-gradient(0deg,
+      rgba(90, 230, 200, 0.03) 0,
+      rgba(90, 230, 200, 0.03) 1px,
+      rgba(0, 0, 0, 0) 1px,
+      rgba(0, 0, 0, 0) 6px);
+  box-shadow:
+    0 14px 30px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(90, 230, 200, 0.12) inset;
+}
+
+.theme-accents.terminal-enhanced .terminal-tag {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 0 0.72rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--r-0);
+  border: 1px solid rgba(245, 215, 110, 0.26);
+  background: rgba(245, 215, 110, 0.08);
+  color: rgba(245, 215, 110, 0.92);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.theme-accents.terminal-enhanced .terminal-caret {
+  display: inline-block;
+  width: 0.5ch;
+  height: 1.05em;
+  margin-left: 0.24rem;
+  border-radius: 2px;
+  vertical-align: -0.14em;
+  background: linear-gradient(180deg, rgba(90, 230, 200, 0.95), rgba(245, 215, 110, 0.88));
+  box-shadow:
+    0 0 6px rgba(90, 230, 200, 0.24),
+    0 0 10px rgba(245, 215, 110, 0.2);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .forerunner-heading {
+    overflow: hidden;
+  }
+
+  .forerunner-heading::before {
+    animation: forerunnerSweep 5s linear infinite;
+  }
+
+  .forerunner-separator::before {
+    animation: forerunnerSeparatorPulse 3.8s ease-in-out infinite;
+  }
+
+  .forerunner-separator::after {
+    animation: forerunnerSweepLine 8s linear infinite;
+  }
+
+  .theme-accents .forerunner-title::before,
+  .theme-accents .forerunner-title::after {
+    animation: forerunnerGlyphPulse 3s ease-in-out infinite alternate;
+  }
+
+  .theme-accents .forerunner-frame {
+    animation: forerunnerRuneDrift 14s linear infinite;
+    background-size: 140px 100%, auto;
+  }
+
+  .theme-accents.terminal-enhanced .terminal-status::after {
+    animation: terminalStatusSweep 6s linear infinite;
+  }
+
+  .theme-accents.terminal-enhanced .terminal-panel {
+    animation: terminalPanelDrift 12s linear infinite;
+    background-size: auto, 100% 12px;
+  }
+
+  .theme-accents.terminal-enhanced .terminal-chip {
+    animation: terminalChipPulse 4.6s ease-in-out infinite alternate;
+  }
+
+  .theme-accents.terminal-enhanced .terminal-chip:nth-child(2) {
+    animation-delay: 0.8s;
+  }
+
+  .theme-accents.terminal-enhanced .terminal-chip:nth-child(3) {
+    animation-delay: 1.5s;
+  }
+
+  .theme-accents.terminal-enhanced .terminal-caret {
+    animation: terminalCaretBlink 1.15s steps(1, end) infinite;
+  }
+}
+
+@media (max-width: 640px) {
+  .theme-accents .forerunner-subheading {
+    padding-left: 0.82rem;
+  }
+
+  .theme-accents.terminal-enhanced .terminal-status {
+    width: 100%;
+  }
+
+  .theme-accents.terminal-enhanced .terminal-chip {
+    font-size: 0.63rem;
+    letter-spacing: 0.06em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .forerunner-separator::after {
+    display: none;
+  }
+
+  .forerunner-separator {
+    opacity: 0.72;
+  }
+
+  .theme-accents.terminal-enhanced .terminal-status::after,
+  .theme-accents.terminal-enhanced .terminal-panel,
+  .theme-accents.terminal-enhanced .terminal-chip,
+  .theme-accents.terminal-enhanced .terminal-caret {
+    animation: none !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+
+  .theme-accents .card::before,
+  .theme-accents .card::after,
+  .theme-accents .forerunner-frame::before,
+  .theme-accents .forerunner-frame::after {
+    opacity: 0.6;
+  }
+}
+
+html.theme-minimal .theme-accents .card::before,
+html.theme-minimal .theme-accents .card::after,
+body.theme-minimal.theme-accents .card::before,
+body.theme-minimal.theme-accents .card::after {
+  display: none;
+}
+
+html.theme-minimal .theme-accents .forerunner-title::before,
+html.theme-minimal .theme-accents .forerunner-title::after,
+body.theme-minimal.theme-accents .forerunner-title::before,
+body.theme-minimal.theme-accents .forerunner-title::after {
+  display: none;
+}
+
+@keyframes forerunnerSweep {
+  0% {
+    background-position: 0 0, 0 0, 0 0;
+  }
+
+  100% {
+    background-position: 140px 0, -120px 0, 0 0;
+  }
+}
+
+@keyframes forerunnerSweepLine {
+  from {
+    transform: translateX(-120%);
+  }
+
+  to {
+    transform: translateX(120%);
+  }
+}
+
+@keyframes forerunnerSeparatorPulse {
+
+  0%,
+  100% {
+    box-shadow:
+      0 0 8px rgba(255, 210, 130, 0.45),
+      0 0 12px rgba(168, 139, 255, 0.3),
+      0 0 16px rgba(90, 230, 200, 0.18);
+  }
+
+  50% {
+    box-shadow:
+      0 0 10px rgba(255, 210, 130, 0.62),
+      0 0 16px rgba(168, 139, 255, 0.4),
+      0 0 22px rgba(90, 230, 200, 0.24);
+  }
+}
+
+@keyframes forerunnerGlyphPulse {
+  from {
+    opacity: 0.78;
+    filter: saturate(100%);
+  }
+
+  to {
+    opacity: 1;
+    filter: saturate(126%);
+  }
+}
+
+@keyframes forerunnerRuneDrift {
+  0% {
+    background-position: 0 0, center top;
+  }
+
+  100% {
+    background-position: 140px 0, center top;
+  }
+}
+
+@keyframes terminalStatusSweep {
+  from {
+    transform: translateX(-130%);
+  }
+
+  to {
+    transform: translateX(130%);
+  }
+}
+
+@keyframes terminalPanelDrift {
+  0% {
+    background-position: 0 0, 0 0;
+  }
+
+  100% {
+    background-position: 0 0, 0 24px;
+  }
+}
+
+@keyframes terminalChipPulse {
+  from {
+    border-color: rgba(90, 230, 200, 0.34);
+    box-shadow: 0 0 0 rgba(90, 230, 200, 0);
+  }
+
+  to {
+    border-color: rgba(245, 215, 110, 0.42);
+    box-shadow: 0 0 6px rgba(90, 230, 200, 0.14);
+  }
+}
+
+@keyframes terminalCaretBlink {
+
+  0%,
+  45% {
+    opacity: 1;
+  }
+
+  46%,
+  100% {
+    opacity: 0;
+  }
+}

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Kazumi7884</title>
+    <link>https://kazumi7884.co.uk/index.html</link>
+    <description>Latest published posts and updates.</description>
+    <lastBuildDate>2026-04-14</lastBuildDate>
+    <item>
+      <title>C# Lesson 1</title>
+      <link>https://kazumi7884.co.uk/learning/c-sharp/posts/c-sharp-lesson-1.html</link>
+      <guid>https://kazumi7884.co.uk/learning/c-sharp/posts/c-sharp-lesson-1.html</guid>
+      <description>Early C# lesson notes and key takeaways.</description>
+      <pubDate>2026-02-14</pubDate>
+    </item>
+    <item>
+      <title>C# Lesson 2</title>
+      <link>https://kazumi7884.co.uk/learning/c-sharp/posts/c-sharp-lesson-2.html</link>
+      <guid>https://kazumi7884.co.uk/learning/c-sharp/posts/c-sharp-lesson-2.html</guid>
+      <description>Follow-on C# lesson notes and examples.</description>
+      <pubDate>2026-02-14</pubDate>
+    </item>
+    <item>
+      <title>Steam visualisation</title>
+      <link>https://kazumi7884.co.uk/personal/misc-blogs/posts/steam-viz.html</link>
+      <guid>https://kazumi7884.co.uk/personal/misc-blogs/posts/steam-viz.html</guid>
+      <description>A longer misc blog post around Steam game data visualisation.</description>
+      <pubDate>2026-02-14</pubDate>
+    </item>
+    <item>
+      <title>Review 1</title>
+      <link>https://kazumi7884.co.uk/personal/reviews/posts/review-1.html</link>
+      <guid>https://kazumi7884.co.uk/personal/reviews/posts/review-1.html</guid>
+      <description>A structured review page for personal media reviews.</description>
+      <pubDate>2026-02-14</pubDate>
+    </item>
+    <item>
+      <title>Review 2</title>
+      <link>https://kazumi7884.co.uk/personal/reviews/posts/review-2.html</link>
+      <guid>https://kazumi7884.co.uk/personal/reviews/posts/review-2.html</guid>
+      <description>A second review page for personal media reviews.</description>
+      <pubDate>2026-02-14</pubDate>
+    </item>
+    <item>
+      <title>Misc Blog 3</title>
+      <link>https://kazumi7884.co.uk/personal/misc-blogs/posts/misc-blog-3.html</link>
+      <guid>https://kazumi7884.co.uk/personal/misc-blogs/posts/misc-blog-3.html</guid>
+      <description>A return to the site and uploading progress.</description>
+      <pubDate>2026-02-03</pubDate>
+    </item>
+    <item>
+      <title>Misc Blog 2</title>
+      <link>https://kazumi7884.co.uk/personal/misc-blogs/posts/misc-blog-2.html</link>
+      <guid>https://kazumi7884.co.uk/personal/misc-blogs/posts/misc-blog-2.html</guid>
+      <description>Work-in-progress misc blog slot reserved for a future personal post.</description>
+      <pubDate>2026-02-01</pubDate>
+    </item>
+    <item>
+      <title>Misc Blog 1</title>
+      <link>https://kazumi7884.co.uk/personal/misc-blogs/posts/misc-blog-1.html</link>
+      <guid>https://kazumi7884.co.uk/personal/misc-blogs/posts/misc-blog-1.html</guid>
+      <description>Welcome post for the misc blog section.</description>
+      <pubDate>2026-01-31</pubDate>
+    </item>
+    <item>
+      <title>Blog 1: The Console Apps Overview and Examples</title>
+      <link>https://kazumi7884.co.uk/learning/c-sharp/posts/c-sharp-blog-1.html</link>
+      <guid>https://kazumi7884.co.uk/learning/c-sharp/posts/c-sharp-blog-1.html</guid>
+      <description>Hello World, calculator basics, if statements, and switch statements.</description>
+      <pubDate>2026-01-05</pubDate>
+    </item>
+  </channel>
+</rss>

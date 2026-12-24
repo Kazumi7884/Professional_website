@@ -1,0 +1,32 @@
+/* maintenance.css
+   Page-specific layout for maintenance screen.
+   Uses global tokens from tokens.css.
+*/
+
+body {
+  min-height: 100vh;
+}
+
+main.container {
+  min-height: calc(100vh - var(--nav-h));
+  display: grid;
+  place-items: center;
+  padding-top: var(--s-6);
+}
+
+main.container .section {
+  width: min(100%, 46rem);
+  margin: 0;
+}
+
+main.container .section .card {
+  text-align: center;
+}
+
+main.container .section .section-title {
+  text-align: center;
+}
+
+main.container .section .last-updated {
+  text-align: center;
+}

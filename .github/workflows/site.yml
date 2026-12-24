@@ -28,6 +28,15 @@ jobs:
           cache: pip
       - name: Install build dependencies
         run: python -m pip install -r requirements.txt
+      - name: Build and verify complete public website
+        run: |
+          python website/build.py check
+          python -m unittest discover -s website -p "test_*.py" -v
+          python website/build.py package
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: public-website-${{ matrix.os }}
+          path: deploy/website-upload.zip
       - name: Build and validate every page
         run: python tools/site.py check
       - name: Content and authoring regression tests

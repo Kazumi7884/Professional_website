@@ -1,0 +1,146 @@
+<main class="container" id="main-content">      <!-- v9:breadcrumbs:start -->
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><span>Pages</span></li>
+          <li><a href="/learning/index.html">Learning</a></li>
+          <li><a href="/learning/c-sharp/index.html">C#</a></li>
+          <li><span>Posts</span></li>
+          <li aria-current="page"><span>Csharp Blog1</span></li>
+        </ol>
+      </nav>
+      <!-- v9:breadcrumbs:end -->      <article aria-labelledby="post-title" class="post">
+        <header class="page-header post-header">
+          <p class="post-meta">10/05/24</p>
+          <h1 id="post-title">
+            Blog 1: The Console Apps Overview and Examples
+          </h1>        <!-- v9:page-meta:start -->
+        <div class="page-meta status-rail cluster" role="list" aria-label="Page badges">
+          <span class="state-badge" role="listitem">Status: <span data-page-status>WIP</span></span>
+          <span class="state-badge" role="listitem">Difficulty: <span data-page-difficulty>Intermediate</span></span>
+          <span class="state-badge" role="listitem">Type: <span data-page-type>Post</span></span>
+          <span class="state-badge" role="listitem">Updated: <time datetime="2026-01-05">January 05, 2026</time></span>
+          <span class="state-badge" role="listitem">Estimated time: <span data-estimated-time>8 min</span></span>
+        </div>
+        <p class="muted mini-summary">Mini-summary: Hello World, calculator basics, if statements, and switch statements.</p>
+        <p class="muted who-for"><strong>Who is this for:</strong> Beginner to intermediate learners.</p>
+        <!-- v9:page-meta:end -->        <p class="muted mt-8 last-updated">Last updated: January 05, 2026</p>
+      </header>
+      <!-- v9:content-scaffold:start -->
+      <article class="section section-panel prose standard-block" aria-label="Post content wrapper">
+        <h2 id="key-takeaways-title">Key takeaways</h2>
+        <ul>
+          <li>Main lesson from this post</li>
+          <li>One pitfall to avoid</li>
+          <li>One practical next action</li>
+        </ul>
+      </article>
+      <section class="section section-panel standard-block" id="series-navigation" aria-labelledby="series-navigation-title">
+        <h2 id="series-navigation-title">Series navigation</h2>
+        <div class="cluster series-nav" role="list">
+          <a class="btn btn-ghost" role="listitem" href="/learning/index.html">Previous</a>
+          <a class="btn btn-ghost" role="listitem" href="/projects/index.html">Next</a>
+        </div>
+      </section>
+      <section class="section section-panel standard-block" id="related-content" aria-labelledby="related-content-title">
+        <h2 id="related-content-title">Related content</h2>
+        <div class="card-grid" data-related-posts data-count="3"></div>
+      </section>
+      <!-- v9:content-scaffold:end -->
+        <section aria-label="Blog content" class="content-section section">
+          <h2>What is a "Console" App and Why Use It?</h2>
+          <p>
+            Console apps are applications that make use of the Windows Terminal.
+            This can be a Command Prompt, PowerShell Terminal, DOS interface, or
+            other similar programs. They are particularly useful for tasks
+            requiring text-based interaction or automation, such as system
+            administration, data processing, and testing.
+          </p>
+          <p>
+            Developers often use console apps for prototyping, debugging, and
+            learning purposes. They provide a lightweight and straightforward
+            environment for experimenting with code snippets or implementing
+            simple utilities.
+          </p>
+          <h2>How I've Incorporated This:</h2>
+          <p>
+            In my recent project, I utilized console apps to automate repetitive
+            tasks in data analysis. By leveraging the simplicity and flexibility
+            of console-based interfaces, I streamlined data processing
+            workflows, reducing manual effort and increasing productivity. By
+            utilising the console windows I've been able to create basic outputs
+            for my needs, these windows can come from different files but
+            typically on a Windows install will default to a Command Prompt or a
+            CMD window, although PowerShell is also used.
+          </p>
+
+          <figure class="content-section">
+            <picture>
+              <source
+                srcset="/assets/images/csharp/blog-1/console-output-example.webp"
+                type="image/webp"
+              />
+              <img decoding="async"
+                src="/assets/images/csharp/blog-1/console-output-example.png"
+                alt="Example of console output from a basic command-line program."
+                loading="lazy"
+                width="1152"
+                height="648"
+              />
+            </picture>
+            <figcaption class="muted">
+              Example console output (from my C# learning notes).
+            </figcaption>
+          </figure>
+
+          <p>
+            The following is an example code using a batch file which will
+            perform basic Windows repairs.
+          </p>
+          <pre><code>@echo off
+
+rem this is system file check
+rem pause pauses the program to make you put a keystroke in to continue
+rem like how you pause and unpause a game
+sfc /scannow
+pause
+
+rem this is deployment image servicing and management
+rem basically does an online check with microsofts database
+DISM /Online /Cleanup-Image /CheckHealth
+DISM /Online /Cleanup-Image /ScanHealth
+DISM /Online /Cleanup-Image /RestoreHealth
+pause
+
+rem chkdsk is check disk
+rem delete until it matches the drives you have
+chkdsk /f /b /perf /scan c:
+pause
+
+rem this defrags all hdd's you have at normal priority instead of low thanks to /c and /h
+defrag /c /u /v /x /h
+pause
+cleanmgr.exe /autoclean
+cleanmgr.exe /d c /verylowdisk
+
+exit
+rem exit exits the program
+rem v2.0 - added defrag capability
+rem v3.0 added disk cleanup capability
+</code></pre>
+          <p>
+            By using this, Windows is using SFC which is a System File Check,
+            DISM which is Deployment Image Servicing and Management and CHKDSK
+            which is a Check Disk. SFC scans the current Windows system for
+            corrupted files and then download and replace any files found to be
+            corrupted.
+          </p>
+        </section>
+        <nav aria-label="Post navigation" class="post-nav">
+          <a class="nav-link" href="/learning/c-sharp/index.html"
+            >Back to C#</a
+          >
+        </nav>
+      </article>      <!-- include: footer-01 -->
+
+</main>

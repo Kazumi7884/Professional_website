@@ -1,0 +1,658 @@
+{
+  "404.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-01",
+    "document_close": "document-close-01"
+  },
+  "about.html": {
+    "document": "document-02",
+    "head_open": "head-open-02",
+    "body_open": "body-open-02",
+    "before_main": "before-main-02",
+    "after_main": "after-main-02",
+    "document_close": "document-close-02"
+  },
+  "changelog.html": {
+    "document": "document-01",
+    "head_open": "head-open-03",
+    "body_open": "body-open-01",
+    "before_main": "before-main-03",
+    "after_main": "after-main-03",
+    "document_close": "document-close-03"
+  },
+  "glossary.html": {
+    "document": "document-01",
+    "head_open": "head-open-03",
+    "body_open": "body-open-01",
+    "before_main": "before-main-03",
+    "after_main": "after-main-03",
+    "document_close": "document-close-03"
+  },
+  "index.html": {
+    "document": "document-03",
+    "head_open": "head-open-02",
+    "body_open": "body-open-03",
+    "before_main": "before-main-04",
+    "after_main": "after-main-04",
+    "document_close": "document-close-02"
+  },
+  "learning/angular/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/angular/projects/task-board.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/asp-net/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/asp-net/projects/portfolio-api.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/bash/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/bash/projects/log-grep-toolkit.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/bash/resources/linux-basics.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/c-sharp/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/c-sharp/posts/c-sharp-blog-1.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/c-sharp/posts/c-sharp-lesson-1.html": {
+    "document": "document-01",
+    "head_open": "head-open-04",
+    "body_open": "body-open-04",
+    "before_main": "before-main-06",
+    "after_main": "after-main-06",
+    "document_close": "document-close-04"
+  },
+  "learning/c-sharp/posts/c-sharp-lesson-2.html": {
+    "document": "document-01",
+    "head_open": "head-open-04",
+    "body_open": "body-open-04",
+    "before_main": "before-main-06",
+    "after_main": "after-main-06",
+    "document_close": "document-close-04"
+  },
+  "learning/c-sharp/posts/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-05",
+    "body_open": "body-open-05",
+    "before_main": "before-main-07",
+    "after_main": "after-main-07",
+    "document_close": "document-close-03"
+  },
+  "learning/c-sharp/projects/console-habit-tracker.html": {
+    "document": "document-01",
+    "head_open": "head-open-05",
+    "body_open": "body-open-05",
+    "before_main": "before-main-08",
+    "after_main": "after-main-08",
+    "document_close": "document-close-03"
+  },
+  "learning/css/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/css/projects/responsive-layout-pack.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/cybersecurity/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/cybersecurity/resources/ethical-hacking.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/data-analytics/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/data-analytics/resources/data-visualisation.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/data-analytics/resources/r-studio.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/frameworks-overview.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-06",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/html/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/html/projects/accessible-landing-page.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/javascript/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/javascript/projects/site-search-enhancements.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/languages-overview.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-06",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/powershell/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/powershell/projects/software-inventory.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/powershell/resources/windows-scripting.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/python/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/python/projects/pc-metrics-logger.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/r/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/r/projects/study-dashboard.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/react/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/react/projects/component-library.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/react/resources/advanced-patterns.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/react/resources/context-api.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/react/resources/next-js.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/react/resources/react-query.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/react/resources/redux.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/react/resources/tailwind.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/ruby/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/ruby/projects/cli-log-parser.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/ruby-on-rails/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/ruby-on-rails/projects/rails-blog-app.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/software-development/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-06",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/sql/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "learning/sql/projects/portfolio-schema.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "maintenance.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-01",
+    "document_close": "document-close-03"
+  },
+  "personal/anime-dashboard.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-07",
+    "before_main": "before-main-03",
+    "after_main": "after-main-09",
+    "document_close": "document-close-03"
+  },
+  "personal/game-visualisations.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-01"
+  },
+  "personal/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "personal/misc-blogs/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "personal/misc-blogs/posts/misc-blog-1.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-01"
+  },
+  "personal/misc-blogs/posts/misc-blog-2.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-01"
+  },
+  "personal/misc-blogs/posts/misc-blog-3.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-01"
+  },
+  "personal/misc-blogs/posts/steam-viz.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-01"
+  },
+  "personal/reviews/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "personal/reviews/posts/review-1.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-01"
+  },
+  "personal/reviews/posts/review-2.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-01"
+  },
+  "personal-updates.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-10",
+    "document_close": "document-close-03"
+  },
+  "phasmophobia/cursed-possessions.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-11",
+    "document_close": "document-close-03"
+  },
+  "phasmophobia/general-info.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-11",
+    "document_close": "document-close-03"
+  },
+  "phasmophobia/ghosts.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-11",
+    "document_close": "document-close-03"
+  },
+  "phasmophobia/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-11",
+    "document_close": "document-close-03"
+  },
+  "phasmophobia/items.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-11",
+    "document_close": "document-close-03"
+  },
+  "phasmophobia/map.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-11",
+    "document_close": "document-close-03"
+  },
+  "phasmophobia/maps.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-11",
+    "document_close": "document-close-03"
+  },
+  "projects/index.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "resources.html": {
+    "document": "document-01",
+    "head_open": "head-open-03",
+    "body_open": "body-open-01",
+    "before_main": "before-main-03",
+    "after_main": "after-main-03",
+    "document_close": "document-close-03"
+  },
+  "roadmap.html": {
+    "document": "document-01",
+    "head_open": "head-open-03",
+    "body_open": "body-open-01",
+    "before_main": "before-main-03",
+    "after_main": "after-main-03",
+    "document_close": "document-close-03"
+  },
+  "search.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-01",
+    "after_main": "after-main-05",
+    "document_close": "document-close-03"
+  },
+  "setup.html": {
+    "document": "document-01",
+    "head_open": "head-open-01",
+    "body_open": "body-open-01",
+    "before_main": "before-main-05",
+    "after_main": "after-main-01",
+    "document_close": "document-close-03"
+  },
+  "sitemap.html": {
+    "document": "document-01",
+    "head_open": "head-open-03",
+    "body_open": "body-open-01",
+    "before_main": "before-main-03",
+    "after_main": "after-main-03",
+    "document_close": "document-close-03"
+  },
+  "skills-matrix.html": {
+    "document": "document-01",
+    "head_open": "head-open-03",
+    "body_open": "body-open-01",
+    "before_main": "before-main-03",
+    "after_main": "after-main-03",
+    "document_close": "document-close-03"
+  },
+  "start-here.html": {
+    "document": "document-01",
+    "head_open": "head-open-03",
+    "body_open": "body-open-01",
+    "before_main": "before-main-03",
+    "after_main": "after-main-03",
+    "document_close": "document-close-03"
+  }
+}
