@@ -21,6 +21,8 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = Path(__file__).resolve().parent
+RASTER_FORMATS = {'.png': 'PNG', '.webp': 'WEBP', '.jpg': 'JPEG', '.jpeg': 'JPEG',
+                  '.gif': 'GIF', '.ico': 'ICO', '.avif': 'AVIF', '.bmp': 'BMP'}
 SUBJECT_GROUPS = [
     ("Web foundations", [
         ("html", "HTML", "Structure accessible pages and documents."),
@@ -76,9 +78,9 @@ def validate_public_assets(directory):
 def prepare_images(staging):
     images = staging / 'assets/images'
     for path in sorted(images.rglob('*.webp')):
-        with Image.open(path) as current:
+        with Image.open(path, formats=['WEBP']) as current:
             png = path.with_suffix('.png')
-            with Image.open(png if png.is_file() else path) as source:
+            with Image.open(png if png.is_file() else path, formats=['PNG'] if png.is_file() else ['WEBP']) as source:
                 if png.is_file() and source.size == current.size:
                     encoded = BytesIO()
                     source.save(encoded, format='WEBP', lossless=True, method=6)
@@ -201,8 +203,9 @@ def render_markdown(body):
             tag["loading"] = "lazy"
             tag["decoding"] = "async"
             candidate = ROOT / "static" / url.lstrip("/")
-            if candidate.is_file() and candidate.resolve().is_relative_to((ROOT / "static").resolve()):
-                with Image.open(candidate) as image:
+            fmt = RASTER_FORMATS.get(candidate.suffix.lower())
+            if fmt and candidate.is_file() and candidate.resolve().is_relative_to((ROOT / "static").resolve()):
+                with Image.open(candidate, formats=[fmt]) as image:
                     tag["width"], tag["height"] = image.size
     for block in soup.select("pre"):
         # Horizontally scrollable code must also be reachable without a mouse.

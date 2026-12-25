@@ -17,6 +17,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'dist'
+RASTER_FORMATS = {'.png': 'PNG', '.webp': 'WEBP', '.jpg': 'JPEG', '.jpeg': 'JPEG', '.ico': 'ICO'}
 
 
 def run():
@@ -145,10 +146,10 @@ def run():
     for source in (OUT/'assets/images').rglob('*'):
         if source.suffix.lower() in ('.png','.webp','.jpg','.jpeg'):
             try:
-                with Image.open(source) as image:image.verify()
+                with Image.open(source, formats=[RASTER_FORMATS[source.suffix.lower()]]) as image:image.verify()
             except Exception as exc:extra.append(f'Invalid image {source.relative_to(OUT)}: {exc}')
     try:
-        with Image.open(OUT/'favicon.ico') as image:image.verify()
+        with Image.open(OUT/'favicon.ico', formats=['ICO']) as image:image.verify()
     except Exception as exc:extra.append(f'Invalid favicon: {exc}')
     for name in ('index.xml','sitemap.xml'):
         try:ET.parse(OUT/name)
