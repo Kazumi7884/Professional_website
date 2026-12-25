@@ -28,15 +28,27 @@ jobs:
           cache: pip
       - name: Install build dependencies
         run: python -m pip install -r requirements.txt
+      - name: Require PHP CLI for counter regression tests
+        if: matrix.os == 'linux'
+        run: php --version
+      - name: Build and verify complete public website
+        run: |
+          python website/build.py check
+          python -m unittest discover -s website -p "test_*.py" -v
+          python website/build.py package
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: public-website-${{ matrix.os }}
+          path: deploy/website-upload.zip
       - name: Build and validate every page
         run: python tools/site.py check
       - name: Content and authoring regression tests
         run: python -m unittest discover -s tests -v
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
-          node-version: '22'
+          node-version: '22.22.2'
       - name: Install isolated runtime test helper
-        run: npm install --prefix .cache/runtime-tests jsdom@26.1.0 --ignore-scripts --no-audit --no-fund
+        run: npm install --prefix .cache/runtime-tests jsdom@31.3.0 --ignore-scripts --no-audit --no-fund
       - name: JavaScript syntax gates
         run: |
           node --check assets/js/theme-init.js
@@ -45,6 +57,8 @@ jobs:
           node --check assets/js/reader.js
           node --check static/sw.js
           node --check tests/runtime.cjs
+      - name: Canonical website heading security regression
+        run: node website/toc.test.cjs
       - name: Menu, theme, filter and search behaviour
         run: node tests/runtime.cjs
       - name: Package the verified public files
@@ -68,10 +82,13 @@ jobs:
         run: python successor/package.py
       - name: Install isolated security scanners
         run: python -m pip install -r requirements-security.txt
-      - name: Dependency advisories and public credential gate
-        run: |
-          python -m pip_audit -r requirements.txt --progress-spinner=off
-          python scripts/security_scan.py
+      - name: Public credential scanner regression
+        run: python scripts/test_security_scan.py -v
+      - name: Public credential gate
+        run: python scripts/security_scan.py
+      - name: Dependency advisories gate
+        if: success() || failure()
+        run: python -m pip_audit -r requirements.txt --progress-spinner=off
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: successor-${{ matrix.os }}

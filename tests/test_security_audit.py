@@ -5,6 +5,9 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
+from bs4 import BeautifulSoup
+from PIL import Image, UnidentifiedImageError
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -60,6 +63,65 @@ class AssetConfinement(unittest.TestCase):
             (root / 'images/example.webp').write_bytes(b'public image')
             with patch.object(successor, 'ROOT', root):
                 successor.validate_public_assets(root / 'images')
+
+
+class LocalImageBoundary(unittest.TestCase):
+    def setUp(self):
+        self.temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temporary.cleanup)
+        self.root = Path(self.temporary.name)
+        self.static = self.root / 'static'
+        self.static.mkdir()
+        self.private = self.root / 'private.png'
+        Image.new('RGB', (13, 17)).save(self.private)
+
+    def render_legacy(self, src):
+        with patch.object(legacy, 'ROOT', self.root):
+            result = legacy.optimise_html(f'<main><img src="{src}" alt="fixture"></main>', '/page/', {})
+        return BeautifulSoup(result, 'html.parser').img
+
+    def test_parent_traversal_never_opens_out_of_tree_raster(self):
+        # The original builder reads the private fixture's 13x17 dimensions.
+        with patch.object(legacy.Image, 'open', wraps=Image.open) as decoder:
+            img = self.render_legacy('../private.png')
+            decoder.assert_not_called()
+        self.assertEqual((img['width'], img['height']), ('225', '320'))
+
+    def test_percent_encoded_traversal_and_symlink_never_open_decoder(self):
+        with patch.object(legacy.Image, 'open', wraps=Image.open) as decoder:
+            self.render_legacy('%2e%2e/private.png')
+            decoder.assert_not_called()
+        try:
+            (self.static / 'link.png').symlink_to(self.private)
+        except OSError:
+            self.skipTest('Symlinks unavailable on this account')
+        with patch.object(legacy.Image, 'open', wraps=Image.open) as decoder:
+            self.render_legacy('/link.png')
+            decoder.assert_not_called()
+
+    def test_existing_public_image_dimensions_remain_exact(self):
+        for filename, fmt in [('visible.png', 'PNG'), ('visible.webp', 'WEBP'), ('visible.jpg', 'JPEG')]:
+            with self.subTest(filename=filename):
+                Image.new('RGB', (31, 19)).save(self.static / filename, format=fmt)
+                img = self.render_legacy('/' + filename)
+                self.assertEqual((img['width'], img['height']), ('31', '19'))
+
+    def test_mislabeled_tiff_is_not_decoded_as_legacy_png(self):
+        Image.new('RGB', (8, 8)).save(self.static / 'mislabeled.png', format='TIFF')
+        with self.assertRaises(UnidentifiedImageError):
+            self.render_legacy('/mislabeled.png')
+
+    def test_successor_mislabeled_webp_is_rejected(self):
+        staging = self.root / 'stage'
+        (staging / 'assets/images').mkdir(parents=True)
+        Image.new('RGB', (16, 12)).save(staging / 'assets/images/mislabeled.webp', format='PNG')
+        with self.assertRaises(UnidentifiedImageError):
+            successor.prepare_images(staging)
+
+    def test_successor_mislabeled_markdown_image_is_rejected(self):
+        Image.new('RGB', (8, 8)).save(self.static / 'mislabeled.png', format='TIFF')
+        with patch.object(successor, 'ROOT', self.root), self.assertRaises(UnidentifiedImageError):
+            successor.render_markdown('![fixture](/mislabeled.png)')
 
 
 class OutboundMAL(unittest.TestCase):

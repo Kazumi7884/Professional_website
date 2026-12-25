@@ -1,0 +1,434 @@
+{
+  "csharp": [
+    {
+      "id": "post-csharp-lesson-1",
+      "kind": "post",
+      "owner_topic": "c-sharp",
+      "title": "C# Lesson 1",
+      "summary": "Early C# lesson notes and key takeaways.",
+      "canonical_path": "/learning/c-sharp/posts/c-sharp-lesson-1.html",
+      "href": "/learning/c-sharp/posts/c-sharp-lesson-1.html",
+      "nav_group": "none",
+      "nav_label": "C# Lesson 1",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "path": "/index.html"
+        },
+        {
+          "label": "Learning",
+          "path": "/learning/index.html"
+        },
+        {
+          "label": "C#",
+          "path": "/learning/c-sharp/index.html"
+        },
+        {
+          "label": "Posts",
+          "path": "/learning/c-sharp/posts/index.html"
+        },
+        {
+          "label": "C# Lesson 1",
+          "path": "/learning/c-sharp/posts/c-sharp-lesson-1.html"
+        }
+      ],
+      "related_ids": [
+        "topic-c-sharp",
+        "csharp-posts-home"
+      ],
+      "searchable": true,
+      "indexable": true,
+      "feed": true,
+      "protected": true,
+      "updated": "2026-02-14",
+      "tags": [
+        "c#"
+      ],
+      "section": "posts",
+      "hub_group": null,
+      "post_group": "csharp",
+      "order": 2,
+      "url": "https://kazumi7884.co.uk/learning/c-sharp/posts/c-sharp-lesson-1.html"
+    },
+    {
+      "id": "post-csharp-lesson-2",
+      "kind": "post",
+      "owner_topic": "c-sharp",
+      "title": "C# Lesson 2",
+      "summary": "Follow-on C# lesson notes and examples.",
+      "canonical_path": "/learning/c-sharp/posts/c-sharp-lesson-2.html",
+      "href": "/learning/c-sharp/posts/c-sharp-lesson-2.html",
+      "nav_group": "none",
+      "nav_label": "C# Lesson 2",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "path": "/index.html"
+        },
+        {
+          "label": "Learning",
+          "path": "/learning/index.html"
+        },
+        {
+          "label": "C#",
+          "path": "/learning/c-sharp/index.html"
+        },
+        {
+          "label": "Posts",
+          "path": "/learning/c-sharp/posts/index.html"
+        },
+        {
+          "label": "C# Lesson 2",
+          "path": "/learning/c-sharp/posts/c-sharp-lesson-2.html"
+        }
+      ],
+      "related_ids": [
+        "topic-c-sharp",
+        "csharp-posts-home"
+      ],
+      "searchable": true,
+      "indexable": true,
+      "feed": true,
+      "protected": true,
+      "updated": "2026-02-14",
+      "tags": [
+        "c#"
+      ],
+      "section": "posts",
+      "hub_group": null,
+      "post_group": "csharp",
+      "order": 3,
+      "url": "https://kazumi7884.co.uk/learning/c-sharp/posts/c-sharp-lesson-2.html"
+    },
+    {
+      "id": "post-csharp-blog-1",
+      "kind": "post",
+      "owner_topic": "c-sharp",
+      "title": "Blog 1: The Console Apps Overview and Examples",
+      "summary": "Hello World, calculator basics, if statements, and switch statements.",
+      "canonical_path": "/learning/c-sharp/posts/c-sharp-blog-1.html",
+      "href": "/learning/c-sharp/posts/c-sharp-blog-1.html",
+      "nav_group": "none",
+      "nav_label": "Blog 1: The Console Apps Overview and Examples",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "path": "/index.html"
+        },
+        {
+          "label": "Learning",
+          "path": "/learning/index.html"
+        },
+        {
+          "label": "C#",
+          "path": "/learning/c-sharp/index.html"
+        },
+        {
+          "label": "Posts",
+          "path": "/learning/c-sharp/posts/index.html"
+        },
+        {
+          "label": "Blog 1: The Console Apps Overview and Examples",
+          "path": "/learning/c-sharp/posts/c-sharp-blog-1.html"
+        }
+      ],
+      "related_ids": [
+        "topic-c-sharp",
+        "csharp-posts-home"
+      ],
+      "searchable": true,
+      "indexable": true,
+      "feed": true,
+      "protected": true,
+      "updated": "2026-01-05",
+      "tags": [
+        "c#"
+      ],
+      "section": "posts",
+      "hub_group": null,
+      "post_group": "csharp",
+      "order": 1,
+      "url": "https://kazumi7884.co.uk/learning/c-sharp/posts/c-sharp-blog-1.html"
+    }
+  ],
+  "miscblogs": [
+    {
+      "id": "post-personal-steam-viz",
+      "kind": "post",
+      "owner_topic": "personal",
+      "title": "Steam visualisation",
+      "summary": "A longer misc blog post around Steam game data visualisation.",
+      "canonical_path": "/personal/misc-blogs/posts/steam-viz.html",
+      "href": "/personal/misc-blogs/posts/steam-viz.html",
+      "nav_group": "none",
+      "nav_label": "Steam visualisation",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "path": "/index.html"
+        },
+        {
+          "label": "Personal",
+          "path": "/personal/index.html"
+        },
+        {
+          "label": "Misc blogs",
+          "path": "/personal/misc-blogs/index.html"
+        },
+        {
+          "label": "Steam visualisation",
+          "path": "/personal/misc-blogs/posts/steam-viz.html"
+        }
+      ],
+      "related_ids": [
+        "personal-misc-blogs-home"
+      ],
+      "searchable": true,
+      "indexable": true,
+      "feed": true,
+      "protected": true,
+      "updated": "2026-02-14",
+      "tags": [
+        "personal",
+        "blog"
+      ],
+      "section": "posts",
+      "hub_group": null,
+      "post_group": "miscblogs",
+      "order": 4,
+      "url": "https://kazumi7884.co.uk/personal/misc-blogs/posts/steam-viz.html"
+    },
+    {
+      "id": "post-personal-misc-blog-3",
+      "kind": "post",
+      "owner_topic": "personal",
+      "title": "Misc Blog 3",
+      "summary": "A return to the site and uploading progress.",
+      "canonical_path": "/personal/misc-blogs/posts/misc-blog-3.html",
+      "href": "/personal/misc-blogs/posts/misc-blog-3.html",
+      "nav_group": "none",
+      "nav_label": "Misc Blog 3",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "path": "/index.html"
+        },
+        {
+          "label": "Personal",
+          "path": "/personal/index.html"
+        },
+        {
+          "label": "Misc blogs",
+          "path": "/personal/misc-blogs/index.html"
+        },
+        {
+          "label": "Misc Blog 3",
+          "path": "/personal/misc-blogs/posts/misc-blog-3.html"
+        }
+      ],
+      "related_ids": [
+        "personal-misc-blogs-home"
+      ],
+      "searchable": true,
+      "indexable": true,
+      "feed": true,
+      "protected": true,
+      "updated": "2026-02-03",
+      "tags": [
+        "personal",
+        "blog"
+      ],
+      "section": "posts",
+      "hub_group": null,
+      "post_group": "miscblogs",
+      "order": 3,
+      "url": "https://kazumi7884.co.uk/personal/misc-blogs/posts/misc-blog-3.html"
+    },
+    {
+      "id": "post-personal-misc-blog-2",
+      "kind": "post",
+      "owner_topic": "personal",
+      "title": "Misc Blog 2",
+      "summary": "Work-in-progress misc blog slot reserved for a future personal post.",
+      "canonical_path": "/personal/misc-blogs/posts/misc-blog-2.html",
+      "href": "/personal/misc-blogs/posts/misc-blog-2.html",
+      "nav_group": "none",
+      "nav_label": "Misc Blog 2",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "path": "/index.html"
+        },
+        {
+          "label": "Personal",
+          "path": "/personal/index.html"
+        },
+        {
+          "label": "Misc blogs",
+          "path": "/personal/misc-blogs/index.html"
+        },
+        {
+          "label": "Misc Blog 2",
+          "path": "/personal/misc-blogs/posts/misc-blog-2.html"
+        }
+      ],
+      "related_ids": [
+        "personal-misc-blogs-home"
+      ],
+      "searchable": true,
+      "indexable": true,
+      "feed": true,
+      "protected": true,
+      "updated": "2026-02-01",
+      "tags": [
+        "personal",
+        "blog"
+      ],
+      "section": "posts",
+      "hub_group": null,
+      "post_group": "miscblogs",
+      "order": 2,
+      "url": "https://kazumi7884.co.uk/personal/misc-blogs/posts/misc-blog-2.html"
+    },
+    {
+      "id": "post-personal-misc-blog-1",
+      "kind": "post",
+      "owner_topic": "personal",
+      "title": "Misc Blog 1",
+      "summary": "Welcome post for the misc blog section.",
+      "canonical_path": "/personal/misc-blogs/posts/misc-blog-1.html",
+      "href": "/personal/misc-blogs/posts/misc-blog-1.html",
+      "nav_group": "none",
+      "nav_label": "Misc Blog 1",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "path": "/index.html"
+        },
+        {
+          "label": "Personal",
+          "path": "/personal/index.html"
+        },
+        {
+          "label": "Misc blogs",
+          "path": "/personal/misc-blogs/index.html"
+        },
+        {
+          "label": "Misc Blog 1",
+          "path": "/personal/misc-blogs/posts/misc-blog-1.html"
+        }
+      ],
+      "related_ids": [
+        "personal-misc-blogs-home"
+      ],
+      "searchable": true,
+      "indexable": true,
+      "feed": true,
+      "protected": true,
+      "updated": "2026-01-31",
+      "tags": [
+        "personal",
+        "blog"
+      ],
+      "section": "posts",
+      "hub_group": null,
+      "post_group": "miscblogs",
+      "order": 1,
+      "url": "https://kazumi7884.co.uk/personal/misc-blogs/posts/misc-blog-1.html"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "post-personal-review-1",
+      "kind": "post",
+      "owner_topic": "personal",
+      "title": "Review 1",
+      "summary": "A structured review page for personal media reviews.",
+      "canonical_path": "/personal/reviews/posts/review-1.html",
+      "href": "/personal/reviews/posts/review-1.html",
+      "nav_group": "none",
+      "nav_label": "Review 1",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "path": "/index.html"
+        },
+        {
+          "label": "Personal",
+          "path": "/personal/index.html"
+        },
+        {
+          "label": "Reviews",
+          "path": "/personal/reviews/index.html"
+        },
+        {
+          "label": "Review 1",
+          "path": "/personal/reviews/posts/review-1.html"
+        }
+      ],
+      "related_ids": [
+        "personal-reviews-home"
+      ],
+      "searchable": true,
+      "indexable": true,
+      "feed": true,
+      "protected": true,
+      "updated": "2026-02-14",
+      "tags": [
+        "personal",
+        "review"
+      ],
+      "section": "posts",
+      "hub_group": null,
+      "post_group": "reviews",
+      "order": 1,
+      "url": "https://kazumi7884.co.uk/personal/reviews/posts/review-1.html"
+    },
+    {
+      "id": "post-personal-review-2",
+      "kind": "post",
+      "owner_topic": "personal",
+      "title": "Review 2",
+      "summary": "A second review page for personal media reviews.",
+      "canonical_path": "/personal/reviews/posts/review-2.html",
+      "href": "/personal/reviews/posts/review-2.html",
+      "nav_group": "none",
+      "nav_label": "Review 2",
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "path": "/index.html"
+        },
+        {
+          "label": "Personal",
+          "path": "/personal/index.html"
+        },
+        {
+          "label": "Reviews",
+          "path": "/personal/reviews/index.html"
+        },
+        {
+          "label": "Review 2",
+          "path": "/personal/reviews/posts/review-2.html"
+        }
+      ],
+      "related_ids": [
+        "personal-reviews-home"
+      ],
+      "searchable": true,
+      "indexable": true,
+      "feed": true,
+      "protected": true,
+      "updated": "2026-02-14",
+      "tags": [
+        "personal",
+        "review"
+      ],
+      "section": "posts",
+      "hub_group": null,
+      "post_group": "reviews",
+      "order": 2,
+      "url": "https://kazumi7884.co.uk/personal/reviews/posts/review-2.html"
+    }
+  ]
+}

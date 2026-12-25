@@ -29,6 +29,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'dist'
+RASTER_FORMATS = {'.png': 'PNG', '.webp': 'WEBP', '.jpg': 'JPEG', '.jpeg': 'JPEG'}
 
 
 def slug(value):
@@ -119,6 +120,29 @@ def validate_configured_routes(config, pages):
         raise ValueError(f'Configured navigation requires real content pages: {details}')
 
 
+def local_raster_path(value):
+    """Only open a supported raster physically inside the public static tree."""
+    parsed = urlsplit(value)
+    decoded = unquote(parsed.path)
+    if (parsed.scheme or parsed.netloc or decoded.startswith('//') or
+            any(char in decoded for char in ('\\', ':', '\x00')) or
+            any(part in ('.', '..') for part in decoded.split('/'))):
+        return None
+    static = ROOT / 'static'
+    candidate = static / decoded.lstrip('/')
+    if candidate.suffix.lower() not in RASTER_FORMATS or static.is_symlink():
+        return None
+    try:
+        boundary = static.resolve()
+        if not boundary.is_relative_to(ROOT.resolve()) or not candidate.resolve().is_relative_to(boundary):
+            return None
+        if any(part.is_symlink() for part in (candidate, *candidate.parents) if part.is_relative_to(static)):
+            return None
+        return candidate if candidate.is_file() else None
+    except (OSError, RuntimeError):
+        return None
+
+
 def optimise_html(document, route, aliases):
     """Resolve retained links and reserve image space in the actual final markup."""
     soup = BeautifulSoup(document, 'html.parser')
@@ -142,9 +166,9 @@ def optimise_html(document, route, aliases):
     for img in soup.find_all('img'):
         img['decoding'] = 'async'
         img['loading'] = 'lazy'
-        path = ROOT / 'static' / img.get('src', '').lstrip('/')
-        if path.is_file() and path.suffix.lower() in ('.png', '.webp', '.jpg', '.jpeg'):
-            with Image.open(path) as source:
+        path = local_raster_path(img.get('src', ''))
+        if path is not None:
+            with Image.open(path, formats=[RASTER_FORMATS[path.suffix.lower()]]) as source:
                 img['width'], img['height'] = map(str, source.size)
         else:
             if not img.has_attr('width'): img['width'] = '225'

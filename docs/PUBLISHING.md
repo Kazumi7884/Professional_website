@@ -1,3 +1,18 @@
+# Publishing the current public website
+
+Build and check `python website/build.py check`, then run
+`python website/build.py package`. Upload the **contents** of
+`deploy/website-upload.zip` to the existing Fasthosts document root only after
+backing up the current deployment and its live visitor counter state. The
+package recreates the full V1 public site. Preserve `data/visitors_counter.json`
+if present; it is runtime state and intentionally not packaged. PHP support
+remains required for the existing visitor API; the rest is static.
+See [the canonical source guide](../website/README.md).
+
+The following is historical recovery guidance for the older builds.
+
+---
+
 # Publishing the website
 
 ## Clean-room successor

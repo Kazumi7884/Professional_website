@@ -1,0 +1,1395 @@
+{
+  "angular": [
+    {
+      "id": "angular-complete-guide-2025",
+      "intro": "",
+      "milestones": [],
+      "provider": "Udemy",
+      "sections": [
+        {
+          "completed": false,
+          "id": "angular-s01",
+          "order": 1,
+          "progress": null,
+          "title": "Getting Started"
+        },
+        {
+          "completed": false,
+          "id": "angular-s02",
+          "order": 2,
+          "progress": null,
+          "title": "Angular Essentials - Components, Templates, Services & More"
+        },
+        {
+          "completed": false,
+          "id": "angular-s03",
+          "order": 3,
+          "progress": null,
+          "title": "Angular Essentials - Working with Modules"
+        },
+        {
+          "completed": false,
+          "id": "angular-s04",
+          "order": 4,
+          "progress": null,
+          "title": "Angular Essentials - Time To Practice"
+        },
+        {
+          "completed": false,
+          "id": "angular-s05",
+          "order": 5,
+          "progress": null,
+          "title": "Debugging Angular Apps"
+        },
+        {
+          "completed": false,
+          "id": "angular-s06",
+          "order": 6,
+          "progress": null,
+          "title": "Components & Templates - Deep Dive"
+        },
+        {
+          "completed": false,
+          "id": "angular-s07",
+          "order": 7,
+          "progress": null,
+          "title": "Enhancing Elements with Directives - Deep Dive"
+        },
+        {
+          "completed": false,
+          "id": "angular-s08",
+          "order": 8,
+          "progress": null,
+          "title": "Transforming Values with Pipes - Deep Dive"
+        },
+        {
+          "completed": false,
+          "id": "angular-s09",
+          "order": 9,
+          "progress": null,
+          "title": "Understanding Services & Dependency Injection - Deep Dive"
+        },
+        {
+          "completed": false,
+          "id": "angular-s10",
+          "order": 10,
+          "progress": null,
+          "title": "Making Sense of Change Detection Vv - Deep Dive"
+        },
+        {
+          "completed": false,
+          "id": "angular-s11",
+          "order": 11,
+          "progress": null,
+          "title": "Working with RxJS (Observables) - Deep Dive"
+        },
+        {
+          "completed": false,
+          "id": "angular-s12",
+          "order": 12,
+          "progress": null,
+          "title": "Sending HTTP Requests & Handling Responses"
+        },
+        {
+          "completed": false,
+          "id": "angular-s13",
+          "order": 13,
+          "progress": null,
+          "title": "Handling User Input & Working with Forms (Template-driven & Reactive)"
+        },
+        {
+          "completed": false,
+          "id": "angular-s14",
+          "order": 14,
+          "progress": null,
+          "title": "Routing & Building Multi-page Single Page Applications"
+        },
+        {
+          "completed": false,
+          "id": "angular-s15",
+          "order": 15,
+          "progress": null,
+          "title": "Code Splitting & Deferrable Views"
+        },
+        {
+          "completed": false,
+          "id": "angular-s16",
+          "order": 16,
+          "progress": null,
+          "title": "Deploying Angular Apps - CSR, SSR, SSG"
+        },
+        {
+          "completed": false,
+          "id": "angular-s17",
+          "order": 17,
+          "progress": null,
+          "title": "Course Roundup & Next Steps"
+        },
+        {
+          "completed": false,
+          "id": "angular-s18",
+          "order": 18,
+          "progress": null,
+          "title": "The Basics [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s19",
+          "order": 19,
+          "progress": null,
+          "title": "Course Project - The Basics [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s20",
+          "order": 20,
+          "progress": null,
+          "title": "Debugging [Angular < 16] Q/2]10min"
+        },
+        {
+          "completed": false,
+          "id": "angular-s21",
+          "order": 21,
+          "progress": null,
+          "title": "Components & Databinding Deep Dive [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s22",
+          "order": 22,
+          "progress": null,
+          "title": "Course Project - Components & Databinding [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s23",
+          "order": 23,
+          "progress": null,
+          "title": "Directives Deep Dive [Angular<16] Vv"
+        },
+        {
+          "completed": false,
+          "id": "angular-s24",
+          "order": 24,
+          "progress": null,
+          "title": "Course Project - Directives [Angular < 16] Q/2|7%min"
+        },
+        {
+          "completed": false,
+          "id": "angular-s25",
+          "order": 25,
+          "progress": null,
+          "title": "Using Services & Dependency Injection [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s26",
+          "order": 26,
+          "progress": null,
+          "title": "Course Project - Services & Dependency Injection [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s27",
+          "order": 27,
+          "progress": null,
+          "title": "Changing Pages with Routing [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s28",
+          "order": 28,
+          "progress": null,
+          "title": "Course Project - Routing [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s29",
+          "order": 29,
+          "progress": null,
+          "title": "Understanding Observables [Angular < 16]"
+        },
+        {
+          "completed": false,
+          "id": "angular-s30",
+          "order": 30,
+          "progress": null,
+          "title": "Course Project - Observables [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s31",
+          "order": 31,
+          "progress": null,
+          "title": "Handling Forms in Angular Apps [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s32",
+          "order": 32,
+          "progress": null,
+          "title": "Course Project - Forms [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s33",
+          "order": 33,
+          "progress": null,
+          "title": "Using Pipes to Transform Output [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s34",
+          "order": 34,
+          "progress": null,
+          "title": "Making Http Requests [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s35",
+          "order": 35,
+          "progress": null,
+          "title": "Course Project - Http [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s36",
+          "order": 36,
+          "progress": null,
+          "title": "Authentication & Route Protection in Angular"
+        },
+        {
+          "completed": false,
+          "id": "angular-s37",
+          "order": 37,
+          "progress": null,
+          "title": "Dynamic Components [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s38",
+          "order": 38,
+          "progress": null,
+          "title": "Angular Modules & Optimizing Angular Apps [Angular < 16"
+        },
+        {
+          "completed": false,
+          "id": "angular-s39",
+          "order": 39,
+          "progress": null,
+          "title": "Standalone Components"
+        },
+        {
+          "completed": false,
+          "id": "angular-s40",
+          "order": 40,
+          "progress": null,
+          "title": "Angular Signals"
+        },
+        {
+          "completed": false,
+          "id": "angular-s41",
+          "order": 41,
+          "progress": null,
+          "title": "Bonus: Using NgRx For State Management"
+        },
+        {
+          "completed": false,
+          "id": "angular-s42",
+          "order": 42,
+          "progress": null,
+          "title": "Angular Animations"
+        },
+        {
+          "completed": false,
+          "id": "angular-s43",
+          "order": 43,
+          "progress": null,
+          "title": "Adding Offline Capabilities with Service Workers"
+        },
+        {
+          "completed": false,
+          "id": "angular-s44",
+          "order": 44,
+          "progress": null,
+          "title": "A Basic Introduction to Unit Testing in Angular Apps"
+        },
+        {
+          "completed": false,
+          "id": "angular-s45",
+          "order": 45,
+          "progress": null,
+          "title": "Angular as a Platform & Closer Look at the CLI"
+        },
+        {
+          "completed": false,
+          "id": "angular-s46",
+          "order": 46,
+          "progress": null,
+          "title": "Bonus: TypeScript Introduction (for Angular 2 Usage)"
+        }
+      ],
+      "title": "Angular - The Complete Guide (2025 Edition)"
+    }
+  ],
+  "aspnet": [
+    {
+      "id": "aspnet-roadmap",
+      "intro": "",
+      "milestones": [],
+      "provider": "Milestones",
+      "sections": [
+        {
+          "completed": false,
+          "id": "aspnet-roadmap-m01",
+          "order": 1,
+          "progress": null,
+          "title": "Minimal API fundamentals"
+        },
+        {
+          "completed": false,
+          "id": "aspnet-roadmap-m02",
+          "order": 2,
+          "progress": null,
+          "title": "Routing + controllers (MVC/API)"
+        },
+        {
+          "completed": false,
+          "id": "aspnet-roadmap-m03",
+          "order": 3,
+          "progress": null,
+          "title": "EF Core + migrations basics"
+        },
+        {
+          "completed": false,
+          "id": "aspnet-roadmap-m04",
+          "order": 4,
+          "progress": null,
+          "title": "Validation + error handling"
+        },
+        {
+          "completed": false,
+          "id": "aspnet-roadmap-m05",
+          "order": 5,
+          "progress": null,
+          "title": "Auth basics (JWT/cookies)"
+        },
+        {
+          "completed": false,
+          "id": "aspnet-roadmap-m06",
+          "order": 6,
+          "progress": null,
+          "title": "Deploy a small .NET app"
+        }
+      ],
+      "title": "ASP.NET (.NET) roadmap (self-study)"
+    }
+  ],
+  "bash": [
+    {
+      "id": "bash-roadmap",
+      "intro": "",
+      "milestones": [],
+      "provider": "Milestones",
+      "sections": [
+        {
+          "completed": false,
+          "id": "bash-roadmap-m01",
+          "order": 1,
+          "progress": null,
+          "title": "Navigation + file operations"
+        },
+        {
+          "completed": false,
+          "id": "bash-roadmap-m02",
+          "order": 2,
+          "progress": null,
+          "title": "Permissions (chmod/chown) basics"
+        },
+        {
+          "completed": false,
+          "id": "bash-roadmap-m03",
+          "order": 3,
+          "progress": null,
+          "title": "Text tools: grep/sed/awk basics"
+        },
+        {
+          "completed": false,
+          "id": "bash-roadmap-m04",
+          "order": 4,
+          "progress": null,
+          "title": "Variables + arguments + exit codes"
+        },
+        {
+          "completed": false,
+          "id": "bash-roadmap-m05",
+          "order": 5,
+          "progress": null,
+          "title": "Write 3 practical scripts"
+        },
+        {
+          "completed": false,
+          "id": "bash-roadmap-m06",
+          "order": 6,
+          "progress": null,
+          "title": "Basic cron-style scheduling"
+        }
+      ],
+      "title": "Bash roadmap (self-study)"
+    }
+  ],
+  "csharp": [
+    {
+      "id": "complete-csharp-masterclass",
+      "intro": "",
+      "milestones": [],
+      "provider": "Udemy",
+      "sections": [
+        {
+          "completed": false,
+          "id": "csharp-s01",
+          "order": 1,
+          "progress": null,
+          "title": "UPDATED: Getting Started"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s02",
+          "order": 2,
+          "progress": null,
+          "title": "UPDATED: Variables, Data Types, and Operators"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s03",
+          "order": 3,
+          "progress": null,
+          "title": "UPDATED: Loops"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s04",
+          "order": 4,
+          "progress": null,
+          "title": "UPDATED: Functions and Methods"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s05",
+          "order": 5,
+          "progress": null,
+          "title": "UPDATED: Object Oriented Programming (OOP)"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s06",
+          "order": 6,
+          "progress": null,
+          "title": "UPDATED: Collections in C#"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s07",
+          "order": 7,
+          "progress": null,
+          "title": "UPDATED: Error Handling"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s08",
+          "order": 8,
+          "progress": null,
+          "title": "UPDATED: Inheritance"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s09",
+          "order": 9,
+          "progress": null,
+          "title": "UPDATED: Interfaces and Polymorphism"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s10",
+          "order": 10,
+          "progress": null,
+          "title": "UPDATED: Structs in C#"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s11",
+          "order": 11,
+          "progress": null,
+          "title": "UPDATED: Events and delegates"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s12",
+          "order": 12,
+          "progress": null,
+          "title": "UPDATED: Regular Expressions"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s13",
+          "order": 13,
+          "progress": null,
+          "title": "WPF - Windows Presentation Foundation"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s14",
+          "order": 14,
+          "progress": null,
+          "title": "WPF Project - Currency Converter with GUI Database and API - Part 1"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s15",
+          "order": 15,
+          "progress": null,
+          "title": "Using Databases With C#"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s16",
+          "order": 16,
+          "progress": null,
+          "title": "WPF Project - Currency Converter with GUI Database and API - Part 2"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s17",
+          "order": 17,
+          "progress": null,
+          "title": "LINQ"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s18",
+          "order": 18,
+          "progress": null,
+          "title": "WPF Project - Currency Converter with GUI Database and API - Part 3"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s19",
+          "order": 19,
+          "progress": null,
+          "title": "The exercises for your coding interviews"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s20",
+          "order": 20,
+          "progress": null,
+          "title": "C# Clean Code"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s21",
+          "order": 21,
+          "progress": null,
+          "title": "C# Generics"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s22",
+          "order": 22,
+          "progress": null,
+          "title": "Threads"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s23",
+          "order": 23,
+          "progress": null,
+          "title": "Unit Testing - Test Driven Development TDD"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s24",
+          "order": 24,
+          "progress": null,
+          "title": "UNITY - Basics"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s25",
+          "order": 25,
+          "progress": null,
+          "title": "UNITY - Building the Game Pong ' with Unity"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s26",
+          "order": 26,
+          "progress": null,
+          "title": "UNITY - Building a Zig Zag Clone With Unity"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s27",
+          "order": 27,
+          "progress": null,
+          "title": "UNITY - Building a Fruit Ninja Clone With Unity"
+        },
+        {
+          "completed": false,
+          "id": "csharp-s28",
+          "order": 28,
+          "progress": null,
+          "title": "Section 28"
+        }
+      ],
+      "title": "Complete C# Masterclass"
+    }
+  ],
+  "css": [
+    {
+      "id": "css-roadmap",
+      "intro": "",
+      "milestones": [],
+      "provider": "Milestones",
+      "sections": [
+        {
+          "completed": false,
+          "id": "css-roadmap-m01",
+          "order": 1,
+          "progress": null,
+          "title": "Selectors, specificity, and cascade rules"
+        },
+        {
+          "completed": false,
+          "id": "css-roadmap-m02",
+          "order": 2,
+          "progress": null,
+          "title": "Box model + sizing + overflow"
+        },
+        {
+          "completed": false,
+          "id": "css-roadmap-m03",
+          "order": 3,
+          "progress": null,
+          "title": "Flexbox layouts"
+        },
+        {
+          "completed": false,
+          "id": "css-roadmap-m04",
+          "order": 4,
+          "progress": null,
+          "title": "Grid layouts"
+        },
+        {
+          "completed": false,
+          "id": "css-roadmap-m05",
+          "order": 5,
+          "progress": null,
+          "title": "Responsive design (media queries)"
+        },
+        {
+          "completed": false,
+          "id": "css-roadmap-m06",
+          "order": 6,
+          "progress": null,
+          "title": "Reusable components + utilities"
+        }
+      ],
+      "title": "CSS roadmap (self-study)"
+    }
+  ],
+  "html": [
+    {
+      "id": "html-roadmap",
+      "intro": "",
+      "milestones": [],
+      "provider": "Milestones",
+      "sections": [
+        {
+          "completed": false,
+          "id": "html-roadmap-m01",
+          "order": 1,
+          "progress": null,
+          "title": "Semantic HTML + document structure"
+        },
+        {
+          "completed": false,
+          "id": "html-roadmap-m02",
+          "order": 2,
+          "progress": null,
+          "title": "Forms + validation basics"
+        },
+        {
+          "completed": false,
+          "id": "html-roadmap-m03",
+          "order": 3,
+          "progress": null,
+          "title": "Accessibility: ARIA + keyboard navigation"
+        },
+        {
+          "completed": false,
+          "id": "html-roadmap-m04",
+          "order": 4,
+          "progress": null,
+          "title": "Media: images, audio, video best practices"
+        },
+        {
+          "completed": false,
+          "id": "html-roadmap-m05",
+          "order": 5,
+          "progress": null,
+          "title": "Build 2 responsive pages from scratch"
+        }
+      ],
+      "title": "HTML roadmap (self-study)"
+    }
+  ],
+  "javascript": [
+    {
+      "id": "javascript-roadmap",
+      "intro": "",
+      "milestones": [],
+      "provider": "Milestones",
+      "sections": [
+        {
+          "completed": false,
+          "id": "javascript-roadmap-m01",
+          "order": 1,
+          "progress": null,
+          "title": "Core syntax: variables, functions, objects, arrays"
+        },
+        {
+          "completed": false,
+          "id": "javascript-roadmap-m02",
+          "order": 2,
+          "progress": null,
+          "title": "DOM manipulation + events"
+        },
+        {
+          "completed": false,
+          "id": "javascript-roadmap-m03",
+          "order": 3,
+          "progress": null,
+          "title": "Async: promises, fetch, async/await"
+        },
+        {
+          "completed": false,
+          "id": "javascript-roadmap-m04",
+          "order": 4,
+          "progress": null,
+          "title": "Modules + code organisation"
+        },
+        {
+          "completed": false,
+          "id": "javascript-roadmap-m05",
+          "order": 5,
+          "progress": null,
+          "title": "Error handling + debugging"
+        },
+        {
+          "completed": false,
+          "id": "javascript-roadmap-m06",
+          "order": 6,
+          "progress": null,
+          "title": "Build 2 features for your site"
+        }
+      ],
+      "title": "JavaScript roadmap (self-study)"
+    }
+  ],
+  "powershell": [
+    {
+      "id": "powershell-roadmap",
+      "intro": "",
+      "milestones": [],
+      "provider": "Milestones",
+      "sections": [
+        {
+          "completed": false,
+          "id": "powershell-roadmap-m01",
+          "order": 1,
+          "progress": null,
+          "title": "Pipeline fundamentals"
+        },
+        {
+          "completed": false,
+          "id": "powershell-roadmap-m02",
+          "order": 2,
+          "progress": null,
+          "title": "Files/folders automation + recursion"
+        },
+        {
+          "completed": false,
+          "id": "powershell-roadmap-m03",
+          "order": 3,
+          "progress": null,
+          "title": "Working with processes/services"
+        },
+        {
+          "completed": false,
+          "id": "powershell-roadmap-m04",
+          "order": 4,
+          "progress": null,
+          "title": "Error handling + logging patterns"
+        },
+        {
+          "completed": false,
+          "id": "powershell-roadmap-m05",
+          "order": 5,
+          "progress": null,
+          "title": "Functions + reusable scripts"
+        },
+        {
+          "completed": false,
+          "id": "powershell-roadmap-m06",
+          "order": 6,
+          "progress": null,
+          "title": "Build one automation tool"
+        }
+      ],
+      "title": "PowerShell roadmap (self-study)"
+    }
+  ],
+  "python": [
+    {
+      "id": "python-masterclass",
+      "intro": "",
+      "milestones": [],
+      "provider": "Udemy",
+      "sections": [
+        {
+          "completed": false,
+          "id": "python-s01",
+          "order": 1,
+          "progress": null,
+          "title": "Introduction"
+        },
+        {
+          "completed": false,
+          "id": "python-s02",
+          "order": 2,
+          "progress": null,
+          "title": "Comprehensive Guide: Setting Up Your Python Environment"
+        },
+        {
+          "completed": false,
+          "id": "python-s03",
+          "order": 3,
+          "progress": null,
+          "title": "Python Fundamentals: Your First Steps into Coding"
+        },
+        {
+          "completed": false,
+          "id": "python-s04",
+          "order": 4,
+          "progress": null,
+          "title": "Mastering Python Program Flow Control Techniques"
+        },
+        {
+          "completed": false,
+          "id": "python-s05",
+          "order": 5,
+          "progress": null,
+          "title": "Lists and Tuples: Python's Versatile Data Structures"
+        },
+        {
+          "completed": false,
+          "id": "python-s06",
+          "order": 6,
+          "progress": null,
+          "title": "Functions Introduction: Understanding and Using Functions"
+        },
+        {
+          "completed": false,
+          "id": "python-s07",
+          "order": 7,
+          "progress": null,
+          "title": "Mastering Dictionaries and Sets in Python"
+        },
+        {
+          "completed": false,
+          "id": "python-s08",
+          "order": 8,
+          "progress": null,
+          "title": "Mastering Input and Output: Reading and Writing Files with Python Code"
+        },
+        {
+          "completed": false,
+          "id": "python-s09",
+          "order": 9,
+          "progress": null,
+          "title": "Modules, Functions, and Advanced Function Concepts in Python"
+        },
+        {
+          "completed": false,
+          "id": "python-s10",
+          "order": 10,
+          "progress": null,
+          "title": "Comprehensive Date and Time Handling in Python"
+        },
+        {
+          "completed": false,
+          "id": "python-s11",
+          "order": 11,
+          "progress": null,
+          "title": "Getting Started with GUI Programming using Tkinter in Python"
+        },
+        {
+          "completed": false,
+          "id": "python-s12",
+          "order": 12,
+          "progress": null,
+          "title": "Mastering Object-Oriented Programming in Python"
+        },
+        {
+          "completed": false,
+          "id": "python-s13",
+          "order": 13,
+          "progress": null,
+          "title": "Mastering Database Integration in Python with SQLite3: A Comprehensive Guide"
+        },
+        {
+          "completed": false,
+          "id": "python-s14",
+          "order": 14,
+          "progress": null,
+          "title": "Generators, Lambdas, and timeit Module for Performance"
+        },
+        {
+          "completed": false,
+          "id": "python-s15",
+          "order": 15,
+          "progress": null,
+          "title": "Comprehensive Guide to Big O Notation for Optimal Algorithm Efficiency"
+        },
+        {
+          "completed": false,
+          "id": "python-s16",
+          "order": 16,
+          "progress": null,
+          "title": "Extra Information - Source code, and other stuff"
+        },
+        {
+          "completed": false,
+          "id": "python-s17",
+          "order": 17,
+          "progress": null,
+          "title": "Bonus - Including Slides"
+        }
+      ],
+      "title": "Learn Python Programming Masterclass"
+    }
+  ],
+  "r": [
+    {
+      "id": "r-roadmap",
+      "intro": "",
+      "milestones": [],
+      "provider": "Milestones",
+      "sections": [
+        {
+          "completed": false,
+          "id": "r-roadmap-m01",
+          "order": 1,
+          "progress": null,
+          "title": "Data types + vectors + lists"
+        },
+        {
+          "completed": false,
+          "id": "r-roadmap-m02",
+          "order": 2,
+          "progress": null,
+          "title": "Data frames + importing CSV"
+        },
+        {
+          "completed": false,
+          "id": "r-roadmap-m03",
+          "order": 3,
+          "progress": null,
+          "title": "Cleaning + transforming data"
+        },
+        {
+          "completed": false,
+          "id": "r-roadmap-m04",
+          "order": 4,
+          "progress": null,
+          "title": "Basic statistics + summaries"
+        },
+        {
+          "completed": false,
+          "id": "r-roadmap-m05",
+          "order": 5,
+          "progress": null,
+          "title": "Basic plots + visualisation"
+        },
+        {
+          "completed": false,
+          "id": "r-roadmap-m06",
+          "order": 6,
+          "progress": null,
+          "title": "Write a mini analysis report"
+        }
+      ],
+      "title": "R roadmap (self-study)"
+    }
+  ],
+  "react": [
+    {
+      "id": "ultimate-react-2025",
+      "intro": "",
+      "milestones": [],
+      "provider": "Udemy",
+      "sections": [
+        {
+          "completed": false,
+          "id": "react-s01",
+          "order": 1,
+          "progress": null,
+          "title": "Welcome, Welcome, Welcome!"
+        },
+        {
+          "completed": false,
+          "id": "react-s02",
+          "order": 2,
+          "progress": null,
+          "title": "PART 1: REACT FUNDAMENTALS [4 PROJECTS]"
+        },
+        {
+          "completed": false,
+          "id": "react-s03",
+          "order": 3,
+          "progress": null,
+          "title": "A First Look at React"
+        },
+        {
+          "completed": false,
+          "id": "react-s04",
+          "order": 4,
+          "progress": null,
+          "title": "[Optional] Review of Essential JavaScript for React"
+        },
+        {
+          "completed": false,
+          "id": "react-s05",
+          "order": 5,
+          "progress": null,
+          "title": "Working With Components, Props, and JSX"
+        },
+        {
+          "completed": false,
+          "id": "react-s06",
+          "order": 6,
+          "progress": null,
+          "title": "State, Events, and Forms: Interactive Components"
+        },
+        {
+          "completed": false,
+          "id": "react-s07",
+          "order": 7,
+          "progress": null,
+          "title": "Thinking In React: State Management"
+        },
+        {
+          "completed": false,
+          "id": "react-s08",
+          "order": 8,
+          "progress": null,
+          "title": "[Optional] Practice Project: Eat-'N-Split"
+        },
+        {
+          "completed": false,
+          "id": "react-s09",
+          "order": 9,
+          "progress": null,
+          "title": "PART 2: INTERMEDIATE REACT [2 PROJECTS]"
+        },
+        {
+          "completed": false,
+          "id": "react-s10",
+          "order": 10,
+          "progress": null,
+          "title": "Thinking in React: Components, Composition, and Reusability"
+        },
+        {
+          "completed": false,
+          "id": "react-s11",
+          "order": 11,
+          "progress": null,
+          "title": "How React Works Behind the Scenes"
+        },
+        {
+          "completed": false,
+          "id": "react-s12",
+          "order": 12,
+          "progress": null,
+          "title": "Effects and Data Fetching"
+        },
+        {
+          "completed": false,
+          "id": "react-s13",
+          "order": 13,
+          "progress": null,
+          "title": "Custom Hooks, Refs, and More State"
+        },
+        {
+          "completed": false,
+          "id": "react-s14",
+          "order": 14,
+          "progress": null,
+          "title": "[Optional] React Before Hooks: Class-Based React"
+        },
+        {
+          "completed": false,
+          "id": "react-s15",
+          "order": 15,
+          "progress": null,
+          "title": "PART 3: ADVANCED REACT + REDUX [4 PROJECTS]"
+        },
+        {
+          "completed": false,
+          "id": "react-s16",
+          "order": 16,
+          "progress": null,
+          "title": "The Advanced useReducer Hook"
+        },
+        {
+          "completed": false,
+          "id": "react-s17",
+          "order": 17,
+          "progress": null,
+          "title": "React Router: Building Single-Page Applications (SPA)"
+        },
+        {
+          "completed": false,
+          "id": "react-s18",
+          "order": 18,
+          "progress": null,
+          "title": "Advanced State Management: The Context API"
+        },
+        {
+          "completed": false,
+          "id": "react-s19",
+          "order": 19,
+          "progress": null,
+          "title": "Performance Optimization and Advanced useEffect"
+        },
+        {
+          "completed": false,
+          "id": "react-s20",
+          "order": 20,
+          "progress": null,
+          "title": "Redux and Modern Redux Toolkit (With Thunks)"
+        },
+        {
+          "completed": false,
+          "id": "react-s21",
+          "order": 21,
+          "progress": null,
+          "title": "PART 4: PROFESSIONAL REACT DEVELOPMENT [2 PROJECTS]"
+        },
+        {
+          "completed": false,
+          "id": "react-s22",
+          "order": 22,
+          "progress": null,
+          "title": "React Router With Data Loading (v6.4+)"
+        },
+        {
+          "completed": false,
+          "id": "react-s23",
+          "order": 23,
+          "progress": null,
+          "title": "[Optional] Tailwind CSS Crash Course: Styling the App"
+        },
+        {
+          "completed": false,
+          "id": "react-s24",
+          "order": 24,
+          "progress": null,
+          "title": "Adding Redux and Advanced React Router"
+        },
+        {
+          "completed": false,
+          "id": "react-s25",
+          "order": 25,
+          "progress": null,
+          "title": "Setting Up Our Biggest Project + Styled Components"
+        },
+        {
+          "completed": false,
+          "id": "react-s26",
+          "order": 26,
+          "progress": null,
+          "title": "Supabase Crash Course: Building a Back-End!"
+        },
+        {
+          "completed": false,
+          "id": "react-s27",
+          "order": 27,
+          "progress": null,
+          "title": "React Query: Managing Remote State"
+        }
+      ],
+      "title": "The Ultimate React Course 2025: React, Next.js, Redux & More"
+    }
+  ],
+  "ruby": [
+    {
+      "id": "ruby-roadmap",
+      "intro": "",
+      "milestones": [],
+      "provider": "Milestones",
+      "sections": [
+        {
+          "completed": false,
+          "id": "ruby-roadmap-m01",
+          "order": 1,
+          "progress": null,
+          "title": "Syntax fundamentals + iteration"
+        },
+        {
+          "completed": false,
+          "id": "ruby-roadmap-m02",
+          "order": 2,
+          "progress": null,
+          "title": "Arrays/hashes + enumerables"
+        },
+        {
+          "completed": false,
+          "id": "ruby-roadmap-m03",
+          "order": 3,
+          "progress": null,
+          "title": "Methods, blocks, modules"
+        },
+        {
+          "completed": false,
+          "id": "ruby-roadmap-m04",
+          "order": 4,
+          "progress": null,
+          "title": "OOP: classes + composition"
+        },
+        {
+          "completed": false,
+          "id": "ruby-roadmap-m05",
+          "order": 5,
+          "progress": null,
+          "title": "File I/O + JSON/CSV"
+        },
+        {
+          "completed": false,
+          "id": "ruby-roadmap-m06",
+          "order": 6,
+          "progress": null,
+          "title": "Build a small CLI tool"
+        }
+      ],
+      "title": "Ruby roadmap (self-study)"
+    }
+  ],
+  "rubyonrails": [
+    {
+      "id": "rubyonrails-roadmap",
+      "intro": "",
+      "milestones": [],
+      "provider": "Milestones",
+      "sections": [
+        {
+          "completed": false,
+          "id": "rubyonrails-roadmap-m01",
+          "order": 1,
+          "progress": null,
+          "title": "MVC basics + Rails project structure"
+        },
+        {
+          "completed": false,
+          "id": "rubyonrails-roadmap-m02",
+          "order": 2,
+          "progress": null,
+          "title": "Routing + controllers + views"
+        },
+        {
+          "completed": false,
+          "id": "rubyonrails-roadmap-m03",
+          "order": 3,
+          "progress": null,
+          "title": "ActiveRecord + migrations"
+        },
+        {
+          "completed": false,
+          "id": "rubyonrails-roadmap-m04",
+          "order": 4,
+          "progress": null,
+          "title": "CRUD resources + validations"
+        },
+        {
+          "completed": false,
+          "id": "rubyonrails-roadmap-m05",
+          "order": 5,
+          "progress": null,
+          "title": "Auth basics (sessions/users)"
+        },
+        {
+          "completed": false,
+          "id": "rubyonrails-roadmap-m06",
+          "order": 6,
+          "progress": null,
+          "title": "Deploy a small Rails app"
+        }
+      ],
+      "title": "Ruby on Rails roadmap (self-study)"
+    }
+  ],
+  "sql": [
+    {
+      "id": "sql-roadmap",
+      "intro": "",
+      "milestones": [],
+      "provider": "Milestones",
+      "sections": [
+        {
+          "completed": false,
+          "id": "sql-roadmap-m01",
+          "order": 1,
+          "progress": null,
+          "title": "SELECT / WHERE / ORDER BY"
+        },
+        {
+          "completed": false,
+          "id": "sql-roadmap-m02",
+          "order": 2,
+          "progress": null,
+          "title": "JOINs (inner/left) + relationships"
+        },
+        {
+          "completed": false,
+          "id": "sql-roadmap-m03",
+          "order": 3,
+          "progress": null,
+          "title": "Aggregations: GROUP BY / HAVING"
+        },
+        {
+          "completed": false,
+          "id": "sql-roadmap-m04",
+          "order": 4,
+          "progress": null,
+          "title": "Subqueries + CTE basics"
+        },
+        {
+          "completed": false,
+          "id": "sql-roadmap-m05",
+          "order": 5,
+          "progress": null,
+          "title": "Schema design + normalization basics"
+        },
+        {
+          "completed": false,
+          "id": "sql-roadmap-m06",
+          "order": 6,
+          "progress": null,
+          "title": "Write 10 report-style queries"
+        }
+      ],
+      "title": "SQL roadmap (self-study)"
+    }
+  ]
+}

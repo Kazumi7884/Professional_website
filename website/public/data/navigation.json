@@ -1,0 +1,141 @@
+{
+  "generated_at": "2026-04-14",
+  "items": [
+    {
+      "label": "Home",
+      "href": "/index.html"
+    },
+    {
+      "label": "Learning",
+      "href": "/learning/index.html",
+      "children": [
+        {
+          "label": "Languages overview",
+          "href": "/learning/languages-overview.html"
+        },
+        {
+          "label": "Frameworks overview",
+          "href": "/learning/frameworks-overview.html"
+        },
+        {
+          "label": "Software development",
+          "href": "/learning/software-development/index.html"
+        },
+        {
+          "label": "Angular",
+          "href": "/learning/angular/index.html"
+        },
+        {
+          "label": "ASP.NET",
+          "href": "/learning/asp-net/index.html"
+        },
+        {
+          "label": "Bash",
+          "href": "/learning/bash/index.html"
+        },
+        {
+          "label": "C#",
+          "href": "/learning/c-sharp/index.html"
+        },
+        {
+          "label": "CSS",
+          "href": "/learning/css/index.html"
+        },
+        {
+          "label": "Cybersecurity",
+          "href": "/learning/cybersecurity/index.html"
+        },
+        {
+          "label": "Data analytics",
+          "href": "/learning/data-analytics/index.html"
+        },
+        {
+          "label": "HTML",
+          "href": "/learning/html/index.html"
+        },
+        {
+          "label": "JavaScript",
+          "href": "/learning/javascript/index.html"
+        },
+        {
+          "label": "PowerShell",
+          "href": "/learning/powershell/index.html"
+        },
+        {
+          "label": "Python",
+          "href": "/learning/python/index.html"
+        },
+        {
+          "label": "R",
+          "href": "/learning/r/index.html"
+        },
+        {
+          "label": "React",
+          "href": "/learning/react/index.html"
+        },
+        {
+          "label": "Ruby",
+          "href": "/learning/ruby/index.html"
+        },
+        {
+          "label": "Ruby on Rails",
+          "href": "/learning/ruby-on-rails/index.html"
+        },
+        {
+          "label": "SQL",
+          "href": "/learning/sql/index.html"
+        }
+      ]
+    },
+    {
+      "label": "Projects",
+      "href": "/projects/index.html"
+    },
+    {
+      "label": "Personal",
+      "href": "/personal/index.html",
+      "children": [
+        {
+          "label": "Personal updates",
+          "href": "/personal-updates.html"
+        },
+        {
+          "label": "Anime dashboard",
+          "href": "/personal/anime-dashboard.html"
+        },
+        {
+          "label": "Game visualisations",
+          "href": "/personal/game-visualisations.html"
+        },
+        {
+          "label": "Misc blogs",
+          "href": "/personal/misc-blogs/index.html"
+        },
+        {
+          "label": "Reviews",
+          "href": "/personal/reviews/index.html"
+        },
+        {
+          "label": "Setup",
+          "href": "/setup.html"
+        },
+        {
+          "label": "Phasmophobia",
+          "href": "/phasmophobia/index.html"
+        }
+      ]
+    },
+    {
+      "label": "Resources",
+      "href": "/resources.html"
+    },
+    {
+      "label": "Search",
+      "href": "/search.html"
+    },
+    {
+      "label": "About",
+      "href": "/about.html"
+    }
+  ]
+}

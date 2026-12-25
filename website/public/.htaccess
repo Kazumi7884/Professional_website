@@ -1,0 +1,148 @@
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+<FilesMatch "^(_counter\.php|visitors_counter\.json(?:\.lock)?|visitors-counter-[A-Za-z0-9]+)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+RewriteEngine On
+
+# Generated redirect map from testing/data/redirects.json
+Redirect 301 /pages/SkillsMatrix.html /skills-matrix.html
+Redirect 301 /pages/StartHere.html /start-here.html
+Redirect 301 /pages/about.html /about.html
+Redirect 301 /pages/changelog.html /changelog.html
+Redirect 301 /pages/glossary.html /glossary.html
+Redirect 301 /pages/learning/AspNet/AspNet.html /learning/asp-net/index.html
+Redirect 301 /pages/learning/CyberSecurity/CyberSecurity.html /learning/cybersecurity/index.html
+Redirect 301 /pages/learning/DataAnalytics/DataAnalytics.html /learning/data-analytics/index.html
+Redirect 301 /pages/learning/DataAnalytics/DataVisualisation.html /learning/data-analytics/resources/data-visualisation.html
+Redirect 301 /pages/learning/DataAnalytics/RStudio.html /learning/data-analytics/resources/r-studio.html
+Redirect 301 /pages/learning/EthicalHacking/EthicalHacking.html /learning/cybersecurity/resources/ethical-hacking.html
+Redirect 301 /pages/learning/PowerShell/PowerShell.html /learning/powershell/index.html
+Redirect 301 /pages/learning/RubyOnRails/RubyOnRails.html /learning/ruby-on-rails/index.html
+Redirect 301 /pages/learning/SoftwareDev.html /learning/software-development/index.html
+Redirect 301 /pages/learning/SoftwareDev/LinuxBasics.html /learning/bash/resources/linux-basics.html
+Redirect 301 /pages/learning/SoftwareDev/WindowsScripting.html /learning/powershell/resources/windows-scripting.html
+Redirect 301 /pages/learning/angular/angular.html /learning/angular/index.html
+Redirect 301 /pages/learning/asp-net/asp-net.html /learning/asp-net/index.html
+Redirect 301 /pages/learning/bash/bash.html /learning/bash/index.html
+Redirect 301 /pages/learning/c-sharp/c-sharp.html /learning/c-sharp/index.html
+Redirect 301 /pages/learning/c-sharp/pages/c-sharp-blog1.html /learning/c-sharp/posts/c-sharp-blog-1.html
+Redirect 301 /pages/learning/c-sharp/pages/index.html /learning/c-sharp/posts/index.html
+Redirect 301 /pages/learning/c-sharp/posts/c-sharp-blog1.html /learning/c-sharp/posts/c-sharp-blog-1.html
+Redirect 301 /pages/learning/c-sharp/posts/c-sharp-lesson1.html /learning/c-sharp/posts/c-sharp-lesson-1.html
+Redirect 301 /pages/learning/c-sharp/posts/c-sharp-lesson2.html /learning/c-sharp/posts/c-sharp-lesson-2.html
+Redirect 301 /pages/learning/csharp/csharp.html /learning/c-sharp/index.html
+Redirect 301 /pages/learning/csharp/posts/csharp-blog-1.html /learning/c-sharp/posts/c-sharp-blog-1.html
+Redirect 301 /pages/learning/csharp/posts/csharp-lesson-1.html /learning/c-sharp/posts/c-sharp-lesson-1.html
+Redirect 301 /pages/learning/csharp/posts/csharp-lesson-2.html /learning/c-sharp/posts/c-sharp-lesson-2.html
+Redirect 301 /pages/learning/csharp/posts/index.html /learning/c-sharp/posts/index.html
+Redirect 301 /pages/learning/css/css.html /learning/css/index.html
+Redirect 301 /pages/learning/cyber-security/cyber-security.html /learning/cybersecurity/index.html
+Redirect 301 /pages/learning/cybersecurity-overview.html /learning/cybersecurity/index.html
+Redirect 301 /pages/learning/cybersecurity_overview.html /learning/cybersecurity/index.html
+Redirect 301 /pages/learning/data-analytics.html /learning/data-analytics/index.html
+Redirect 301 /pages/learning/data-analytics/data-analytics.html /learning/data-analytics/index.html
+Redirect 301 /pages/learning/data-analytics/data-visualisation.html /learning/data-analytics/resources/data-visualisation.html
+Redirect 301 /pages/learning/data-analytics/r-studio.html /learning/data-analytics/resources/r-studio.html
+Redirect 301 /pages/learning/dataanalytics-overview.html /learning/data-analytics/index.html
+Redirect 301 /pages/learning/dataanalytics_overview.html /learning/data-analytics/index.html
+Redirect 301 /pages/learning/ethical-hacking/ethical-hacking.html /learning/cybersecurity/resources/ethical-hacking.html
+Redirect 301 /pages/learning/frameworks-overview.html /learning/frameworks-overview.html
+Redirect 301 /pages/learning/frameworks.html /learning/frameworks-overview.html
+Redirect 301 /pages/learning/frameworks_overview.html /learning/frameworks-overview.html
+Redirect 301 /pages/learning/html/html.html /learning/html/index.html
+Redirect 301 /pages/learning/index.html /learning/index.html
+Redirect 301 /pages/learning/java-script/java-script.html /learning/javascript/index.html
+Redirect 301 /pages/learning/javascript/javascript.html /learning/javascript/index.html
+Redirect 301 /pages/learning/languages-overview.html /learning/languages-overview.html
+Redirect 301 /pages/learning/languages.html /learning/languages-overview.html
+Redirect 301 /pages/learning/languages_overview.html /learning/languages-overview.html
+Redirect 301 /pages/learning/power-shell/power-shell.html /learning/powershell/index.html
+Redirect 301 /pages/learning/python/python.html /learning/python/index.html
+Redirect 301 /pages/learning/r/r.html /learning/r/index.html
+Redirect 301 /pages/learning/react/react.html /learning/react/index.html
+Redirect 301 /pages/learning/react/topics/AdvancedPatterns.html /learning/react/resources/advanced-patterns.html
+Redirect 301 /pages/learning/react/topics/ContextApi.html /learning/react/resources/context-api.html
+Redirect 301 /pages/learning/react/topics/NextJs.html /learning/react/resources/next-js.html
+Redirect 301 /pages/learning/react/topics/ReactQuery.html /learning/react/resources/react-query.html
+Redirect 301 /pages/learning/react/topics/advanced-patterns.html /learning/react/resources/advanced-patterns.html
+Redirect 301 /pages/learning/react/topics/context-api.html /learning/react/resources/context-api.html
+Redirect 301 /pages/learning/react/topics/next-js.html /learning/react/resources/next-js.html
+Redirect 301 /pages/learning/react/topics/react-query.html /learning/react/resources/react-query.html
+Redirect 301 /pages/learning/react/topics/redux.html /learning/react/resources/redux.html
+Redirect 301 /pages/learning/react/topics/tailwind.html /learning/react/resources/tailwind.html
+Redirect 301 /pages/learning/ruby-on-rails/ruby-on-rails.html /learning/ruby-on-rails/index.html
+Redirect 301 /pages/learning/ruby/ruby.html /learning/ruby/index.html
+Redirect 301 /pages/learning/software-dev.html /learning/software-development/index.html
+Redirect 301 /pages/learning/software-dev/linux-basics.html /learning/bash/resources/linux-basics.html
+Redirect 301 /pages/learning/software-dev/software-dev.html /learning/software-development/index.html
+Redirect 301 /pages/learning/software-dev/windows-scripting.html /learning/powershell/resources/windows-scripting.html
+Redirect 301 /pages/learning/softwaredev-overview.html /learning/software-development/index.html
+Redirect 301 /pages/learning/softwaredev_overview.html /learning/software-development/index.html
+Redirect 301 /pages/learning/sql/sql.html /learning/sql/index.html
+Redirect 301 /pages/personal-updates.html /personal-updates.html
+Redirect 301 /pages/personal/MiscBlogs/MiscBlogs.html /personal/misc-blogs/index.html
+Redirect 301 /pages/personal/MiscBlogs/Posts/MiscBlog1.html /personal/misc-blogs/posts/misc-blog-1.html
+Redirect 301 /pages/personal/MiscBlogs/Posts/MiscBlog2.html /personal/misc-blogs/posts/misc-blog-2.html
+Redirect 301 /pages/personal/MiscBlogs/Posts/MiscBlog3.html /personal/misc-blogs/posts/misc-blog-3.html
+Redirect 301 /pages/personal/MiscBlogs/Posts/SteamViz.html /personal/misc-blogs/posts/steam-viz.html
+Redirect 301 /pages/personal/anime-dashboard.html /personal/anime-dashboard.html
+Redirect 301 /pages/personal/game-visualisations.html /personal/game-visualisations.html
+Redirect 301 /pages/personal/index.html /personal/index.html
+Redirect 301 /pages/personal/misc-blogs/misc-blogs.html /personal/misc-blogs/index.html
+Redirect 301 /pages/personal/misc-blogs/posts/misc-blog1.html /personal/misc-blogs/posts/misc-blog-1.html
+Redirect 301 /pages/personal/misc-blogs/posts/misc-blog2.html /personal/misc-blogs/posts/misc-blog-2.html
+Redirect 301 /pages/personal/misc-blogs/posts/misc-blog3.html /personal/misc-blogs/posts/misc-blog-3.html
+Redirect 301 /pages/personal/misc-blogs/posts/steam-viz.html /personal/misc-blogs/posts/steam-viz.html
+Redirect 301 /pages/personal/personal-overview.html /personal/index.html
+Redirect 301 /pages/personal/reviews/posts/review1.html /personal/reviews/posts/review-1.html
+Redirect 301 /pages/personal/reviews/posts/review2.html /personal/reviews/posts/review-2.html
+Redirect 301 /pages/personal/reviews/reviews.html /personal/reviews/index.html
+Redirect 301 /pages/phasmophobia.html /phasmophobia/index.html
+Redirect 301 /pages/phasmophobia/cursed-possessions.html /phasmophobia/cursed-possessions.html
+Redirect 301 /pages/phasmophobia/general-info.html /phasmophobia/general-info.html
+Redirect 301 /pages/phasmophobia/ghosts.html /phasmophobia/ghosts.html
+Redirect 301 /pages/phasmophobia/index.html /phasmophobia/index.html
+Redirect 301 /pages/phasmophobia/items.html /phasmophobia/items.html
+Redirect 301 /pages/phasmophobia/map.html /phasmophobia/map.html
+Redirect 301 /pages/phasmophobia/maps.html /phasmophobia/maps.html
+Redirect 301 /pages/projects/angular/task-board.html /learning/angular/projects/task-board.html
+Redirect 301 /pages/projects/aspnet/portfolio-api.html /learning/asp-net/projects/portfolio-api.html
+Redirect 301 /pages/projects/bash/log-grep-toolkit.html /learning/bash/projects/log-grep-toolkit.html
+Redirect 301 /pages/projects/csharp/console-habit-tracker.html /learning/c-sharp/projects/console-habit-tracker.html
+Redirect 301 /pages/projects/css/responsive-layout-pack.html /learning/css/projects/responsive-layout-pack.html
+Redirect 301 /pages/projects/html/accessible-landing-page.html /learning/html/projects/accessible-landing-page.html
+Redirect 301 /pages/projects/index.html /projects/index.html
+Redirect 301 /pages/projects/javascript/site-search-enhancements.html /learning/javascript/projects/site-search-enhancements.html
+Redirect 301 /pages/projects/powershell/software-inventory.html /learning/powershell/projects/software-inventory.html
+Redirect 301 /pages/projects/python/pc-metrics-logger.html /learning/python/projects/pc-metrics-logger.html
+Redirect 301 /pages/projects/r/study-dashboard.html /learning/r/projects/study-dashboard.html
+Redirect 301 /pages/projects/react/component-library.html /learning/react/projects/component-library.html
+Redirect 301 /pages/projects/ruby/cli-log-parser.html /learning/ruby/projects/cli-log-parser.html
+Redirect 301 /pages/projects/rubyonrails/rails-blog-app.html /learning/ruby-on-rails/projects/rails-blog-app.html
+Redirect 301 /pages/projects/sql/portfolio-schema.html /learning/sql/projects/portfolio-schema.html
+Redirect 301 /pages/resources.html /resources.html
+Redirect 301 /pages/roadmap.html /roadmap.html
+Redirect 301 /pages/search.html /search.html
+Redirect 301 /pages/sitemap.html /sitemap.html
+Redirect 301 /pages/skills-matrix.html /skills-matrix.html
+Redirect 301 /pages/start-here.html /start-here.html
+Redirect 301 /phasmophobia.html /phasmophobia/index.html
+Redirect 301 /projects/aspnet/portfolio-api.html /learning/asp-net/projects/portfolio-api.html
+Redirect 301 /projects/csharp/console-habit-tracker.html /learning/c-sharp/projects/console-habit-tracker.html
+Redirect 301 /projects/powershell/software-inventory.html /learning/powershell/projects/software-inventory.html
+Redirect 301 /projects/rubyonrails/rails-blog-app.html /learning/ruby-on-rails/projects/rails-blog-app.html

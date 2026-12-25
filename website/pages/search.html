@@ -1,0 +1,66 @@
+<main id="main-content" class="container">      <!-- v9:breadcrumbs:start -->
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><span>Pages</span></li>
+          <li aria-current="page"><span>Search</span></li>
+        </ol>
+      </nav>
+      <!-- v9:breadcrumbs:end -->      <header class="section">
+        <h1 class="section-title">Search</h1>        <!-- v9:page-meta:start -->
+        <div class="page-meta status-rail cluster" role="list" aria-label="Page badges">
+          <span class="state-badge" role="listitem">Status: <span data-page-status>WIP</span></span>
+          <span class="state-badge" role="listitem">Difficulty: <span data-page-difficulty>Beginner</span></span>
+          <span class="state-badge" role="listitem">Type: <span data-page-type>Page</span></span>
+          <span class="state-badge" role="listitem">Updated: <time datetime="2026-04-14">April 14, 2026</time></span>
+          <span class="state-badge" role="listitem">Estimated time: <span data-estimated-time>5 min</span></span>
+        </div>
+        <p class="muted mini-summary">Mini-summary: Search across canonical site content.</p>
+        <p class="muted who-for"><strong>Who is this for:</strong> Beginner to intermediate learners.</p>
+        <!-- v9:page-meta:end -->        <p class="muted mt-8 last-updated">Last updated: April 14, 2026</p>
+
+        <div class="card">
+          <p class="muted">
+            Search titles, summaries, and tags. Results update as you type.
+          </p>
+
+          <label class="muted form-label" for="searchInput">Search</label>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Try: csharp, misc, react, beginner…"
+            class="input"
+          />
+
+          <div
+            id="searchChips"
+            class="pills mt-14"
+            aria-label="Popular tags"
+          ></div>
+        </div>
+      </header>
+      <!-- v9:content-scaffold:start -->
+      <section class="section section-panel standard-block" id="related-links" aria-labelledby="related-links-title">
+        <h2 id="related-links-title">Related links</h2>
+        <ul class="resource-list">
+          <li><a href="/sitemap.html">Human sitemap</a></li>
+          <li><a href="/resources.html">Resources</a></li>
+          <li><a href="/start-here.html">Start Here</a></li>
+        </ul>
+      </section>
+      <!-- v9:content-scaffold:end -->
+
+      <section class="section" aria-label="Search results">
+        <div class="f-divider" aria-hidden="true">
+          <span class="line"></span><span class="glyph"></span
+          ><span class="line"></span>
+        </div>
+        <h2 class="section-title">Results</h2>
+        <div id="searchResults" class="card-grid">
+          <article class="card">
+            <p class="muted">Start typing to search…</p>
+          </article>
+        </div>
+      </section>      <!-- include: footer-01 -->
+
+</main>

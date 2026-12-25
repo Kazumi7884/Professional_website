@@ -1,0 +1,3422 @@
+[
+  {
+    "id": "site-home",
+    "kind": "page",
+    "owner_topic": "site",
+    "title": "Home",
+    "summary": "Main landing page for learning tracks, projects, personal work, and latest progress.",
+    "canonical_path": "/index.html",
+    "href": "/index.html",
+    "nav_group": "site",
+    "nav_label": "Home",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": false,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "home",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/index.html"
+  },
+  {
+    "id": "site-about",
+    "kind": "page",
+    "owner_topic": "site",
+    "title": "About",
+    "summary": "Background, goals, strengths, and contact routes.",
+    "canonical_path": "/about.html",
+    "href": "/about.html",
+    "nav_group": "site",
+    "nav_label": "About",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "About",
+        "path": "/about.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/about.html"
+  },
+  {
+    "id": "site-changelog",
+    "kind": "page",
+    "owner_topic": "site",
+    "title": "Changelog",
+    "summary": "High-level record of site changes and improvements.",
+    "canonical_path": "/changelog.html",
+    "href": "/changelog.html",
+    "nav_group": "site",
+    "nav_label": "Changelog",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Changelog",
+        "path": "/changelog.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/changelog.html"
+  },
+  {
+    "id": "site-glossary",
+    "kind": "page",
+    "owner_topic": "site",
+    "title": "Glossary",
+    "summary": "Short explanations of key technical terms used across the site.",
+    "canonical_path": "/glossary.html",
+    "href": "/glossary.html",
+    "nav_group": "site",
+    "nav_label": "Glossary",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Glossary",
+        "path": "/glossary.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/glossary.html"
+  },
+  {
+    "id": "site-personal-updates",
+    "kind": "page",
+    "owner_topic": "personal",
+    "title": "Personal updates",
+    "summary": "Short personal updates and progress notes.",
+    "canonical_path": "/personal-updates.html",
+    "href": "/personal-updates.html",
+    "nav_group": "personal",
+    "nav_label": "Updates",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Personal updates",
+        "path": "/personal-updates.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/personal-updates.html"
+  },
+  {
+    "id": "site-resources",
+    "kind": "page",
+    "owner_topic": "site",
+    "title": "Resources",
+    "summary": "Curated external resources and useful references.",
+    "canonical_path": "/resources.html",
+    "href": "/resources.html",
+    "nav_group": "site",
+    "nav_label": "Resources",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Resources",
+        "path": "/resources.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/resources.html"
+  },
+  {
+    "id": "site-roadmap",
+    "kind": "page",
+    "owner_topic": "site",
+    "title": "Roadmap",
+    "summary": "Current learning direction, priorities, and near-term goals.",
+    "canonical_path": "/roadmap.html",
+    "href": "/roadmap.html",
+    "nav_group": "site",
+    "nav_label": "Roadmap",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Roadmap",
+        "path": "/roadmap.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/roadmap.html"
+  },
+  {
+    "id": "site-search",
+    "kind": "page",
+    "owner_topic": "site",
+    "title": "Search",
+    "summary": "Search across canonical site content.",
+    "canonical_path": "/search.html",
+    "href": "/search.html",
+    "nav_group": "site",
+    "nav_label": "Search",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Search",
+        "path": "/search.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/search.html"
+  },
+  {
+    "id": "site-sitemap",
+    "kind": "page",
+    "owner_topic": "site",
+    "title": "Sitemap",
+    "summary": "Human-readable sitemap for the canonical site structure.",
+    "canonical_path": "/sitemap.html",
+    "href": "/sitemap.html",
+    "nav_group": "site",
+    "nav_label": "Sitemap",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Sitemap",
+        "path": "/sitemap.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/sitemap.html"
+  },
+  {
+    "id": "site-skills-matrix",
+    "kind": "page",
+    "owner_topic": "site",
+    "title": "Skills matrix",
+    "summary": "Skills summary across the main subjects and tools used on the site.",
+    "canonical_path": "/skills-matrix.html",
+    "href": "/skills-matrix.html",
+    "nav_group": "site",
+    "nav_label": "Skills matrix",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Skills matrix",
+        "path": "/skills-matrix.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/skills-matrix.html"
+  },
+  {
+    "id": "site-start-here",
+    "kind": "page",
+    "owner_topic": "site",
+    "title": "Start here",
+    "summary": "Suggested entry point for navigating the site clearly.",
+    "canonical_path": "/start-here.html",
+    "href": "/start-here.html",
+    "nav_group": "site",
+    "nav_label": "Start here",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Start here",
+        "path": "/start-here.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/start-here.html"
+  },
+  {
+    "id": "site-setup",
+    "kind": "page",
+    "owner_topic": "site",
+    "title": "My setup",
+    "summary": "Current hardware, software, and workflow setup.",
+    "canonical_path": "/setup.html",
+    "href": "/setup.html",
+    "nav_group": "site",
+    "nav_label": "Setup",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "My setup",
+        "path": "/setup.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": false,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/setup.html"
+  },
+  {
+    "id": "site-404",
+    "kind": "page",
+    "owner_topic": "site",
+    "title": "404",
+    "summary": "Fallback page when a route is missing.",
+    "canonical_path": "/404.html",
+    "href": "/404.html",
+    "nav_group": "none",
+    "nav_label": "404",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "404",
+        "path": "/404.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": false,
+    "feed": false,
+    "protected": false,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/404.html"
+  },
+  {
+    "id": "site-maintenance",
+    "kind": "page",
+    "owner_topic": "site",
+    "title": "Maintenance",
+    "summary": "Temporary maintenance holding page.",
+    "canonical_path": "/maintenance.html",
+    "href": "/maintenance.html",
+    "nav_group": "none",
+    "nav_label": "Maintenance",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Maintenance",
+        "path": "/maintenance.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": false,
+    "feed": false,
+    "protected": false,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/maintenance.html"
+  },
+  {
+    "id": "learning-home",
+    "kind": "page",
+    "owner_topic": "learning",
+    "title": "Learning hub",
+    "summary": "Canonical overview of all learning subjects and track entry points.",
+    "canonical_path": "/learning/index.html",
+    "href": "/learning/index.html",
+    "nav_group": "learning",
+    "nav_label": "Learning",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/learning/index.html"
+  },
+  {
+    "id": "learning-languages-overview",
+    "kind": "page",
+    "owner_topic": "learning",
+    "title": "Languages overview",
+    "summary": "Overview page for the language-focused learning tracks.",
+    "canonical_path": "/learning/languages-overview.html",
+    "href": "/learning/languages-overview.html",
+    "nav_group": "learning",
+    "nav_label": "Languages overview",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Languages overview",
+        "path": "/learning/languages-overview.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/learning/languages-overview.html"
+  },
+  {
+    "id": "learning-frameworks-overview",
+    "kind": "page",
+    "owner_topic": "learning",
+    "title": "Frameworks overview",
+    "summary": "Overview page for the framework and platform learning tracks.",
+    "canonical_path": "/learning/frameworks-overview.html",
+    "href": "/learning/frameworks-overview.html",
+    "nav_group": "learning",
+    "nav_label": "Frameworks overview",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Frameworks overview",
+        "path": "/learning/frameworks-overview.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/learning/frameworks-overview.html"
+  },
+  {
+    "id": "topic-software-development",
+    "kind": "page",
+    "owner_topic": "software-development",
+    "title": "Software development",
+    "summary": "Signpost page for broader development workflows, with links out to the canonical subject owners.",
+    "canonical_path": "/learning/software-development/index.html",
+    "href": "/learning/software-development/index.html",
+    "nav_group": "learning",
+    "nav_label": "Software development",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Software development",
+        "path": "/learning/software-development/index.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/learning/software-development/index.html"
+  },
+  {
+    "id": "topic-angular",
+    "kind": "page",
+    "owner_topic": "angular",
+    "title": "Angular",
+    "summary": "My Angular learning notes, milestones, and projects.",
+    "canonical_path": "/learning/angular/index.html",
+    "href": "/learning/angular/index.html",
+    "nav_group": "learning",
+    "nav_label": "Angular",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Angular",
+        "path": "/learning/angular/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "angular"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 1,
+    "url": "https://kazumi7884.co.uk/learning/angular/index.html"
+  },
+  {
+    "id": "topic-asp-net",
+    "kind": "page",
+    "owner_topic": "asp-net",
+    "title": "ASP.NET",
+    "summary": "My ASP.NET learning notes, milestones, and projects.",
+    "canonical_path": "/learning/asp-net/index.html",
+    "href": "/learning/asp-net/index.html",
+    "nav_group": "learning",
+    "nav_label": "ASP.NET",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "ASP.NET",
+        "path": "/learning/asp-net/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "asp-net",
+      "aspnet",
+      ".net"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 2,
+    "url": "https://kazumi7884.co.uk/learning/asp-net/index.html"
+  },
+  {
+    "id": "topic-bash",
+    "kind": "page",
+    "owner_topic": "bash",
+    "title": "Bash",
+    "summary": "My Bash and Linux command-line learning notes, resources, and projects.",
+    "canonical_path": "/learning/bash/index.html",
+    "href": "/learning/bash/index.html",
+    "nav_group": "learning",
+    "nav_label": "Bash",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Bash",
+        "path": "/learning/bash/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "bash",
+      "linux"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 3,
+    "url": "https://kazumi7884.co.uk/learning/bash/index.html"
+  },
+  {
+    "id": "topic-c-sharp",
+    "kind": "page",
+    "owner_topic": "c-sharp",
+    "title": "C#",
+    "summary": "My C# learning notes, lessons, blog posts, and projects.",
+    "canonical_path": "/learning/c-sharp/index.html",
+    "href": "/learning/c-sharp/index.html",
+    "nav_group": "learning",
+    "nav_label": "C#",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "C#",
+        "path": "/learning/c-sharp/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "c#",
+      "dotnet",
+      "cli"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 4,
+    "url": "https://kazumi7884.co.uk/learning/c-sharp/index.html"
+  },
+  {
+    "id": "topic-css",
+    "kind": "page",
+    "owner_topic": "css",
+    "title": "CSS",
+    "summary": "My CSS learning notes, layout experiments, and projects.",
+    "canonical_path": "/learning/css/index.html",
+    "href": "/learning/css/index.html",
+    "nav_group": "learning",
+    "nav_label": "CSS",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "CSS",
+        "path": "/learning/css/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "css",
+      "layout",
+      "design"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 5,
+    "url": "https://kazumi7884.co.uk/learning/css/index.html"
+  },
+  {
+    "id": "topic-cybersecurity",
+    "kind": "page",
+    "owner_topic": "cybersecurity",
+    "title": "Cybersecurity",
+    "summary": "My cybersecurity notes, resources, and related subtopics.",
+    "canonical_path": "/learning/cybersecurity/index.html",
+    "href": "/learning/cybersecurity/index.html",
+    "nav_group": "learning",
+    "nav_label": "Cybersecurity",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Cybersecurity",
+        "path": "/learning/cybersecurity/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "cybersecurity",
+      "security"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 6,
+    "url": "https://kazumi7884.co.uk/learning/cybersecurity/index.html"
+  },
+  {
+    "id": "topic-data-analytics",
+    "kind": "page",
+    "owner_topic": "data-analytics",
+    "title": "Data analytics",
+    "summary": "My data analysis, reporting, and visualisation learning work.",
+    "canonical_path": "/learning/data-analytics/index.html",
+    "href": "/learning/data-analytics/index.html",
+    "nav_group": "learning",
+    "nav_label": "Data analytics",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Data analytics",
+        "path": "/learning/data-analytics/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "data",
+      "analytics",
+      "visualisation"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 7,
+    "url": "https://kazumi7884.co.uk/learning/data-analytics/index.html"
+  },
+  {
+    "id": "topic-html",
+    "kind": "page",
+    "owner_topic": "html",
+    "title": "HTML",
+    "summary": "My HTML learning notes, semantics work, and projects.",
+    "canonical_path": "/learning/html/index.html",
+    "href": "/learning/html/index.html",
+    "nav_group": "learning",
+    "nav_label": "HTML",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "HTML",
+        "path": "/learning/html/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "html",
+      "semantic markup"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 8,
+    "url": "https://kazumi7884.co.uk/learning/html/index.html"
+  },
+  {
+    "id": "topic-javascript",
+    "kind": "page",
+    "owner_topic": "javascript",
+    "title": "JavaScript",
+    "summary": "My JavaScript learning notes, browser scripting, and projects.",
+    "canonical_path": "/learning/javascript/index.html",
+    "href": "/learning/javascript/index.html",
+    "nav_group": "learning",
+    "nav_label": "JavaScript",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "JavaScript",
+        "path": "/learning/javascript/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "javascript",
+      "dom",
+      "browser"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 9,
+    "url": "https://kazumi7884.co.uk/learning/javascript/index.html"
+  },
+  {
+    "id": "topic-powershell",
+    "kind": "page",
+    "owner_topic": "powershell",
+    "title": "PowerShell",
+    "summary": "My PowerShell scripting notes, automation resources, and projects.",
+    "canonical_path": "/learning/powershell/index.html",
+    "href": "/learning/powershell/index.html",
+    "nav_group": "learning",
+    "nav_label": "PowerShell",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "PowerShell",
+        "path": "/learning/powershell/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "powershell",
+      "automation",
+      "windows"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 10,
+    "url": "https://kazumi7884.co.uk/learning/powershell/index.html"
+  },
+  {
+    "id": "topic-python",
+    "kind": "page",
+    "owner_topic": "python",
+    "title": "Python",
+    "summary": "My Python learning notes, scripts, and projects.",
+    "canonical_path": "/learning/python/index.html",
+    "href": "/learning/python/index.html",
+    "nav_group": "learning",
+    "nav_label": "Python",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Python",
+        "path": "/learning/python/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "python",
+      "automation",
+      "scripting"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 11,
+    "url": "https://kazumi7884.co.uk/learning/python/index.html"
+  },
+  {
+    "id": "topic-r",
+    "kind": "page",
+    "owner_topic": "r",
+    "title": "R",
+    "summary": "My R learning notes, analysis work, and projects.",
+    "canonical_path": "/learning/r/index.html",
+    "href": "/learning/r/index.html",
+    "nav_group": "learning",
+    "nav_label": "R",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "R",
+        "path": "/learning/r/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "r",
+      "statistics",
+      "analysis"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 12,
+    "url": "https://kazumi7884.co.uk/learning/r/index.html"
+  },
+  {
+    "id": "topic-react",
+    "kind": "page",
+    "owner_topic": "react",
+    "title": "React",
+    "summary": "My React learning notes, resources, and projects.",
+    "canonical_path": "/learning/react/index.html",
+    "href": "/learning/react/index.html",
+    "nav_group": "learning",
+    "nav_label": "React",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "React",
+        "path": "/learning/react/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "react",
+      "components",
+      "frontend"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 13,
+    "url": "https://kazumi7884.co.uk/learning/react/index.html"
+  },
+  {
+    "id": "topic-ruby",
+    "kind": "page",
+    "owner_topic": "ruby",
+    "title": "Ruby",
+    "summary": "My Ruby learning notes, scripting work, and projects.",
+    "canonical_path": "/learning/ruby/index.html",
+    "href": "/learning/ruby/index.html",
+    "nav_group": "learning",
+    "nav_label": "Ruby",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Ruby",
+        "path": "/learning/ruby/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "ruby",
+      "scripting"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 14,
+    "url": "https://kazumi7884.co.uk/learning/ruby/index.html"
+  },
+  {
+    "id": "topic-ruby-on-rails",
+    "kind": "page",
+    "owner_topic": "ruby-on-rails",
+    "title": "Ruby on Rails",
+    "summary": "My Ruby on Rails learning notes and projects.",
+    "canonical_path": "/learning/ruby-on-rails/index.html",
+    "href": "/learning/ruby-on-rails/index.html",
+    "nav_group": "learning",
+    "nav_label": "Ruby on Rails",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Ruby on Rails",
+        "path": "/learning/ruby-on-rails/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "ruby on rails",
+      "rails"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 15,
+    "url": "https://kazumi7884.co.uk/learning/ruby-on-rails/index.html"
+  },
+  {
+    "id": "topic-sql",
+    "kind": "page",
+    "owner_topic": "sql",
+    "title": "SQL",
+    "summary": "My SQL learning notes, schema work, and projects.",
+    "canonical_path": "/learning/sql/index.html",
+    "href": "/learning/sql/index.html",
+    "nav_group": "learning",
+    "nav_label": "SQL",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "SQL",
+        "path": "/learning/sql/index.html"
+      }
+    ],
+    "related_ids": [
+      "learning-home",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "sql",
+      "database"
+    ],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 16,
+    "url": "https://kazumi7884.co.uk/learning/sql/index.html"
+  },
+  {
+    "id": "resource-data-visualisation",
+    "kind": "resource",
+    "owner_topic": "data-analytics",
+    "title": "Data visualisation",
+    "summary": "Notes on charts, storytelling, and dashboard communication.",
+    "canonical_path": "/learning/data-analytics/resources/data-visualisation.html",
+    "href": "/learning/data-analytics/resources/data-visualisation.html",
+    "nav_group": "none",
+    "nav_label": "Data visualisation",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Data analytics",
+        "path": "/learning/data-analytics/index.html"
+      },
+      {
+        "label": "Data visualisation",
+        "path": "/learning/data-analytics/resources/data-visualisation.html"
+      }
+    ],
+    "related_ids": [
+      "topic-data-analytics"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "data",
+      "visualisation"
+    ],
+    "section": "resources",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/learning/data-analytics/resources/data-visualisation.html"
+  },
+  {
+    "id": "resource-r-studio",
+    "kind": "resource",
+    "owner_topic": "data-analytics",
+    "title": "RStudio",
+    "summary": "RStudio workflow notes for reproducible analysis and reporting.",
+    "canonical_path": "/learning/data-analytics/resources/r-studio.html",
+    "href": "/learning/data-analytics/resources/r-studio.html",
+    "nav_group": "none",
+    "nav_label": "RStudio",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Data analytics",
+        "path": "/learning/data-analytics/index.html"
+      },
+      {
+        "label": "RStudio",
+        "path": "/learning/data-analytics/resources/r-studio.html"
+      }
+    ],
+    "related_ids": [
+      "topic-data-analytics"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "data",
+      "r",
+      "rstudio"
+    ],
+    "section": "resources",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/learning/data-analytics/resources/r-studio.html"
+  },
+  {
+    "id": "resource-ethical-hacking",
+    "kind": "resource",
+    "owner_topic": "cybersecurity",
+    "title": "Ethical hacking",
+    "summary": "Security learning notes grouped under the cybersecurity track.",
+    "canonical_path": "/learning/cybersecurity/resources/ethical-hacking.html",
+    "href": "/learning/cybersecurity/resources/ethical-hacking.html",
+    "nav_group": "none",
+    "nav_label": "Ethical hacking",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Cybersecurity",
+        "path": "/learning/cybersecurity/index.html"
+      },
+      {
+        "label": "Ethical hacking",
+        "path": "/learning/cybersecurity/resources/ethical-hacking.html"
+      }
+    ],
+    "related_ids": [
+      "topic-cybersecurity"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "cybersecurity",
+      "ethical hacking"
+    ],
+    "section": "resources",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/learning/cybersecurity/resources/ethical-hacking.html"
+  },
+  {
+    "id": "resource-linux-basics",
+    "kind": "resource",
+    "owner_topic": "bash",
+    "title": "Linux basics",
+    "summary": "Linux and shell basics grouped under Bash and command-line learning.",
+    "canonical_path": "/learning/bash/resources/linux-basics.html",
+    "href": "/learning/bash/resources/linux-basics.html",
+    "nav_group": "none",
+    "nav_label": "Linux basics",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Bash",
+        "path": "/learning/bash/index.html"
+      },
+      {
+        "label": "Linux basics",
+        "path": "/learning/bash/resources/linux-basics.html"
+      }
+    ],
+    "related_ids": [
+      "topic-bash"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "bash",
+      "linux"
+    ],
+    "section": "resources",
+    "hub_group": "bashResources",
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/learning/bash/resources/linux-basics.html"
+  },
+  {
+    "id": "resource-windows-scripting",
+    "kind": "resource",
+    "owner_topic": "powershell",
+    "title": "Windows scripting",
+    "summary": "Windows scripting notes grouped under the PowerShell track.",
+    "canonical_path": "/learning/powershell/resources/windows-scripting.html",
+    "href": "/learning/powershell/resources/windows-scripting.html",
+    "nav_group": "none",
+    "nav_label": "Windows scripting",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "PowerShell",
+        "path": "/learning/powershell/index.html"
+      },
+      {
+        "label": "Windows scripting",
+        "path": "/learning/powershell/resources/windows-scripting.html"
+      }
+    ],
+    "related_ids": [
+      "topic-powershell"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "powershell",
+      "windows"
+    ],
+    "section": "resources",
+    "hub_group": "powershellResources",
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/learning/powershell/resources/windows-scripting.html"
+  },
+  {
+    "id": "resource-react-advanced-patterns",
+    "kind": "resource",
+    "owner_topic": "react",
+    "title": "Advanced patterns",
+    "summary": "Composition, hooks, and advanced React design patterns.",
+    "canonical_path": "/learning/react/resources/advanced-patterns.html",
+    "href": "/learning/react/resources/advanced-patterns.html",
+    "nav_group": "none",
+    "nav_label": "Advanced patterns",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "React",
+        "path": "/learning/react/index.html"
+      },
+      {
+        "label": "Advanced patterns",
+        "path": "/learning/react/resources/advanced-patterns.html"
+      }
+    ],
+    "related_ids": [
+      "topic-react"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "react"
+    ],
+    "section": "resources",
+    "hub_group": "reactTopics",
+    "post_group": null,
+    "order": 1,
+    "url": "https://kazumi7884.co.uk/learning/react/resources/advanced-patterns.html"
+  },
+  {
+    "id": "resource-react-context-api",
+    "kind": "resource",
+    "owner_topic": "react",
+    "title": "Context API",
+    "summary": "Shared state and provider patterns with Context API.",
+    "canonical_path": "/learning/react/resources/context-api.html",
+    "href": "/learning/react/resources/context-api.html",
+    "nav_group": "none",
+    "nav_label": "Context API",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "React",
+        "path": "/learning/react/index.html"
+      },
+      {
+        "label": "Context API",
+        "path": "/learning/react/resources/context-api.html"
+      }
+    ],
+    "related_ids": [
+      "topic-react"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "react"
+    ],
+    "section": "resources",
+    "hub_group": "reactTopics",
+    "post_group": null,
+    "order": 2,
+    "url": "https://kazumi7884.co.uk/learning/react/resources/context-api.html"
+  },
+  {
+    "id": "resource-react-next-js",
+    "kind": "resource",
+    "owner_topic": "react",
+    "title": "Next.js",
+    "summary": "Routing and rendering patterns around Next.js.",
+    "canonical_path": "/learning/react/resources/next-js.html",
+    "href": "/learning/react/resources/next-js.html",
+    "nav_group": "none",
+    "nav_label": "Next.js",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "React",
+        "path": "/learning/react/index.html"
+      },
+      {
+        "label": "Next.js",
+        "path": "/learning/react/resources/next-js.html"
+      }
+    ],
+    "related_ids": [
+      "topic-react"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "react"
+    ],
+    "section": "resources",
+    "hub_group": "reactTopics",
+    "post_group": null,
+    "order": 3,
+    "url": "https://kazumi7884.co.uk/learning/react/resources/next-js.html"
+  },
+  {
+    "id": "resource-react-react-query",
+    "kind": "resource",
+    "owner_topic": "react",
+    "title": "React Query",
+    "summary": "Server-state and caching patterns with React Query.",
+    "canonical_path": "/learning/react/resources/react-query.html",
+    "href": "/learning/react/resources/react-query.html",
+    "nav_group": "none",
+    "nav_label": "React Query",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "React",
+        "path": "/learning/react/index.html"
+      },
+      {
+        "label": "React Query",
+        "path": "/learning/react/resources/react-query.html"
+      }
+    ],
+    "related_ids": [
+      "topic-react"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "react"
+    ],
+    "section": "resources",
+    "hub_group": "reactTopics",
+    "post_group": null,
+    "order": 4,
+    "url": "https://kazumi7884.co.uk/learning/react/resources/react-query.html"
+  },
+  {
+    "id": "resource-react-redux",
+    "kind": "resource",
+    "owner_topic": "react",
+    "title": "Redux",
+    "summary": "State management patterns with Redux.",
+    "canonical_path": "/learning/react/resources/redux.html",
+    "href": "/learning/react/resources/redux.html",
+    "nav_group": "none",
+    "nav_label": "Redux",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "React",
+        "path": "/learning/react/index.html"
+      },
+      {
+        "label": "Redux",
+        "path": "/learning/react/resources/redux.html"
+      }
+    ],
+    "related_ids": [
+      "topic-react"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "react"
+    ],
+    "section": "resources",
+    "hub_group": "reactTopics",
+    "post_group": null,
+    "order": 5,
+    "url": "https://kazumi7884.co.uk/learning/react/resources/redux.html"
+  },
+  {
+    "id": "resource-react-tailwind",
+    "kind": "resource",
+    "owner_topic": "react",
+    "title": "Tailwind",
+    "summary": "Utility-first styling workflows with Tailwind.",
+    "canonical_path": "/learning/react/resources/tailwind.html",
+    "href": "/learning/react/resources/tailwind.html",
+    "nav_group": "none",
+    "nav_label": "Tailwind",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "React",
+        "path": "/learning/react/index.html"
+      },
+      {
+        "label": "Tailwind",
+        "path": "/learning/react/resources/tailwind.html"
+      }
+    ],
+    "related_ids": [
+      "topic-react"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "react"
+    ],
+    "section": "resources",
+    "hub_group": "reactTopics",
+    "post_group": null,
+    "order": 6,
+    "url": "https://kazumi7884.co.uk/learning/react/resources/tailwind.html"
+  },
+  {
+    "id": "projects-home",
+    "kind": "aggregator",
+    "owner_topic": "site",
+    "title": "Projects",
+    "summary": "Aggregator page linking to canonical topic-owned project write-ups.",
+    "canonical_path": "/projects/index.html",
+    "href": "/projects/index.html",
+    "nav_group": "site",
+    "nav_label": "Projects",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Projects",
+        "path": "/projects/index.html"
+      }
+    ],
+    "related_ids": [],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "projects",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/projects/index.html"
+  },
+  {
+    "id": "project-angular-task-board",
+    "kind": "project",
+    "owner_topic": "angular",
+    "title": "Task Board",
+    "summary": "A board-style Angular project focused on structured state and app organisation.",
+    "canonical_path": "/learning/angular/projects/task-board.html",
+    "href": "/learning/angular/projects/task-board.html",
+    "nav_group": "none",
+    "nav_label": "Task Board",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Angular",
+        "path": "/learning/angular/index.html"
+      },
+      {
+        "label": "Task Board",
+        "path": "/learning/angular/projects/task-board.html"
+      }
+    ],
+    "related_ids": [
+      "topic-angular",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "angular",
+      "project"
+    ],
+    "section": "projects",
+    "hub_group": "angularProjects",
+    "post_group": null,
+    "order": 1,
+    "url": "https://kazumi7884.co.uk/learning/angular/projects/task-board.html"
+  },
+  {
+    "id": "project-asp-net-portfolio-api",
+    "kind": "project",
+    "owner_topic": "asp-net",
+    "title": "Portfolio API",
+    "summary": "A minimal ASP.NET API project for future portfolio features.",
+    "canonical_path": "/learning/asp-net/projects/portfolio-api.html",
+    "href": "/learning/asp-net/projects/portfolio-api.html",
+    "nav_group": "none",
+    "nav_label": "Portfolio API",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "ASP.NET",
+        "path": "/learning/asp-net/index.html"
+      },
+      {
+        "label": "Portfolio API",
+        "path": "/learning/asp-net/projects/portfolio-api.html"
+      }
+    ],
+    "related_ids": [
+      "topic-asp-net",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "asp-net",
+      "project"
+    ],
+    "section": "projects",
+    "hub_group": "aspnetProjects",
+    "post_group": null,
+    "order": 2,
+    "url": "https://kazumi7884.co.uk/learning/asp-net/projects/portfolio-api.html"
+  },
+  {
+    "id": "project-bash-log-grep-toolkit",
+    "kind": "project",
+    "owner_topic": "bash",
+    "title": "Log Grep Toolkit",
+    "summary": "Bash helpers for practical log analysis and command-line workflows.",
+    "canonical_path": "/learning/bash/projects/log-grep-toolkit.html",
+    "href": "/learning/bash/projects/log-grep-toolkit.html",
+    "nav_group": "none",
+    "nav_label": "Log Grep Toolkit",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Bash",
+        "path": "/learning/bash/index.html"
+      },
+      {
+        "label": "Log Grep Toolkit",
+        "path": "/learning/bash/projects/log-grep-toolkit.html"
+      }
+    ],
+    "related_ids": [
+      "topic-bash",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "bash",
+      "project"
+    ],
+    "section": "projects",
+    "hub_group": "bashProjects",
+    "post_group": null,
+    "order": 3,
+    "url": "https://kazumi7884.co.uk/learning/bash/projects/log-grep-toolkit.html"
+  },
+  {
+    "id": "project-c-sharp-console-habit-tracker",
+    "kind": "project",
+    "owner_topic": "c-sharp",
+    "title": "Console Habit Tracker",
+    "summary": "A console habit tracker project for C# practice.",
+    "canonical_path": "/learning/c-sharp/projects/console-habit-tracker.html",
+    "href": "/learning/c-sharp/projects/console-habit-tracker.html",
+    "nav_group": "none",
+    "nav_label": "Console Habit Tracker",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "C#",
+        "path": "/learning/c-sharp/index.html"
+      },
+      {
+        "label": "Console Habit Tracker",
+        "path": "/learning/c-sharp/projects/console-habit-tracker.html"
+      }
+    ],
+    "related_ids": [
+      "topic-c-sharp",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "c-sharp",
+      "project"
+    ],
+    "section": "projects",
+    "hub_group": "csharpProjects",
+    "post_group": null,
+    "order": 4,
+    "url": "https://kazumi7884.co.uk/learning/c-sharp/projects/console-habit-tracker.html"
+  },
+  {
+    "id": "project-css-responsive-layout-pack",
+    "kind": "project",
+    "owner_topic": "css",
+    "title": "Responsive Layout Pack",
+    "summary": "Reusable responsive layouts and component styling practice.",
+    "canonical_path": "/learning/css/projects/responsive-layout-pack.html",
+    "href": "/learning/css/projects/responsive-layout-pack.html",
+    "nav_group": "none",
+    "nav_label": "Responsive Layout Pack",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "CSS",
+        "path": "/learning/css/index.html"
+      },
+      {
+        "label": "Responsive Layout Pack",
+        "path": "/learning/css/projects/responsive-layout-pack.html"
+      }
+    ],
+    "related_ids": [
+      "topic-css",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "css",
+      "project"
+    ],
+    "section": "projects",
+    "hub_group": "cssProjects",
+    "post_group": null,
+    "order": 5,
+    "url": "https://kazumi7884.co.uk/learning/css/projects/responsive-layout-pack.html"
+  },
+  {
+    "id": "project-html-accessible-landing-page",
+    "kind": "project",
+    "owner_topic": "html",
+    "title": "Accessible Landing Page",
+    "summary": "A semantic HTML landing page with accessibility-first structure.",
+    "canonical_path": "/learning/html/projects/accessible-landing-page.html",
+    "href": "/learning/html/projects/accessible-landing-page.html",
+    "nav_group": "none",
+    "nav_label": "Accessible Landing Page",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "HTML",
+        "path": "/learning/html/index.html"
+      },
+      {
+        "label": "Accessible Landing Page",
+        "path": "/learning/html/projects/accessible-landing-page.html"
+      }
+    ],
+    "related_ids": [
+      "topic-html",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "html",
+      "project"
+    ],
+    "section": "projects",
+    "hub_group": "htmlProjects",
+    "post_group": null,
+    "order": 6,
+    "url": "https://kazumi7884.co.uk/learning/html/projects/accessible-landing-page.html"
+  },
+  {
+    "id": "project-javascript-site-search-enhancements",
+    "kind": "project",
+    "owner_topic": "javascript",
+    "title": "Site Search Enhancements",
+    "summary": "Vanilla JavaScript improvements for search and content discovery.",
+    "canonical_path": "/learning/javascript/projects/site-search-enhancements.html",
+    "href": "/learning/javascript/projects/site-search-enhancements.html",
+    "nav_group": "none",
+    "nav_label": "Site Search Enhancements",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "JavaScript",
+        "path": "/learning/javascript/index.html"
+      },
+      {
+        "label": "Site Search Enhancements",
+        "path": "/learning/javascript/projects/site-search-enhancements.html"
+      }
+    ],
+    "related_ids": [
+      "topic-javascript",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "javascript",
+      "project"
+    ],
+    "section": "projects",
+    "hub_group": "javascriptProjects",
+    "post_group": null,
+    "order": 7,
+    "url": "https://kazumi7884.co.uk/learning/javascript/projects/site-search-enhancements.html"
+  },
+  {
+    "id": "project-powershell-software-inventory",
+    "kind": "project",
+    "owner_topic": "powershell",
+    "title": "Software Inventory",
+    "summary": "A PowerShell project for inventory and report generation.",
+    "canonical_path": "/learning/powershell/projects/software-inventory.html",
+    "href": "/learning/powershell/projects/software-inventory.html",
+    "nav_group": "none",
+    "nav_label": "Software Inventory",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "PowerShell",
+        "path": "/learning/powershell/index.html"
+      },
+      {
+        "label": "Software Inventory",
+        "path": "/learning/powershell/projects/software-inventory.html"
+      }
+    ],
+    "related_ids": [
+      "topic-powershell",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "powershell",
+      "project"
+    ],
+    "section": "projects",
+    "hub_group": "powershellProjects",
+    "post_group": null,
+    "order": 8,
+    "url": "https://kazumi7884.co.uk/learning/powershell/projects/software-inventory.html"
+  },
+  {
+    "id": "project-python-pc-metrics-logger",
+    "kind": "project",
+    "owner_topic": "python",
+    "title": "PC Metrics Logger",
+    "summary": "A Python logging project for system metrics and benchmarking.",
+    "canonical_path": "/learning/python/projects/pc-metrics-logger.html",
+    "href": "/learning/python/projects/pc-metrics-logger.html",
+    "nav_group": "none",
+    "nav_label": "PC Metrics Logger",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Python",
+        "path": "/learning/python/index.html"
+      },
+      {
+        "label": "PC Metrics Logger",
+        "path": "/learning/python/projects/pc-metrics-logger.html"
+      }
+    ],
+    "related_ids": [
+      "topic-python",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "python",
+      "project"
+    ],
+    "section": "projects",
+    "hub_group": "pythonProjects",
+    "post_group": null,
+    "order": 9,
+    "url": "https://kazumi7884.co.uk/learning/python/projects/pc-metrics-logger.html"
+  },
+  {
+    "id": "project-r-study-dashboard",
+    "kind": "project",
+    "owner_topic": "r",
+    "title": "Study Dashboard",
+    "summary": "An R project for study tracking and charting.",
+    "canonical_path": "/learning/r/projects/study-dashboard.html",
+    "href": "/learning/r/projects/study-dashboard.html",
+    "nav_group": "none",
+    "nav_label": "Study Dashboard",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "R",
+        "path": "/learning/r/index.html"
+      },
+      {
+        "label": "Study Dashboard",
+        "path": "/learning/r/projects/study-dashboard.html"
+      }
+    ],
+    "related_ids": [
+      "topic-r",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "r",
+      "project"
+    ],
+    "section": "projects",
+    "hub_group": "rProjects",
+    "post_group": null,
+    "order": 10,
+    "url": "https://kazumi7884.co.uk/learning/r/projects/study-dashboard.html"
+  },
+  {
+    "id": "project-react-component-library",
+    "kind": "project",
+    "owner_topic": "react",
+    "title": "Mini Component Library",
+    "summary": "Reusable React UI components for portfolio and demo work.",
+    "canonical_path": "/learning/react/projects/component-library.html",
+    "href": "/learning/react/projects/component-library.html",
+    "nav_group": "none",
+    "nav_label": "Mini Component Library",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "React",
+        "path": "/learning/react/index.html"
+      },
+      {
+        "label": "Mini Component Library",
+        "path": "/learning/react/projects/component-library.html"
+      }
+    ],
+    "related_ids": [
+      "topic-react",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "react",
+      "project"
+    ],
+    "section": "projects",
+    "hub_group": "reactProjects",
+    "post_group": null,
+    "order": 11,
+    "url": "https://kazumi7884.co.uk/learning/react/projects/component-library.html"
+  },
+  {
+    "id": "project-ruby-cli-log-parser",
+    "kind": "project",
+    "owner_topic": "ruby",
+    "title": "CLI Log Parser",
+    "summary": "A Ruby CLI project for parsing and summarising logs.",
+    "canonical_path": "/learning/ruby/projects/cli-log-parser.html",
+    "href": "/learning/ruby/projects/cli-log-parser.html",
+    "nav_group": "none",
+    "nav_label": "CLI Log Parser",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Ruby",
+        "path": "/learning/ruby/index.html"
+      },
+      {
+        "label": "CLI Log Parser",
+        "path": "/learning/ruby/projects/cli-log-parser.html"
+      }
+    ],
+    "related_ids": [
+      "topic-ruby",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "ruby",
+      "project"
+    ],
+    "section": "projects",
+    "hub_group": "rubyProjects",
+    "post_group": null,
+    "order": 12,
+    "url": "https://kazumi7884.co.uk/learning/ruby/projects/cli-log-parser.html"
+  },
+  {
+    "id": "project-ruby-on-rails-rails-blog-app",
+    "kind": "project",
+    "owner_topic": "ruby-on-rails",
+    "title": "Rails Blog App",
+    "summary": "A Ruby on Rails project exploring conventional full-stack workflows.",
+    "canonical_path": "/learning/ruby-on-rails/projects/rails-blog-app.html",
+    "href": "/learning/ruby-on-rails/projects/rails-blog-app.html",
+    "nav_group": "none",
+    "nav_label": "Rails Blog App",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "Ruby on Rails",
+        "path": "/learning/ruby-on-rails/index.html"
+      },
+      {
+        "label": "Rails Blog App",
+        "path": "/learning/ruby-on-rails/projects/rails-blog-app.html"
+      }
+    ],
+    "related_ids": [
+      "topic-ruby-on-rails",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "ruby-on-rails",
+      "project"
+    ],
+    "section": "projects",
+    "hub_group": "rubyonrailsProjects",
+    "post_group": null,
+    "order": 13,
+    "url": "https://kazumi7884.co.uk/learning/ruby-on-rails/projects/rails-blog-app.html"
+  },
+  {
+    "id": "project-sql-portfolio-schema",
+    "kind": "project",
+    "owner_topic": "sql",
+    "title": "Portfolio Schema",
+    "summary": "A SQL schema project for portfolio data and relationships.",
+    "canonical_path": "/learning/sql/projects/portfolio-schema.html",
+    "href": "/learning/sql/projects/portfolio-schema.html",
+    "nav_group": "none",
+    "nav_label": "Portfolio Schema",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "SQL",
+        "path": "/learning/sql/index.html"
+      },
+      {
+        "label": "Portfolio Schema",
+        "path": "/learning/sql/projects/portfolio-schema.html"
+      }
+    ],
+    "related_ids": [
+      "topic-sql",
+      "projects-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [
+      "sql",
+      "project"
+    ],
+    "section": "projects",
+    "hub_group": "sqlProjects",
+    "post_group": null,
+    "order": 14,
+    "url": "https://kazumi7884.co.uk/learning/sql/projects/portfolio-schema.html"
+  },
+  {
+    "id": "csharp-posts-home",
+    "kind": "page",
+    "owner_topic": "c-sharp",
+    "title": "C# posts",
+    "summary": "Index page for the C# blog posts and lessons.",
+    "canonical_path": "/learning/c-sharp/posts/index.html",
+    "href": "/learning/c-sharp/posts/index.html",
+    "nav_group": "none",
+    "nav_label": "C# posts",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "C#",
+        "path": "/learning/c-sharp/index.html"
+      },
+      {
+        "label": "Posts",
+        "path": "/learning/c-sharp/posts/index.html"
+      }
+    ],
+    "related_ids": [
+      "topic-c-sharp"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "posts",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/learning/c-sharp/posts/index.html"
+  },
+  {
+    "id": "post-csharp-blog-1",
+    "kind": "post",
+    "owner_topic": "c-sharp",
+    "title": "Blog 1: The Console Apps Overview and Examples",
+    "summary": "Hello World, calculator basics, if statements, and switch statements.",
+    "canonical_path": "/learning/c-sharp/posts/c-sharp-blog-1.html",
+    "href": "/learning/c-sharp/posts/c-sharp-blog-1.html",
+    "nav_group": "none",
+    "nav_label": "Blog 1: The Console Apps Overview and Examples",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "C#",
+        "path": "/learning/c-sharp/index.html"
+      },
+      {
+        "label": "Posts",
+        "path": "/learning/c-sharp/posts/index.html"
+      },
+      {
+        "label": "Blog 1: The Console Apps Overview and Examples",
+        "path": "/learning/c-sharp/posts/c-sharp-blog-1.html"
+      }
+    ],
+    "related_ids": [
+      "topic-c-sharp",
+      "csharp-posts-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": true,
+    "protected": true,
+    "updated": "2026-01-05",
+    "tags": [
+      "c#"
+    ],
+    "section": "posts",
+    "hub_group": null,
+    "post_group": "csharp",
+    "order": 1,
+    "url": "https://kazumi7884.co.uk/learning/c-sharp/posts/c-sharp-blog-1.html"
+  },
+  {
+    "id": "post-csharp-lesson-1",
+    "kind": "post",
+    "owner_topic": "c-sharp",
+    "title": "C# Lesson 1",
+    "summary": "Early C# lesson notes and key takeaways.",
+    "canonical_path": "/learning/c-sharp/posts/c-sharp-lesson-1.html",
+    "href": "/learning/c-sharp/posts/c-sharp-lesson-1.html",
+    "nav_group": "none",
+    "nav_label": "C# Lesson 1",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "C#",
+        "path": "/learning/c-sharp/index.html"
+      },
+      {
+        "label": "Posts",
+        "path": "/learning/c-sharp/posts/index.html"
+      },
+      {
+        "label": "C# Lesson 1",
+        "path": "/learning/c-sharp/posts/c-sharp-lesson-1.html"
+      }
+    ],
+    "related_ids": [
+      "topic-c-sharp",
+      "csharp-posts-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": true,
+    "protected": true,
+    "updated": "2026-02-14",
+    "tags": [
+      "c#"
+    ],
+    "section": "posts",
+    "hub_group": null,
+    "post_group": "csharp",
+    "order": 2,
+    "url": "https://kazumi7884.co.uk/learning/c-sharp/posts/c-sharp-lesson-1.html"
+  },
+  {
+    "id": "post-csharp-lesson-2",
+    "kind": "post",
+    "owner_topic": "c-sharp",
+    "title": "C# Lesson 2",
+    "summary": "Follow-on C# lesson notes and examples.",
+    "canonical_path": "/learning/c-sharp/posts/c-sharp-lesson-2.html",
+    "href": "/learning/c-sharp/posts/c-sharp-lesson-2.html",
+    "nav_group": "none",
+    "nav_label": "C# Lesson 2",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Learning",
+        "path": "/learning/index.html"
+      },
+      {
+        "label": "C#",
+        "path": "/learning/c-sharp/index.html"
+      },
+      {
+        "label": "Posts",
+        "path": "/learning/c-sharp/posts/index.html"
+      },
+      {
+        "label": "C# Lesson 2",
+        "path": "/learning/c-sharp/posts/c-sharp-lesson-2.html"
+      }
+    ],
+    "related_ids": [
+      "topic-c-sharp",
+      "csharp-posts-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": true,
+    "protected": true,
+    "updated": "2026-02-14",
+    "tags": [
+      "c#"
+    ],
+    "section": "posts",
+    "hub_group": null,
+    "post_group": "csharp",
+    "order": 3,
+    "url": "https://kazumi7884.co.uk/learning/c-sharp/posts/c-sharp-lesson-2.html"
+  },
+  {
+    "id": "personal-home",
+    "kind": "page",
+    "owner_topic": "personal",
+    "title": "Personal",
+    "summary": "Personal hub for non-dev dashboards, misc blogs, and reviews.",
+    "canonical_path": "/personal/index.html",
+    "href": "/personal/index.html",
+    "nav_group": "personal",
+    "nav_label": "Personal",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Personal",
+        "path": "/personal/index.html"
+      }
+    ],
+    "related_ids": [
+      "site-about",
+      "site-personal-updates"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/personal/index.html"
+  },
+  {
+    "id": "personal-anime-dashboard",
+    "kind": "page",
+    "owner_topic": "personal",
+    "title": "Anime dashboard",
+    "summary": "Personal tracking page for anime progress and watch lists.",
+    "canonical_path": "/personal/anime-dashboard.html",
+    "href": "/personal/anime-dashboard.html",
+    "nav_group": "none",
+    "nav_label": "Anime dashboard",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Personal",
+        "path": "/personal/index.html"
+      },
+      {
+        "label": "Anime dashboard",
+        "path": "/personal/anime-dashboard.html"
+      }
+    ],
+    "related_ids": [
+      "personal-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/personal/anime-dashboard.html"
+  },
+  {
+    "id": "personal-game-visualisations",
+    "kind": "page",
+    "owner_topic": "personal",
+    "title": "Game visualisations",
+    "summary": "Personal visualisation work around games and related data.",
+    "canonical_path": "/personal/game-visualisations.html",
+    "href": "/personal/game-visualisations.html",
+    "nav_group": "none",
+    "nav_label": "Game visualisations",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Personal",
+        "path": "/personal/index.html"
+      },
+      {
+        "label": "Game visualisations",
+        "path": "/personal/game-visualisations.html"
+      }
+    ],
+    "related_ids": [
+      "personal-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/personal/game-visualisations.html"
+  },
+  {
+    "id": "personal-misc-blogs-home",
+    "kind": "page",
+    "owner_topic": "personal",
+    "title": "Misc blogs",
+    "summary": "Miscellaneous non-dev blog posts and personal write-ups.",
+    "canonical_path": "/personal/misc-blogs/index.html",
+    "href": "/personal/misc-blogs/index.html",
+    "nav_group": "none",
+    "nav_label": "Misc blogs",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Personal",
+        "path": "/personal/index.html"
+      },
+      {
+        "label": "Misc blogs",
+        "path": "/personal/misc-blogs/index.html"
+      }
+    ],
+    "related_ids": [
+      "personal-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/personal/misc-blogs/index.html"
+  },
+  {
+    "id": "personal-reviews-home",
+    "kind": "page",
+    "owner_topic": "personal",
+    "title": "Reviews",
+    "summary": "Reviews hub for personal media and entertainment reviews.",
+    "canonical_path": "/personal/reviews/index.html",
+    "href": "/personal/reviews/index.html",
+    "nav_group": "none",
+    "nav_label": "Reviews",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Personal",
+        "path": "/personal/index.html"
+      },
+      {
+        "label": "Reviews",
+        "path": "/personal/reviews/index.html"
+      }
+    ],
+    "related_ids": [
+      "personal-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": true,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/personal/reviews/index.html"
+  },
+  {
+    "id": "post-personal-misc-blog-1",
+    "kind": "post",
+    "owner_topic": "personal",
+    "title": "Misc Blog 1",
+    "summary": "Welcome post for the misc blog section.",
+    "canonical_path": "/personal/misc-blogs/posts/misc-blog-1.html",
+    "href": "/personal/misc-blogs/posts/misc-blog-1.html",
+    "nav_group": "none",
+    "nav_label": "Misc Blog 1",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Personal",
+        "path": "/personal/index.html"
+      },
+      {
+        "label": "Misc blogs",
+        "path": "/personal/misc-blogs/index.html"
+      },
+      {
+        "label": "Misc Blog 1",
+        "path": "/personal/misc-blogs/posts/misc-blog-1.html"
+      }
+    ],
+    "related_ids": [
+      "personal-misc-blogs-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": true,
+    "protected": true,
+    "updated": "2026-01-31",
+    "tags": [
+      "personal",
+      "blog"
+    ],
+    "section": "posts",
+    "hub_group": null,
+    "post_group": "miscblogs",
+    "order": 1,
+    "url": "https://kazumi7884.co.uk/personal/misc-blogs/posts/misc-blog-1.html"
+  },
+  {
+    "id": "post-personal-misc-blog-2",
+    "kind": "post",
+    "owner_topic": "personal",
+    "title": "Misc Blog 2",
+    "summary": "Work-in-progress misc blog slot reserved for a future personal post.",
+    "canonical_path": "/personal/misc-blogs/posts/misc-blog-2.html",
+    "href": "/personal/misc-blogs/posts/misc-blog-2.html",
+    "nav_group": "none",
+    "nav_label": "Misc Blog 2",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Personal",
+        "path": "/personal/index.html"
+      },
+      {
+        "label": "Misc blogs",
+        "path": "/personal/misc-blogs/index.html"
+      },
+      {
+        "label": "Misc Blog 2",
+        "path": "/personal/misc-blogs/posts/misc-blog-2.html"
+      }
+    ],
+    "related_ids": [
+      "personal-misc-blogs-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": true,
+    "protected": true,
+    "updated": "2026-02-01",
+    "tags": [
+      "personal",
+      "blog"
+    ],
+    "section": "posts",
+    "hub_group": null,
+    "post_group": "miscblogs",
+    "order": 2,
+    "url": "https://kazumi7884.co.uk/personal/misc-blogs/posts/misc-blog-2.html"
+  },
+  {
+    "id": "post-personal-misc-blog-3",
+    "kind": "post",
+    "owner_topic": "personal",
+    "title": "Misc Blog 3",
+    "summary": "A return to the site and uploading progress.",
+    "canonical_path": "/personal/misc-blogs/posts/misc-blog-3.html",
+    "href": "/personal/misc-blogs/posts/misc-blog-3.html",
+    "nav_group": "none",
+    "nav_label": "Misc Blog 3",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Personal",
+        "path": "/personal/index.html"
+      },
+      {
+        "label": "Misc blogs",
+        "path": "/personal/misc-blogs/index.html"
+      },
+      {
+        "label": "Misc Blog 3",
+        "path": "/personal/misc-blogs/posts/misc-blog-3.html"
+      }
+    ],
+    "related_ids": [
+      "personal-misc-blogs-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": true,
+    "protected": true,
+    "updated": "2026-02-03",
+    "tags": [
+      "personal",
+      "blog"
+    ],
+    "section": "posts",
+    "hub_group": null,
+    "post_group": "miscblogs",
+    "order": 3,
+    "url": "https://kazumi7884.co.uk/personal/misc-blogs/posts/misc-blog-3.html"
+  },
+  {
+    "id": "post-personal-steam-viz",
+    "kind": "post",
+    "owner_topic": "personal",
+    "title": "Steam visualisation",
+    "summary": "A longer misc blog post around Steam game data visualisation.",
+    "canonical_path": "/personal/misc-blogs/posts/steam-viz.html",
+    "href": "/personal/misc-blogs/posts/steam-viz.html",
+    "nav_group": "none",
+    "nav_label": "Steam visualisation",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Personal",
+        "path": "/personal/index.html"
+      },
+      {
+        "label": "Misc blogs",
+        "path": "/personal/misc-blogs/index.html"
+      },
+      {
+        "label": "Steam visualisation",
+        "path": "/personal/misc-blogs/posts/steam-viz.html"
+      }
+    ],
+    "related_ids": [
+      "personal-misc-blogs-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": true,
+    "protected": true,
+    "updated": "2026-02-14",
+    "tags": [
+      "personal",
+      "blog"
+    ],
+    "section": "posts",
+    "hub_group": null,
+    "post_group": "miscblogs",
+    "order": 4,
+    "url": "https://kazumi7884.co.uk/personal/misc-blogs/posts/steam-viz.html"
+  },
+  {
+    "id": "post-personal-review-1",
+    "kind": "post",
+    "owner_topic": "personal",
+    "title": "Review 1",
+    "summary": "A structured review page for personal media reviews.",
+    "canonical_path": "/personal/reviews/posts/review-1.html",
+    "href": "/personal/reviews/posts/review-1.html",
+    "nav_group": "none",
+    "nav_label": "Review 1",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Personal",
+        "path": "/personal/index.html"
+      },
+      {
+        "label": "Reviews",
+        "path": "/personal/reviews/index.html"
+      },
+      {
+        "label": "Review 1",
+        "path": "/personal/reviews/posts/review-1.html"
+      }
+    ],
+    "related_ids": [
+      "personal-reviews-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": true,
+    "protected": true,
+    "updated": "2026-02-14",
+    "tags": [
+      "personal",
+      "review"
+    ],
+    "section": "posts",
+    "hub_group": null,
+    "post_group": "reviews",
+    "order": 1,
+    "url": "https://kazumi7884.co.uk/personal/reviews/posts/review-1.html"
+  },
+  {
+    "id": "post-personal-review-2",
+    "kind": "post",
+    "owner_topic": "personal",
+    "title": "Review 2",
+    "summary": "A second review page for personal media reviews.",
+    "canonical_path": "/personal/reviews/posts/review-2.html",
+    "href": "/personal/reviews/posts/review-2.html",
+    "nav_group": "none",
+    "nav_label": "Review 2",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "Personal",
+        "path": "/personal/index.html"
+      },
+      {
+        "label": "Reviews",
+        "path": "/personal/reviews/index.html"
+      },
+      {
+        "label": "Review 2",
+        "path": "/personal/reviews/posts/review-2.html"
+      }
+    ],
+    "related_ids": [
+      "personal-reviews-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": true,
+    "protected": true,
+    "updated": "2026-02-14",
+    "tags": [
+      "personal",
+      "review"
+    ],
+    "section": "posts",
+    "hub_group": null,
+    "post_group": "reviews",
+    "order": 2,
+    "url": "https://kazumi7884.co.uk/personal/reviews/posts/review-2.html"
+  },
+  {
+    "id": "phasmophobia-home",
+    "kind": "page",
+    "owner_topic": "phasmophobia",
+    "title": "Phasmophobia Guide",
+    "summary": "Hub for the Phasmophobia notes and guide pages.",
+    "canonical_path": "/phasmophobia/index.html",
+    "href": "/phasmophobia/index.html",
+    "nav_group": "personal",
+    "nav_label": "phasmophobia",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "phasmophobia",
+        "path": "/phasmophobia/index.html"
+      }
+    ],
+    "related_ids": [
+      "personal-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": false,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": null,
+    "post_group": null,
+    "order": 0,
+    "url": "https://kazumi7884.co.uk/phasmophobia/index.html"
+  },
+  {
+    "id": "phasmophobia-general-info",
+    "kind": "page",
+    "owner_topic": "phasmophobia",
+    "title": "General Info",
+    "summary": "Basics, difficulties, progression, and practical fundamentals.",
+    "canonical_path": "/phasmophobia/general-info.html",
+    "href": "/phasmophobia/general-info.html",
+    "nav_group": "none",
+    "nav_label": "General info",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "phasmophobia",
+        "path": "/phasmophobia/index.html"
+      },
+      {
+        "label": "General info",
+        "path": "/phasmophobia/general-info.html"
+      }
+    ],
+    "related_ids": [
+      "phasmophobia-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": false,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": "phasmophobia",
+    "post_group": null,
+    "order": 1,
+    "url": "https://kazumi7884.co.uk/phasmophobia/general-info.html"
+  },
+  {
+    "id": "phasmophobia-ghosts",
+    "kind": "page",
+    "owner_topic": "phasmophobia",
+    "title": "Ghosts",
+    "summary": "Ghost behaviours, evidence, tells, and hunt characteristics.",
+    "canonical_path": "/phasmophobia/ghosts.html",
+    "href": "/phasmophobia/ghosts.html",
+    "nav_group": "none",
+    "nav_label": "Ghosts",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "phasmophobia",
+        "path": "/phasmophobia/index.html"
+      },
+      {
+        "label": "Ghosts",
+        "path": "/phasmophobia/ghosts.html"
+      }
+    ],
+    "related_ids": [
+      "phasmophobia-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": false,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": "phasmophobia",
+    "post_group": null,
+    "order": 2,
+    "url": "https://kazumi7884.co.uk/phasmophobia/ghosts.html"
+  },
+  {
+    "id": "phasmophobia-items",
+    "kind": "page",
+    "owner_topic": "phasmophobia",
+    "title": "Items",
+    "summary": "Equipment notes, upgrades, and what to use when.",
+    "canonical_path": "/phasmophobia/items.html",
+    "href": "/phasmophobia/items.html",
+    "nav_group": "none",
+    "nav_label": "Items",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "phasmophobia",
+        "path": "/phasmophobia/index.html"
+      },
+      {
+        "label": "Items",
+        "path": "/phasmophobia/items.html"
+      }
+    ],
+    "related_ids": [
+      "phasmophobia-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": false,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": "phasmophobia",
+    "post_group": null,
+    "order": 3,
+    "url": "https://kazumi7884.co.uk/phasmophobia/items.html"
+  },
+  {
+    "id": "phasmophobia-maps",
+    "kind": "page",
+    "owner_topic": "phasmophobia",
+    "title": "Maps",
+    "summary": "Map overviews and practical map tips.",
+    "canonical_path": "/phasmophobia/maps.html",
+    "href": "/phasmophobia/maps.html",
+    "nav_group": "none",
+    "nav_label": "Maps",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "phasmophobia",
+        "path": "/phasmophobia/index.html"
+      },
+      {
+        "label": "Maps",
+        "path": "/phasmophobia/maps.html"
+      }
+    ],
+    "related_ids": [
+      "phasmophobia-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": false,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": "phasmophobia",
+    "post_group": null,
+    "order": 4,
+    "url": "https://kazumi7884.co.uk/phasmophobia/maps.html"
+  },
+  {
+    "id": "phasmophobia-map",
+    "kind": "page",
+    "owner_topic": "phasmophobia",
+    "title": "Map Notes",
+    "summary": "Single-map detail view and map note handling.",
+    "canonical_path": "/phasmophobia/map.html",
+    "href": "/phasmophobia/map.html",
+    "nav_group": "none",
+    "nav_label": "Map notes",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "phasmophobia",
+        "path": "/phasmophobia/index.html"
+      },
+      {
+        "label": "Map notes",
+        "path": "/phasmophobia/map.html"
+      }
+    ],
+    "related_ids": [
+      "phasmophobia-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": false,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": "phasmophobia",
+    "post_group": null,
+    "order": 5,
+    "url": "https://kazumi7884.co.uk/phasmophobia/map.html"
+  },
+  {
+    "id": "phasmophobia-cursed-possessions",
+    "kind": "page",
+    "owner_topic": "phasmophobia",
+    "title": "Cursed Possessions",
+    "summary": "Cursed possession notes and quick risk reminders.",
+    "canonical_path": "/phasmophobia/cursed-possessions.html",
+    "href": "/phasmophobia/cursed-possessions.html",
+    "nav_group": "none",
+    "nav_label": "Cursed possessions",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "path": "/index.html"
+      },
+      {
+        "label": "phasmophobia",
+        "path": "/phasmophobia/index.html"
+      },
+      {
+        "label": "Cursed possessions",
+        "path": "/phasmophobia/cursed-possessions.html"
+      }
+    ],
+    "related_ids": [
+      "phasmophobia-home"
+    ],
+    "searchable": true,
+    "indexable": true,
+    "feed": false,
+    "protected": false,
+    "updated": "2026-04-14",
+    "tags": [],
+    "section": "page",
+    "hub_group": "phasmophobia",
+    "post_group": null,
+    "order": 6,
+    "url": "https://kazumi7884.co.uk/phasmophobia/cursed-possessions.html"
+  }
+]

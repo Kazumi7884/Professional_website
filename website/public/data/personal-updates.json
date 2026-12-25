@@ -1,0 +1,14 @@
+{
+  "intro": [
+    "This page is for quick updates: achievements, milestones, and anything I want to note down as I progress.",
+    "I can add new updates by editing one JSON file, so it stays clean and easy to maintain."
+  ],
+  "title": "Personal updates",
+  "updates": [
+    {
+      "date": "2026-01-20",
+      "summary": "Rebuilt my website for scalability: JSON-driven navigation, course sections, and cleaner styling.",
+      "title": "Site rebuild milestone"
+    }
+  ]
+}

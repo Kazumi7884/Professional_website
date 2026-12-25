@@ -55,6 +55,14 @@ The handbook preserves the original core policy and adds repository-specific cla
 
 ## 3. Verified repository facts — recheck when source changes
 
+Current public implementation (24 December 2026): `website/` is the canonical
+V1 source, `public-build/` is disposable output, and `deploy/website-upload.zip`
+is the complete host package. Run `python website/build.py check`,
+`python -m unittest discover -s website -p "test_*.py" -v`, and
+`python website/build.py package`. The old successor and V5 paths below remain
+recovery references and their existing tests still run. This routing change
+does not change any approval, authorship, or validation policy.
+
 Current implementation update (1 October 2026): the root README now selects
 `successor/` for builds and `build/` for generated public output. Use
 `python scripts/verify.py`, `node successor/runtime.test.cjs` and
