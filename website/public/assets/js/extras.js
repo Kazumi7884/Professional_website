@@ -111,7 +111,10 @@
       if (!heading.id) return;
       const item = document.createElement("li");
       item.className = "toc-item toc-item--" + heading.tagName.toLowerCase();
-      item.innerHTML = '<a href="#' + heading.id + '">' + String(heading.textContent || "").replace(/\s+#$/, "") + "</a>";
+      const link = document.createElement("a");
+      link.setAttribute("href", "#" + encodeURIComponent(heading.id));
+      link.textContent = String(heading.textContent || "").replace(/\s+#$/, "");
+      item.appendChild(link);
       list.appendChild(item);
     });
   }

@@ -55,3 +55,11 @@ This is not a claim that every legacy accessibility issue has been fixed.
 
 Earlier successor/V5 builds are retained for recovery and remain tested, but
 are not the canonical public package.
+
+## Security parity exception (25 December 2026)
+
+The original V1 table of contents inserted heading text and IDs as HTML. The
+updated asset constructs a link through DOM attributes and text nodes, so literal
+markup remains text. Only the extras.js reference hash changes; normal page
+content, appearance and routes remain untouched. Run `node website/toc.test.cjs`
+using the isolated runtime test helper after installing jsdom as specified in CI.

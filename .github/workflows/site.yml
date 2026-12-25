@@ -43,9 +43,9 @@ jobs:
         run: python -m unittest discover -s tests -v
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
-          node-version: '22'
+          node-version: '22.22.2'
       - name: Install isolated runtime test helper
-        run: npm install --prefix .cache/runtime-tests jsdom@26.1.0 --ignore-scripts --no-audit --no-fund
+        run: npm install --prefix .cache/runtime-tests jsdom@31.3.0 --ignore-scripts --no-audit --no-fund
       - name: JavaScript syntax gates
         run: |
           node --check assets/js/theme-init.js
@@ -54,6 +54,8 @@ jobs:
           node --check assets/js/reader.js
           node --check static/sw.js
           node --check tests/runtime.cjs
+      - name: Canonical website heading security regression
+        run: node website/toc.test.cjs
       - name: Menu, theme, filter and search behaviour
         run: node tests/runtime.cjs
       - name: Package the verified public files
