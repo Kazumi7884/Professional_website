@@ -31,64 +31,92 @@ function kaz_is_valid_timestamp($value): bool
     return is_string($value) && strtotime($value) !== false;
 }
 
-function kaz_sanitize_counter(array $data): array
+function kaz_lock_counter(int $mode)
 {
-    $count = isset($data['count']) ? (int) $data['count'] : 0;
-    if ($count < 0) {
-        $count = 0;
+    kaz_prepare_counter_directory();
+    $handle = fopen(kaz_counter_file_path() . '.lock', 'c+');
+    if ($handle === false) {
+        throw new RuntimeException('Unable to open counter lock.');
     }
-
-    $updatedAt = kaz_is_valid_timestamp($data['updatedAt'] ?? null)
-        ? (string) $data['updatedAt']
-        : gmdate('c');
-
-    return [
-        'count' => $count,
-        'updatedAt' => $updatedAt,
-    ];
+    if (!flock($handle, $mode)) {
+        fclose($handle);
+        throw new RuntimeException('Unable to lock counter file.');
+    }
+    return $handle;
 }
 
-function kaz_read_counter_from_handle($handle, bool &$needsWrite = false): array
+function kaz_unlock_counter($handle): void
 {
-    rewind($handle);
-    $raw = stream_get_contents($handle);
-    if (!is_string($raw) || trim($raw) === '') {
-        $needsWrite = true;
-        return kaz_default_counter();
-    }
-
-    $decoded = json_decode($raw, true);
-    if (!is_array($decoded)) {
-        $needsWrite = true;
-        return kaz_default_counter();
-    }
-
-    $sanitized = kaz_sanitize_counter($decoded);
-    if ($sanitized !== $decoded) {
-        $needsWrite = true;
-    }
-
-    return $sanitized;
+    flock($handle, LOCK_UN);
+    fclose($handle);
 }
 
-function kaz_write_counter_to_handle($handle, array $counter): void
+// Called while holding the independent counter lock.
+function kaz_read_counter(): array
 {
-    $payload = json_encode(
-        kaz_sanitize_counter($counter),
-        JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES
-    );
+    $path = kaz_counter_file_path();
+    clearstatcache(true, $path);
+    if (!file_exists($path)) {
+        return kaz_default_counter();
+    }
+    $raw = file_get_contents($path);
+    $decoded = is_string($raw) ? json_decode($raw, true) : null;
+    if (!is_array($decoded) || !isset($decoded['count']) ||
+        !is_int($decoded['count']) || $decoded['count'] < 0 ||
+        !kaz_is_valid_timestamp($decoded['updatedAt'] ?? null)) {
+        throw new RuntimeException('Invalid counter data; preserving existing file.');
+    }
+    return ['count' => $decoded['count'], 'updatedAt' => $decoded['updatedAt']];
+}
+
+// The stable lock file remains in place across atomic replacement of the data file.
+function kaz_write_counter(array $counter): void
+{
+    $path = kaz_counter_file_path();
+    $payload = json_encode($counter, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES);
     if (!is_string($payload)) {
         throw new RuntimeException('Failed to encode visitor counter payload.');
     }
-
-    rewind($handle);
-    if (!ftruncate($handle, 0)) {
-        throw new RuntimeException('Failed to truncate counter file.');
+    $payload .= PHP_EOL;
+    $temporary = tempnam(dirname($path), 'visitors-counter-');
+    if ($temporary === false) {
+        throw new RuntimeException('Unable to create temporary counter file.');
     }
-    if (fwrite($handle, $payload . PHP_EOL) === false) {
-        throw new RuntimeException('Failed to write counter file.');
+    $handle = null;
+    try {
+        // tempnam can fall back to a different filesystem; do not use that file.
+        if (dirname($temporary) !== realpath(dirname($path))) {
+            throw new RuntimeException('Counter temporary file escaped its directory.');
+        }
+        $handle = fopen($temporary, 'wb');
+        if ($handle === false) {
+            throw new RuntimeException('Unable to open temporary counter file.');
+        }
+        $offset = 0;
+        $length = strlen($payload);
+        while ($offset < $length) {
+            $written = fwrite($handle, substr($payload, $offset));
+            if ($written === false || $written === 0) {
+                throw new RuntimeException('Failed to write counter file.');
+            }
+            $offset += $written;
+        }
+        if (!fflush($handle) || (function_exists('fsync') && !fsync($handle))) {
+            throw new RuntimeException('Failed to flush counter file.');
+        }
+        fclose($handle);
+        $handle = null;
+        if (!rename($temporary, $path)) {
+            throw new RuntimeException('Failed to replace counter file.');
+        }
+    } finally {
+        if (is_resource($handle)) {
+            fclose($handle);
+        }
+        if (is_file($temporary)) {
+            unlink($temporary);
+        }
     }
-    fflush($handle);
 }
 
 function kaz_send_json(int $status, array $payload): void

@@ -8,7 +8,7 @@ ErrorDocument 404 /404.html
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
 </IfModule>
 
-<FilesMatch "^(_counter\.php|visitors_counter\.json)$">
+<FilesMatch "^(_counter\.php|visitors_counter\.json(?:\.lock)?|visitors-counter-[A-Za-z0-9]+)$">
   <IfModule mod_authz_core.c>
     Require all denied
   </IfModule>
