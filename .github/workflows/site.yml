@@ -49,10 +49,6 @@ jobs:
         run: node tests/runtime.cjs
       - name: Package the verified public files
         run: python tools/site.py package
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-        with:
-          name: website-${{ matrix.os }}
-          path: deploy/site-upload.zip
       - name: Successor behavioural verification
         run: python scripts/verify.py
       - name: Successor browser-logic verification
@@ -68,10 +64,15 @@ jobs:
         run: python successor/package.py
       - name: Install isolated security scanners
         run: python -m pip install -r requirements-security.txt
-      - name: Dependency advisories and public credential gate
-        run: |
-          python -m pip_audit -r requirements.txt --progress-spinner=off
-          python scripts/security_scan.py
+      - name: Public credential gate
+        run: python scripts/security_scan.py
+      - name: Dependency advisories gate
+        if: success() || failure()
+        run: python -m pip_audit -r requirements.txt --progress-spinner=off
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: website-${{ matrix.os }}
+          path: deploy/site-upload.zip
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: successor-${{ matrix.os }}
