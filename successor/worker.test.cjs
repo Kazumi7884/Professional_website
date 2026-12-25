@@ -7,10 +7,10 @@ const paths = ['/', '/offline.html', '/v6/site.css', '/v6/site.js', '/v6/theme.j
 const source = readFileSync(__dirname + '/worker.js', 'utf8').replace('__PUBLIC_PATHS__', JSON.stringify(paths));
 function setup(options = {}) {
   const handlers = {}, entries = new Map(options.entries || []), pending = [];
-  let timer;
+  let timer, skipped = false;
   const key = request => new URL(typeof request === 'string' ? request : request.url, origin).href;
   const cache = {
-    addAll: async () => {},
+    addAll: async paths => { for (const path of paths) entries.set(key(path), new Response('UNCHECKED')); },
     put: options.put || (async (request, response) => entries.set(key(request), response)),
     match: async request => entries.get(key(request)),
     keys: async () => [...entries.keys()].map(url => ({url})),
@@ -21,7 +21,7 @@ function setup(options = {}) {
   vm.runInNewContext(source, {URL, Headers, Response, AbortController,
     setTimeout: options.manualTimer ? callback => {timer = callback; return 1;} : setTimeout,
     clearTimeout: options.manualTimer ? () => {} : clearTimeout,
-    self: {location: {origin}, addEventListener: (name, handler) => handlers[name] = handler},
+    self: {location: {origin}, skipWaiting: async () => {skipped = true;}, addEventListener: (name, handler) => handlers[name] = handler},
     caches: {open: options.open || (async () => cache)},
     fetch: options.fetch || (async () => response)});
   const request = (path = '/', headers = {}, mode = 'navigate') => {
@@ -29,7 +29,8 @@ function setup(options = {}) {
     handlers.fetch({request: {url: new URL(path, origin).href, method: 'GET', headers: new Headers(headers), mode}, respondWith: value => result = value, waitUntil: value => pending.push(value)});
     return result;
   };
-  return {request, entries, pending, expire: () => timer()};
+  const install = () => { let result; handlers.install({waitUntil: value => result = value}); return result; };
+  return {request, entries, pending, install, skipped: () => skipped, expire: () => timer()};
 }
 test('quota denial keeps successful online content', async () => {
   const h = setup({put: async () => {throw Error('QuotaExceededError');}});
@@ -72,4 +73,32 @@ test('unknown saved navigation uses the offline document', async () => {
 test('stalled navigation aborts and returns cached content', async () => {
   const h = setup({manualTimer: true, entries: [[origin + '/', new Response('HOME')]], fetch: (_request, {signal}) => new Promise((_resolve, reject) => signal.addEventListener('abort', () => reject(Error('timeout'))))});
   const pending = h.request(); h.expire(); assert.equal(await (await pending).text(), 'HOME');
+});
+
+test('core install rejects private, no-store and authentication-varying responses before writing', async () => {
+  for (const headers of [{'Cache-Control':'private'}, {'Cache-Control':'no-store'}, {Vary:'Cookie'}, {Vary:'Authorization'}, {Vary:'*'}]) {
+    const h = setup({responseHeaders: headers});
+    await assert.rejects(h.install(), /not public/);
+    assert.equal(h.entries.size, 0);
+    assert.equal(h.skipped(), false);
+  }
+});
+test('core install uses anonymous no-store same-origin requests and caches valid public responses', async () => {
+  const calls = [];
+  const h = setup({fetch: async (url, options) => {
+    calls.push([url, options]);
+    const response = new Response('PUBLIC');
+    Object.defineProperty(response, 'type', {value:'basic'});
+    return response;
+  }});
+  await h.install();
+  assert.equal(calls.length, 7);
+  for (const [url, options] of calls) {
+    assert.equal(new URL(url).origin, origin);
+    assert.equal(options.credentials, 'omit');
+    assert.equal(options.cache, 'no-store');
+    assert.equal(options.redirect, 'error');
+  }
+  assert.equal(h.entries.size, 7);
+  assert.equal(h.skipped(), true);
 });
