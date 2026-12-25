@@ -36,10 +36,6 @@ jobs:
           python website/build.py check
           python -m unittest discover -s website -p "test_*.py" -v
           python website/build.py package
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-        with:
-          name: public-website-${{ matrix.os }}
-          path: deploy/website-upload.zip
       - name: Build and validate every page
         run: python tools/site.py check
       - name: Content and authoring regression tests
@@ -63,10 +59,6 @@ jobs:
         run: node tests/runtime.cjs
       - name: Package the verified public files
         run: python tools/site.py package
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-        with:
-          name: website-${{ matrix.os }}
-          path: deploy/site-upload.zip
       - name: Successor behavioural verification
         run: python scripts/verify.py
       - name: Successor browser-logic verification
@@ -89,6 +81,14 @@ jobs:
       - name: Dependency advisories gate
         if: success() || failure()
         run: python -m pip_audit -r requirements.txt --progress-spinner=off
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: public-website-${{ matrix.os }}
+          path: deploy/website-upload.zip
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: website-${{ matrix.os }}
+          path: deploy/site-upload.zip
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: successor-${{ matrix.os }}
