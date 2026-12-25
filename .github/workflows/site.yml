@@ -47,6 +47,8 @@ jobs:
           node --check tests/runtime.cjs
       - name: Menu, theme, filter and search behaviour
         run: node tests/runtime.cjs
+      - name: Legacy offline cache privacy regression
+        run: node --test tests/legacy-worker.test.cjs
       - name: Package the verified public files
         run: python tools/site.py package
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
