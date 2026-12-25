@@ -18,7 +18,8 @@ class PortfolioSnapshotPolicyTests(unittest.TestCase):
 
     @unittest.skipUnless(shutil.which("node"), "Node.js is required for publisher fixture tests")
     def test_publisher_dry_run_contract(self):
-        subprocess.run(
+        result = subprocess.run(
             ["node", "--test", str(ROOT / "tests/test-portfolio-snapshot.cjs")],
-            cwd=ROOT, check=True, timeout=30, capture_output=True,
+            cwd=ROOT, timeout=30, capture_output=True, text=True, encoding="utf-8", errors="replace",
         )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
